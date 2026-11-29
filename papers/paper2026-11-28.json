@@ -1,0 +1,947 @@
+[
+  {
+    "date": "2026-11-28",
+    "title": "MVWeaver: A Hierarchical Music Video Generation Agent with a Learned Song-to-Visual Bridge",
+    "authors": "Sifei Li, Minyan Luo, Xu Li, Guodong Qi, Xincan Wang, Hanwen Wang, Chen Zhang, Pengfei Wan, Oliver Deussen, Weiming Dong",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847834",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Cityverse Readiness: A Critical-Infrastructure Reading of the Smart City Promise",
+    "authors": "Janset Shawash",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3843156",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Post-Training Dictionary Learning for Compact and Ultra-Fast 3D Gaussian Splatting",
+    "authors": "Jiarong Gong, Jonas Unger, Ehsan Miandji",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847811",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "G3AR: Graph-Guided Neural Visual Geometry for Scalable Multi-Sequence Aerial Registration",
+    "authors": "Jeng Wen Joshua Lean, Ting-Yu Yen, Wei-Fang Sun, Simon See, Hung-Kuo Chu, Shih-Hsuan Hung",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847824",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "authors": "N/A",
+    "publish": "N/A",
+    "url": "https://doi.org/10.1145/3829339",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Convention-Aware Creative Synthesis via Diffusion for Design Domains",
+    "authors": "Bumsoo Kim, Sanghyun Seo",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847844",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Exploring the Potential of Participatory Game Design for Young People's Computational Empowerment",
+    "authors": "Ruut Tikkanen, Netta Iivari, Juho Mattila",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3843157",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Correspondence-Preserving Bézier Splines for Editable Video Rotoscoping",
+    "authors": "Laszlo Rikker, Yijie Guo, Yue Wang, Olivier Brochu Dufour",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847825",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Sheet2Remap: VLM-based Hand-drawn Timesheet Optical Character Recognition for Automatic Timeline Construction",
+    "authors": "Akinobu Maejima, Seitaro Shinagawa, Takuya Funatomi, Yasuhiro Mukaigawa",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847849",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Immersive Viewing Increases Agreement in Semantic 3D Mesh Quality Assessment",
+    "authors": "Sonain Jamil, Yaseen",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847812",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Preserving Conversations with Holocaust Survivors Investigating the Current State of Interactive Digital Testimonies through Expert Interviews",
+    "authors": "Daniel Kolb, Dieter Kranzlmüller",
+    "publish": "Journal on Computing and Cultural Heritage",
+    "url": "https://doi.org/10.1145/3872174",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Domain-Tuned Diffusion Super-Resolution for 4K Facial Asset Maps",
+    "authors": "Elly Akhoundi, Mathieu Lamarre, Thibault Goyallon, Patrick Anderson, Etienne Danvoye",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847845",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "The Jitter Is the Message: Moment-Matched Stochastic Inbetweening for Sparse Affect Streams",
+    "authors": "Karan S. Soin, Matthew A. Jacobs, Michael J. Ostacher",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847864",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Validation of the Finnish Game Transfer Phenomena Scale: Associations with Gameplay Behaviors and Mind Wandering",
+    "authors": "Angelica Ortiz de Gortari, Erno Vanhala, Pihla Rautanen, Muhterem Dindar",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3843151",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "From VRML to Generative Immersive Web. Browser-based 3D worlds and AI Creative Practices",
+    "authors": "Federico Biggio, Inge Hinterwaldner, Momchil Alexiev, Everardo Reyes",
+    "publish": "Proceedings of the 5th International Conference on Web Studies",
+    "url": "https://doi.org/10.1145/3860005.3860013",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "AdMuse: Skill-Guided Creative Advertising Image Generation",
+    "authors": "Minyan Luo, Yuxin Zhang, Meng Zhao, Xincan Wang, Fuzhang Wu, Tong-Yee Lee, Oliver Deussen, Fan Tang, Weiming Dong",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847841",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "When Visual Quality Misleads: Intent Recognition under Rendered Avatar Distortions",
+    "authors": "Ning-Hsuan Chang, Kai-Siang Ma, Yu-Chih Chen",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847861",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "The Book of the Future: Applying Interaction Styles Thinking to Learn from an Artifact’s Past",
+    "authors": "Andrés Lucero, Jacob Buur",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3843150",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Blow It! Evaluating a Directional Exhalation Interface for Object Selection",
+    "authors": "Venla Kamppari, Antti Sand, Karri Palovuori, Roope Raisamo, Marko Björkbacka, Ismo Rakkolainen",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3859357",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "SketchForge: Training-Free Scene-to-Vector Sketching via Decoupled Structure and Texture Optimization",
+    "authors": "Quang-Thinh Nguyen, Duy-Khang Do, Hien Trinh, Tam V. Nguyen, Minh-Triet Tran, Trung-Nghia Le",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847862",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "UltraDiff: Differentiable Ray Tracing in Ultrasound for Shape Optimization",
+    "authors": "Felix Duelmer, Magdalena Wysocki, Nassir Navab, Mohammad Farid Azampour",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847840",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Direct Geometric Supervision: World-Space LiDAR Anchoring for 2D Gaussian Surfels in Indoor Reconstruction",
+    "authors": "Vanshika Jindal, Joji Joseph, Bharadwaj Amrutur",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847822",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "4DGS-Fixer: Generative Sparse-View 4D Gaussian Splatting with Iterative Refinement Guided by Video Diffusion Priors",
+    "authors": "Haitao Huang, Shenghao Zhao, Boyuan Tian, Shin-Fang Chng, Songlin Yang, Sheila Lim, Huangying Zhan, Yi Xu, Anyi Rao, Frank Guan",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847859",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Netwalking: Community-Based Computer Vision",
+    "authors": "David Hunter, James Branch, Daniel Leithinger, Ellen Yi-Luen Do",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3843154",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Extending Marching Neurons to SIRENs: Phase-Guided Zero-Level Surface Extraction",
+    "authors": "Yutong Zhang, Yutaka Ohtake, Yuki Koyama",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847847",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "From Infrastructure to Interlocutor: Experiencing Distributed Agency in the Generative Web",
+    "authors": "Francesca Romana Petroselli",
+    "publish": "Proceedings of the 5th International Conference on Web Studies",
+    "url": "https://doi.org/10.1145/3860005.3860009",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Support-Corrected Spectral Recognition of Native 3D Gaussian Splat Assets",
+    "authors": "Dan Zhang, Dong Zhao, Jianmin Zheng",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847857",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Stochastic Graph Compression for Constant-Memory Differentiable Light Tracing",
+    "authors": "Linas Beresna, Eugene Fiume",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847837",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Toward Prompt-to-Audio-Plugin: A Web-Native Runtime for Human–Generative AI Collaboration",
+    "authors": "Yuichi Yogo",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847860",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "A-MFO-Net: Geometry-Aware Attention for Mesh--Fourier Operator Networks in 3D Data Center Thermal-Fluid Simulation",
+    "authors": "Yidi Wang, Aik Beng Ng, Simon See, Frank Guan",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847831",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "DAGS: Disentangled Appearance-and-Geometry Steering of a Frozen Image DiT for Temporally Stabilized Generative Rendering",
+    "authors": "Karthik Mohan Kumar, Damian Andrysiak, Pedro Antonio Pena, Kunal Tyagi, Rama Harihara",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847818",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Fire &amp; Ice: Eye-Tracking Indicators of Task Demand in Controlled and Immersive VR",
+    "authors": "Ashley Colley, Henri Mella, Jari Kangas, Roope Raisamo, Jonna Häkkilä",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3843159",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Macro3DGS: Sharp 3D Gaussian Splatting of Macro-Scale Subjects from Sparse Focal Slices",
+    "authors": "Jaewoo Lee, Jinxiu Liang, Minggui Teng, Wangze Xu, Takashi Ijiri, Shin Ishihara, Yuta Asano, I-Chao Shen, Boxin Shi, Imari Sato",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847823",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "PointSieve: Enhancing Spatial Perception of Large Language Models for Long-Context 3D Object Detection",
+    "authors": "Junqing Chen, Yidi Li, Jun Xiao, Haiyong Jiang",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847865",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Align, then assign: Comparing Active vs. Passive Conversational Assistants on Clinician Workload and Agency During Care Quality Analysis",
+    "authors": "Hamzah Ziadeh, Lina Palaiodimou, Georgios Tsivgoulis, Izabel Antova, Dimitar Taskov, Terry Quinn, Robert Mikulik, Hendrik Knoche",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3843160",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "The Cards We've Been Dealt: Designing Obstruction Cards for Creating Design Fictions",
+    "authors": "Negin Hashmati, Thommy Eriksson",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3859348",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "LLMCFG-TGen: Using LLM-Generated Control Flow Graphs to Automatically Create Test Cases from Use Cases",
+    "authors": "Zhenzhen Yang, Chenhui Cui, Tao Li, Rubing Huang, Nan Niu, Dave Towey, Shikai Guo",
+    "publish": "ACM Transactions on Software Engineering and Methodology",
+    "url": "https://doi.org/10.1145/3872275",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "SemTex: Semantic Correspondence-Aware Single-Image Texture Synthesis for 3D Models",
+    "authors": "Yuchen Dou, Jianfeng Pang, Juncheng Liu",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847827",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "ChromaMotion: A Web-Based CAD Tool for Non-Screen Light-Reactive Wearable Animations",
+    "authors": "Jun He, Max Hattler",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847829",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Low-Rank Wave Splatting: Interactive Computer-Generated Holography from 3D Gaussian Splatting",
+    "authors": "Ryota Koiso, Keisuke Nonaka",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847819",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "SplatBench: Benchmarking Interaction with Gaussian Splatting on the Web",
+    "authors": "Adi Singhania, Leon Foo, Kan Chen, Chek Tien Tan",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847854",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Identity-Preserving Closed-Loop Tracking for Reasoning Video Segmentation",
+    "authors": "Zhihao Ma, Weiliang Meng, Longyu Jiang",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847817",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Motion Anything: Condition Guided Masking for Motion Generation",
+    "authors": "Zeyu Zhang, Yiran Wang, Wei Mao, Danning Li, Biao Wu, Zirui Song, Bohan Zhuang, Ian Reid, Richard Hartley",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847866",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "DragonMoCap: Monocular Video-based Motion Capture for Diverse Dragon Topologies",
+    "authors": "Zhongfei Qing, Xiaoxiang Zhao, Ling-Hao Chen, Zhongang Cai, Wenjia Wang, Yifan Wu, Qianying Liu, Wei Zeng, Bo Hu, Songnan Li",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847848",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Pose-Density-Based Motion Retiming for Anime-Style Tame-Tsume",
+    "authors": "Tomohiko Mukai, Hayato Okonogi, Akinobu Maejima",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847839",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Digital Inclusion in Crisis: Embodied Testimony, Civilian Rescue Narratives, and Digital Interaction in Gaza (2023-2025)",
+    "authors": "Hanan Adnan Shurrab, Kaarina Nikunen Nikunen",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3859350",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Creature Simulation Assisted by Local Frames of Reference",
+    "authors": "Xiao Zhai, Eston Schweickart, Gilles Daviet",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847835",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Silhouette- and Transparency-Aware Stylized Shading of Smoke",
+    "authors": "Kouji Miura, Kei Iwasaki",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847820",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "The Weight Is Over — Interactive Diffusion on Consumer GPUs",
+    "authors": "Frieder Ganz, Maximilian Müller",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847852",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Smart Sampa and the Moral Mediation of Urban Surveillance: Sociotechnical Tensions in a Smart City Initiative",
+    "authors": "Ligia Ribeiro dos Anjos, Merja Lina Marjanne Bauters, Pauliina Baltzar",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3843164",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Computing is a Humanism",
+    "authors": "Mark Bernstein",
+    "publish": "Proceedings of the 5th International Conference on Web Studies",
+    "url": "https://doi.org/10.1145/3860005.3860006",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "GenSS: Generative Supersampling for Real-Time Path Tracing",
+    "authors": "Manu Mathew Thomas, Snehal Tomar, Rama Harihara",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847815",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Extending Living Labs towards More-than-Human Design: a Reflective Practice Interview Study with I.N.S.E.C.T. collective",
+    "authors": "Katerina Cerna, Abdullah Tarik Celik, Patricia Csobánczi",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3843153",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Drag &amp; Hue: Live Image Visualization on the Web",
+    "authors": "Everardo Reyes",
+    "publish": "Proceedings of the 5th International Conference on Web Studies",
+    "url": "https://doi.org/10.1145/3860005.3860015",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "A Visual Simulation Model for Wet Fabric Translucency",
+    "authors": "Yuki Nakamura, Issei Fujishiro, Koya Narumi",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847821",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Explicit LOD-Conditioned Anisotropic Filtering for Neural Texture Compression",
+    "authors": "Shin Fujieda, Takahiro Harada",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847855",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Recall-Grounded Scenarios: An Approach for Studying Longitudinal User Experiences in Short Sessions",
+    "authors": "Md Aseer Intiser, Thomas Olsson, Amir Pakpour Haji Agha",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3859356",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Exploring the Media Multiverse in 2084",
+    "authors": "Cansu Çetin Er, Riku Haapaniemi, Mattia Thibault, Amber Maimon, Amirhosein Asghari Tavana, Asif Shaikh, Aygün Varol, Batu Aytemiz, Benedikt Morschheuser, Bruno Surace, Çağlar Genç, Danica Maier, Daniel Fernández Galeote, Daniil Doyno, Digdem Sezen, Donald Degraen, Eve Weston, Iddo Yehoshua Wald, Isaac Naor, Jaana Mäkinen, Johanna Virkki, Jonathan Stief, Juho Hamari, Mark Kaunisto, Mila Bujić, Nancy Seidler, Nima Sharafi Rohani, Oğuz 'Oz' Buruk, Pelin Aytemiz Karslı, Runjie Xie, Sandra Birnstiel, Tanja Vihriälä, Tonguç Sezen, Xinyi Tu",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3843158",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "When Constraints Shape Development: Building Gamified Systems in University–Industry Settings",
+    "authors": "Juho Mattila, Pasi Karppinen",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3843168",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Creative Couture: Preserving Design Intent in Fashion Visualization",
+    "authors": "Arushi Jain, Shubham Paliwal, Monika Sharma, Vikram Jamwal",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847863",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Drawing Mirror",
+    "authors": "Yantong Xie, Daniel Cardoso Llach",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847856",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Emergence of New Behaviors in Agentic AI Societies",
+    "authors": "Luca Maria Aiello",
+    "publish": "Proceedings of the 5th International Conference on Web Studies",
+    "url": "https://doi.org/10.1145/3860005.3860007",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Automatic Morton Spatial Compilation for Production Rendering and Visualization",
+    "authors": "Rabia Rahou",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847813",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Explainability as User-Centered Socio-Technical Sensemaking in High-Stakes AI Systems: A Three-Stage Framework Based on Non-Technical Professionals’ Practices",
+    "authors": "Shuren Yu, Sihan Wang, Jiayan Liu",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3843170",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Shape-Aware Diffusion for Nighttime Human Shadow Removal",
+    "authors": "Zhihao Ma, Weiliang Meng, Xixi Zhao, Rongtao Xu, Longyu Jiang",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847816",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Talk to You Tomorrow: Design Fiction Vignettes of Everyday Life with Virtual Companions",
+    "authors": "Negin Hashmati",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3843169",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Characterizing the Usage and Performance Impact of Java Reflection: An Empirical Study—RCR Report",
+    "authors": "Miguel Garcia, Francisco Ortin",
+    "publish": "ACM Transactions on Software Engineering and Methodology",
+    "url": "https://doi.org/10.1145/3861084",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Could Robot Pets Support Well-Being at School? Insights from High School Students",
+    "authors": "Marketta Heikkilä, Salla Jarske, Aino Ahtinen",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3859353",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Multi-View Phase Masking for Hologram Compression",
+    "authors": "Hiroki Kojima, Ryosuke Watanabe, Ryota Koiso, Haruhisa Kato, Keisuke Nonaka",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847828",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "“From Strategic Opportunity to Uncertainty” Digital Competence and Metaverse Readiness in a Regional Business Ecosystem",
+    "authors": "Ruut Tikkanen, Fariha Tabassum, Hannele Lampela, Juho Mattila, Ekaterina Gilman, Netta Iivari",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3843163",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "The Wrong Archive: Comics as the Web’s Missing Corpus",
+    "authors": "Ilan Manouach",
+    "publish": "Proceedings of the 5th International Conference on Web Studies",
+    "url": "https://doi.org/10.1145/3860005.3860008",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "How Fast Can a Neural SDF Render? A System Study of Direct Rendering and Interacting Optimizations",
+    "authors": "Linxu Guo, Yutaka Ohtake, Tatsuya Yatagawa, Tetsuya Shimmyo, Shoichiro Hosomi, Kazutoshi Miyamoto",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847846",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Local Content-Style Control for Diffusion-based Image Stylization",
+    "authors": "Amir Semmo",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847814",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "A Web Tool For Immersive Ground Water Data Visualization",
+    "authors": "Ben Crulis, Arnaud Martin, Lucile Armand, Megane Demgne, Cyril de Runz",
+    "publish": "Proceedings of the 5th International Conference on Web Studies",
+    "url": "https://doi.org/10.1145/3860005.3860011",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "authors": "N/A",
+    "publish": "N/A",
+    "url": "https://doi.org/10.1145/3843148",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Multimodal Cues for Immersion in Virtual Reality: A Comparative User Study",
+    "authors": "Tommi Kiianmies, Petra Nurmela, Ashley Colley, Zhengya Gong, Jonna Häkkilä",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3843155",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "FACET: A Data-Efficient Regional Parametric Head Model",
+    "authors": "Mathieu Lamarre, Elly Akhoundi, Thibault Goyallon, Patrick Anderson, Étienne Danvoye",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847830",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "HySS: Spherical Pose-Scale Optimization for Sparse Indoor Panoramas via Foundation Depth Priors",
+    "authors": "Giovanni Pintore, Uzair Shah, Enrico Gobbetti, Marco Agus",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847842",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Usability or Morphological Similarity? Locomotion Mechanics and Embodiment in Non-Human Avatars",
+    "authors": "Salik Tariq, Laura Cosio",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3859351",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Everyday AI Needs Validation: A Facet-Based Model, with AI Simulated Patients as a Case Study",
+    "authors": "Ian Hakkinen, Helen T Sullivan, Natalia Murinova, Markku Häkkinen",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3859355",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "BIFE: Better Interaction, Fewer Errors for Minute-Long Video Generation",
+    "authors": "Zeyu Zhang, Jinyuan Mao, Shuning Chang, Yuanyu He, Yizeng Han, Jiasheng Tang, Fan Wang, Bohan Zhuang",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847836",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "ReqSeek: Transformer-Based Automatic Requirements Identification for Building Large Requirements Datasets",
+    "authors": "Mohammad Kasra Habib, Umm-e-Habiba, Daniel Graziotin, Stefan Wagner",
+    "publish": "ACM Transactions on Software Engineering and Methodology",
+    "url": "https://doi.org/10.1145/3872101",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Gaussian Image Steganography via Parameter-Domain Keyed Embeddings",
+    "authors": "Tong Wu, Runze Cheng, Xiaoyue Fan, Kaan Akşit",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847833",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "💓Heartian: Physiology-Aware Relightable Gaussian Head Avatar",
+    "authors": "Xiaoyue Fan, Jose Echevarria, Akshay Paruchuri, Kaan Akşit",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847838",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Training-Free Physics-Guided Video Diffusion for Interactive Soccer Shooting Games",
+    "authors": "Leon Shieh, Jia Li, Tien Tsin Wong, Jianfei Cai",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847826",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Illusion3D: 3D Multiview Illusion with 2D Diffusion Priors",
+    "authors": "Yue Feng, Vaibhav Sanjay, Spencer James Lutz, Yi-Ting Chen, Haowen Liu, Songwei Ge, Badour Albahar, Jia-Bin Huang",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847850",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "\"It's Not a Real Person That Actually Cares About You\": Young People's Perceptions and Use of Virtual Companions",
+    "authors": "Negin Hashmati, Therése Skoog, Mohammad Obaid, Thommy Eriksson",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3843152",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "An Interactive Web Platform for Accessing and Exploring Standardized Non-Medical Health Factors Data",
+    "authors": "Camelia Bencheqroun, Christabel Yohanna Afari-Acquah, Jia Li Dong, Adil Alaoui, Imad Saleh",
+    "publish": "Proceedings of the 5th International Conference on Web Studies",
+    "url": "https://doi.org/10.1145/3860005.3860012",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Proceedings of the 5th International Conference on Web Studies",
+    "authors": "N/A",
+    "publish": "N/A",
+    "url": "https://doi.org/10.1145/3860005",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Where Does the Credit Go, and Who Carries the Cost? Attribution and Integration Labour in AI-Assisted Group Work",
+    "authors": "Moses Nderemani, Jussi Okkonen, Markku Turunen",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3843166",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Human-Machine Dialogue as a Creative Research Method in Information and Communication Science: Configuration, Adjustment and Knowledge Process",
+    "authors": "Josephine Christmann, Sarah Labelle",
+    "publish": "Proceedings of the 5th International Conference on Web Studies",
+    "url": "https://doi.org/10.1145/3860005.3860010",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Edge-Gradient Consistency as a Supplement to Hessian-Based Adaptive Spherical Harmonics Light Probe Grid Refinement",
+    "authors": "Nguyen Hoang Anh, Yoshinori Dobashi",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847853",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Zizizi and Me – A speculative appropriation of a digital mailbox",
+    "authors": "Seçil Uğur Yavuz",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3843149",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Hologram Representation via Quadratic Phase Gaussian Splatting",
+    "authors": "Haolong Wang, Yicheng Zhan, Kaan Akşit, Simeng Qiu",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847858",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "SplatBus: A Gaussian Splatting Viewer Framework via GPU Interprocess Communication",
+    "authors": "Yinghan Xu, Théo Morales, John Dingliana",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847851",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "When Privacy Cannot Be Seen: Speculating Equitable Privacy Awareness for Visually Impaired People",
+    "authors": "Fatereh Tondro, Marzia Alizada, Asreen Rostami",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3843161",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Rethinking Accessibility in AI-Powered Public-Service Chatbots",
+    "authors": "Ahmad Ronaghikhameneh, Mirkka Forssell, Markku Turunen",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3843167",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "When Heat Becomes a Healthcare Challenge: Climate Resilience Workshops for Medical and Dental Specialists",
+    "authors": "Mirkka Forssell",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3859349",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Designing a capital-based employability game to support reflection on education-to-work transitions",
+    "authors": "Galina Zvereva, Yulia Shumilova, Dung Nguyen, Bernardo Quirola Penaherrera, Yuzhuo Cai, Emma Pretty, Georgina Guillen, Daniel Fernandez Galeote",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3859354",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Become the Beast: Exploring Human-Quadruped Locomotion for Exergames",
+    "authors": "Shamit Ahmed, Prabhav Bhatnagar, Perttu Hämäläinen",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3843165",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Human-Centered Perspectives on the Role of AI in Accessibility",
+    "authors": "Markku Häkkinen, Jason White, Helen Sullivan, Shrirang Sahasrabudhe",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3843162",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Gamified Sustainable Consumption Apps as Computer-Supported Collaborative Learning Ecologies for Critical Digital Literacy",
+    "authors": "Georgina Guillen, Juho Hamari",
+    "publish": "Proceedings of the 29th International Academic Mindtrek Conference",
+    "url": "https://doi.org/10.1145/3843148.3859352",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Image-to-Image Diffusion as a Critical Framework for Examining Algorithmic Bias and Cultural Heritage",
+    "authors": "Dora Ben Lamine",
+    "publish": "Proceedings of the 5th International Conference on Web Studies",
+    "url": "https://doi.org/10.1145/3860005.3860014",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Comparing Rodrigues Vectors and 6D Rotation Representations for Laplacian Motion Stitching",
+    "authors": "Ryosuke Higasayama, Hideki Todo, Jongseong Gwak",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847843",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Sensitivity as an Arbitrary Output Variable for Differentiable Rendering",
+    "authors": "Linas Beresna, Eugene Fiume",
+    "publish": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+    "url": "https://doi.org/10.1145/3829339.3847832",
+    "source": "ACM",
+    "abstract": "None"
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "date": "2026-11-28",
+    "title": "LLMCFG-TGen: Using LLM-Generated Control Flow Graphs to Automatically Create Test Cases from Use Cases",
+    "authors": "Zhenzhen Yang, Chenhui Cui, Tao Li, Rubing Huang, Nan Niu, Dave Towey, Shikai Guo",
+    "publish": "ACM Transactions on Software Engineering and Methodology",
+    "url": "https://doi.org/10.1145/3872275",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "LLMCFG-TGen：利用大语言模型生成的控制流图从用例自动创建测试用例",
+    "abstract_zh": "None"
+  }
+]
