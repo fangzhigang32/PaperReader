@@ -1,0 +1,156 @@
+[
+  {
+    "date": "2026-11-30",
+    "title": "Is Evolution Worth Its Tokens? A Token-Fair Study of LLM Program Search",
+    "authors": "Wujiang Xu, Jiaojiao Han, Minghao Guo, Haolong Jia, Zhuoran Yin, Mingyu Jin, Julian McAuley, Dimitris N. Metaxas",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2611.40326v1",
+    "source": "arXiv",
+    "abstract": "Large language models (LLMs) now search for programs that solve optimization problems by writing them, testing them on public cases and revising them. Searches spend one token budget in different ways. Archive-based evolution carries archived programs in every prompt, best-of-N never revises a program, and refinement revises one program at a time on its public feedback. We compare these allocations under one token ledger per problem that charges every call and prices each tested program in tokens. Our probe is FlashEvolve, which spends the budget on short refinement attempts that build on the best program, stop on a stall and restart, by rules that need no model call. In a pre-registered batch on 40 ALE-Bench problems with Claude Sonnet 4.6, the official five public cases and the benchmark's own scoring rules, FlashEvolve scores 140 points above our port of ShinkaEvolve and 116 above best-of-N at 600k tokens. Refinement from the statement alone scores 158 and 133 points above them, and starting attempts from the best program adds no separated gain. Both refinement searches score about 200 points above OpenEvolve. Pooled over ALE-Bench, CO-Bench and ten contests held after the model's knowledge cutoff, the leads over the port and best-of-N are 0.75 and 0.65 within-problem standard deviations. The archive raises the token price of each program, and the port also gains less from each program it tests. Our code is available at https://github.com/WujiangXu/flashevolve.",
+    "title_zh": "进化是否值得其代币？一项关于LLM程序搜索的代币公平研究",
+    "abstract_zh": "大型语言模型（LLMs）现在通过编写程序、在公共案例上测试它们并修改程序来寻找解决优化问题的方案。搜索以不同方式消耗一个令牌预算。基于档案的进化在每个提示中都携带已归档的程序，best-of-N从不修改程序，而改进方法则根据公共反馈一次修改一个程序。我们在每个问题一个令牌账本的情况下比较这些分配方式，该账本对每次调用收费，并以令牌为单位对每个测试的程序计价。我们的测试工具是FlashEvolve，它在简短的改进尝试上消耗预算，这些尝试建立在最佳程序的基础上，在停滞时停止并重新启动，遵循无需模型调用的规则。在针对40个ALE-Bench问题的预注册批次中，使用Claude Sonnet 4.6，官方五个公共案例和基准自身的评分规则，FlashEvolve比我们移植的ShinkaEvolve高出140分，比best-of-N在60万令牌时高出116分。仅从问题描述开始的改进方法比它们分别高出158分和133分，而从最佳程序开始尝试则没有带来额外收益。两种改进搜索方法都比OpenEvolve高出约200分。在ALE-Bench、CO-Bench和模型知识截止后举行的十个比赛的综合数据中，相对于移植版本和best-of-N的领先优势分别为0.75和0.65个问题内标准差。档案提高了每个程序的令牌价格，移植版本从测试的每个程序中获得的收益也较少。我们的代码可在https://github.com/WujiangXu/flashevolve获取。"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Teal: Verifiable Kernel Compilation through Instruction-Centric Lifting",
+    "authors": "Shriram Chandran, Alexandru Calotoiu, Marcin Copik, Torsten Hoefler",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2611.41077v1",
+    "source": "arXiv",
+    "abstract": "High-performance tensor kernel compilation faces a two-sided challenge as accelerator hardware diverges. Kernel authors need a way to express target-specific execution schedules without manually encoding low-level pointer addressing, memory layouts, or assembly intrinsics, while compiler engineers need a way to realize schedules on new architectures without requiring custom lowering and transformation passes for every ISA. We present Teal, a two-sided programming model and compiler that treats both the target architecture's hardware specification and the kernel's schedule as programmable inputs to a shared compilation pipeline. On the machine side, a reusable dialect program specifies a target's processor description, memory hierarchy, instruction set, and synchronization protocols. On the client side, a kernel program composes that declared vocabulary over symbolic tensor views using generic operators, processor scopes, and data dependencies. Rather than recovering machine instructions from loop nests, the Teal compiler performs compositional instruction-centric lifting: it combines the machine dialect and client schedule to automatically derive and statically verify tile loops, physical data layouts, memory and register addresses, data dependencies, and synchronization validity. Supporting a new accelerator or instruction set therefore requires programming only its dialect specification and bindings, while reusing the lifting, verification, and composition compiler to provide a compact, statically checked kernel language for a client. We evaluate Teal across heterogeneous architectures and kernels, demonstrating that Teal can represent schedules that match or outperform hand-optimized vendor baselines while enabling high compiler reuse and rapid kernel synthesis on complex pipelines.",
+    "title_zh": "Teal: 通过以指令为中心的转换实现可验证的内核编译",
+    "abstract_zh": "高性能张量内核编译面临着加速器硬件分化的双重挑战。内核作者需要一种方法来表达特定目标的执行计划，而不必手动编码低级别的指针寻址、内存布局或汇编内联函数，同时编译器工程师需要一种方法能够在新架构上实现这些计划，而不需要为每个指令集架构(ISA)定制专门的降级和转换流程。我们提出了Teal，一个双方面的编程模型和编译器，它将目标架构的硬件规范和内核的调度都作为共享编译流程的可编程输入。在机器端，可重用的方言程序指定了目标处理器的描述、内存层次结构、指令集和同步协议。在客户端，内核程序使用通用操作符、处理器范围和数据依赖关系，在符号张量视图上组合这些声明的词汇。Teal编译器不是从循环嵌套中恢复机器指令，而是执行组合式的以指令为中心的提升：它结合机器方言和客户端调度，自动推导并静态验证平铺循环、物理数据布局、内存和寄存器地址、数据依赖关系以及同步有效性。因此，支持新的加速器或指令集只需要编程其方言规范和绑定，同时重用提升、验证和组合编译器，为客户端提供一种紧凑的、静态检查的内核语言。我们在异构架构和内核上评估了Teal，证明Teal能够表示与手动优化的供应商基线相匹配或更优的调度计划，同时实现高编译器重用和在复杂流程上的快速内核合成。"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Two Views, One Fix: Multi-Modal Learning for Automated Vulnerability Repair",
+    "authors": "Noah Frontzkowski, Emanuele Iannone, Riccardo Scandariato",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2611.40698v1",
+    "source": "arXiv",
+    "abstract": "Many vulnerabilities require edits in non-contiguous code regions that are connected by control- and data-flow dependencies. Token sequences represent these dependencies poorly. In a comparison of 24 source-level approaches, those that use code structure serialize it into tokens, use it to guide attention, or use it to select prompt content. None passes the graph itself to the repair model. We present GraphT5, a graph-augmented Transformer for Automated Vulnerability Repair. GraphT5 reads two views of a vulnerable function: its source code and a Vulnerability Dependence Graph (VDG), a slice of the Code Property Graph that keeps the dependencies relevant to repair. A CodeT5-initialized text encoder and a VDG encoder feed a decoder with gated dual cross-attention. We evaluate GraphT5 on 2,411 C/C++ test samples from three datasets. It outperforms VulMaster by an average relative improvement of 17.1% in Exact Match, 19.6% in BLEU-4, and 8.1% in CodeBLEU, and exceeds zero-shot GPT-4o and Gemini 2.5 Pro in static similarity on two datasets. Under dynamic validation, GraphT5 produces plausible patches for 12 of 81 Vul4C vulnerabilities, tied with the best baseline, and test-passing patches for 15 of 35 Vul4J cases, the third-highest reported total.",
+    "title_zh": "双视角，一修复：自动化漏洞修复的多模态学习",
+    "abstract_zh": "许多漏洞需要对非连续代码区域进行编辑，这些区域通过控制流和数据流依赖关系相互连接。标记序列无法很好地表示这些依赖关系。在对24种源代码级别方法的比较中，那些使用代码结构的方法将其序列化为标记，用于引导注意力或选择提示内容。没有一种方法将图本身传递给修复模型。我们提出了GraphT5，这是一种用于自动化漏洞修复的图增强Transformer模型。GraphT5读取易受攻击函数的两个视图：其源代码和漏洞依赖图(VDG)，这是代码属性图的一个切片，保留了与修复相关的依赖关系。一个由CodeT5初始化的文本编码器和一个VDG编码器通过门控双交叉注意力机制为解码器提供信息。我们在三个数据集的2,411个C/C++测试样本上评估了GraphT5。在精确匹配方面，它比VulMaster平均相对提高了17.1%；在BLEU-4方面提高了19.6%；在CodeBLEU方面提高了8.1%。在两个数据集上，它在静态相似性方面超越了零样本GPT-4o和Gemini 2.5 Pro。在动态验证下，GraphT5为81个Vul4C漏洞中的12个生成了合理的补丁，与最佳基线持平；为35个Vul4J案例中的15个生成了测试通过的补丁，这是报告的第三高总数。"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "BTAE: Bottom-Up Traceable Agentic Engineering via Deterministic Knowledge Graphs and Four-Dimensional Epistemic Governance",
+    "authors": "Zhengshuai Yang, Changyun Li",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2611.40640v1",
+    "source": "arXiv",
+    "abstract": "Autonomous coding agents accelerate localized patch synthesis, yet sustaining repository-level software evolution across multi-turn edits requires preserving verifiable links among specifications, architectural boundaries, source symbols, and test executions. Existing scaffolds conflate self-reported metadata, static file checks, and historical test outcomes with currently valid evidence, letting stale test runs, silent architectural drift, risk self-downgrades, and unverified host claims pass completion gates while flooding agent contexts. We decouple structural facts from governance authority by tracking a four-dimensional epistemic state-design approval, implementation mapping, verification execution, and ATMS-sliced defeasible validity-for every logical engineering entity, and introduce Bottom-Up Traceable Agentic Engineering (BTAE) and its Engineering Protocol Engine (EPE), pairing an atomic Directory-Merkle Engineering Knowledge Graph (EKG) with a fail-closed Engineering Governance Plane (EGP). EPE derives policy-enforced risk floors and global protected paths from EKG blast radii, assembles bounded contexts with fail-closed caching, enforces Ed25519 approvals and time-bounded ADR waivers, and binds JUnit artifacts to SHA-256 manifests, ATMS slices separating undercut from rebutted failures, and hash-chain audit logs. Evaluated on the self-hosted 7,338-LOC EPE repository (426 nodes, 368 tests) and a 620-trial fault-injection benchmark (14 families, 560 adversarial + 60 valid), EPE achieves 10/10 byte-identical rebuilds in 132.2 ms (57.5 ms incremental), lowers conditional false acceptance from 49.5% (Git+CI+static stack B3) to 11.1% (95% CI 8.7-13.9) under anchored policy boundaries (25.4% with local risk floors) with 0/60 false rejections on valid workflows, compresses contexts by 97.6% vs. full repo, and shrinks ATMS slices by 78.9%, while quantifying 15/15 lazy-loading blocks.",
+    "title_zh": "BTAE：通过确定性知识图谱和四维认识论治理的自下而上可追溯智能体工程",
+    "abstract_zh": "自主编码代理加速了本地补丁合成，但在多轮编辑过程中维持存储库级别的软件演化需要保留规范、架构边界、源符号和测试执行之间的可验证链接。现有框架将自报告的元数据、静态文件检查和历史测试结果与当前有效证据混为一谈，导致过时的测试运行、无声的架构漂移、风险自我降级和未经验证的主机声明通过完成关卡，同时淹没了代理的上下文。我们通过跟踪每个逻辑工程实体的四维认知状态——设计批准、实现映射、验证执行和ATMS切片的可撤销有效性——将结构事实与治理权限解耦，并引入了自下而上的可追踪代理工程（BTAE）及其工程协议引擎（EPE），将原子目录-默克尔工程知识图（EKG）与故障关闭的工程治理平面（EGP）配对。EPE从EKG爆炸半径中派生强制执行的风险底线和全局保护路径，使用故障关闭缓存组装有界上下文，强制执行Ed25519批准和有时间限制的ADR豁免，并将JUnit工件绑定到SHA-256清单、ATMS切片（区分被削弱和被反驳的失败）和哈希链审计日志。在自托管的7,338行代码的EPE存储库（426个节点，368个测试）和620次试验的故障注入基准（14个家族，560个对抗性+60个有效）上评估，EPE在132.2毫秒内实现了10/10字节相同的重建（57.5毫秒增量），在锚定策略边界下将条件性假接受率从49.5%（Git+CI+静态堆栈B3）降低到11.1%（95% CI 8.7-13.9）（使用本地风险底线为25.4%），对有效工作流程的0/60次假拒绝，与完整存储库相比压缩上下文97.6%，并将ATMS切片缩小78.9%，同时量化了15/15个延迟加载块。"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Information Needs in Code Review: What Can an Agent's Trajectory Answer?",
+    "authors": "Hannah Estes, Saba Khanmohammadi, Amirali Rayegan, Rujuta Palimkar, Wesley Assunção",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2611.40622v1",
+    "source": "arXiv",
+    "abstract": "Coding agents open pull requests (PRs) at scale, and many are merged with minimal human review, yet people remain accountable for what gets merged. When review is skipped or left to agents, teams lose what PRs provide beyond defect detection: understanding, rationale, and knowledge transfer. Behind each agent-authored PR lies an execution trajectory recording what the agent read, changed, ran, and abandoned. Conventional review surfaces only the diff and the agent's own description. While raw trajectories are often too long for practical use during code review, they should be converted into context to support human readability and engagement. By mapping reviewer information needs from prior code-review literature to identify what information a trajectory can supply and a diff alone cannot. Using this mapping, we propose a method to create short, extracted summaries in which each item is traceable to its corresponding trajectory steps. We adapt CAFE(S), a framework for assessing the context provided to coding agents (i.e., clarity, actionability, fidelity, efficiency, and security), to the summaries extracted for reviewers, human or not. We argue that such evidence must distinguish between what the agent claims and what its recorded tool outputs show, including whether each check was part of the project's own tests or a script the agent wrote, since passing checks alone does not establish correctness. Lastly, a research agenda is presented to test this context with human reviewers and agentic reviewers.",
+    "title_zh": "代码审查中的信息需求：代理的轨迹能回答什么？",
+    "abstract_zh": "编码代理大规模地创建拉取请求(PR)，许多请求在极少人工审查的情况下被合并，但人们对合并的内容仍负有责任。当审查被跳过或留给代理处理时，团队失去了PR除缺陷检测之外的其他价值：理解、理由和知识传递。在每个代理生成的PR背后，都记录着一条执行轨迹，展示了代理阅读、修改、运行和放弃的内容。传统的审查仅显示差异(diff)和代理自身的描述。虽然原始轨迹在代码审查过程中往往过长而不实用，但应将其转换为支持人类可读性和参与度的上下文。通过将先前代码审查文献中的审查者信息需求映射到轨迹可以提供而差异单独无法提供的信息。利用这种映射，我们提出了一种创建简短提取摘要的方法，其中每个项目都可以追溯到其对应的轨迹步骤。我们将CAFE(S)框架（一个用于评估提供给编码代理的上下文的框架，即可清晰性、可操作性、保真度、效率和安全性）适应于为审查者（无论是人类还是代理）提取的摘要。我们认为，此类证据必须区分代理的声明与其记录的工具输出所显示的内容，包括每个检查是项目自身测试的一部分还是代理编写的脚本，因为仅通过检查并不能确立正确性。最后，我们提出了一个研究议程，旨在用人类审查者和代理审查者测试这种上下文。"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "DUPLEX: A Dual-Plane Architecture for Monitored and Staged Repo-Level Code Repair",
+    "authors": "Yinuo Deng, Kaiyu Deng, Hanchen Wang, Longbin Lai, Shiqi Yang, Ying Zhang",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2611.40186v1",
+    "source": "arXiv",
+    "abstract": "Recent advances in large language model (LLM)-driven agents have significantly improved software repair automation. While state-of-the-art LLMs achieve strong results, mainstream LLMs are more affordable but often struggle with repo-level repair due to limited controllability and weak long-horizon progress management. We introduce \\textsc{DUPLEX}, an end-to-end repo-level repair agent with a two-plane architecture: a Monitor Plane for stagnation detection and context backoff, and a Worker Plane for staged repair under independent contexts with controlled communication. On SWE-bench Verified, \\textsc{DUPLEX} improves repair accuracy by 10.0\\% over baseline methods with open-source models. These results demonstrate that agent architecture can substantially improve repo-level repair performance across open-source models of different scales.",
+    "title_zh": "DUPLEX：一种用于监控和分阶段仓库级代码修复的双平面架构",
+    "abstract_zh": "基于大型语言模型(LLM)驱动的代理最近的发展显著提高了软件修复自动化水平。虽然最先进的LLM取得了良好的效果，但主流LLM虽然更实惠，却常常因可控性有限和长期进度管理能力不足而难以进行仓库级别的修复。我们引入了DUPLEX，这是一个端到端的仓库级修复代理，采用双平面架构：监控平面用于停滞检测和上下文回退，工作平面用于在独立上下文中进行分阶段修复，并实现可控的通信。在SWE-bench Verified上，DUPLEX比使用开源模型的基线方法提高了10.0%的修复准确率。这些结果表明，代理架构可以显著提高不同规模开源模型的仓库级修复性能。"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "FormalWeaver: Dependency-Aware Translation of Formal Repositories at Scale",
+    "authors": "Hantao Lou, Alok Singh",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2611.40218v1",
+    "source": "arXiv",
+    "abstract": "AI agents are increasingly capable of generating formal code and proofs under given specifications, but repository construction requires coherence of specifications and proofs across dependencies, beyond isolated theorem completion. Existing evaluations largely focus on declaration-level success and therefore do not directly measure whether an agent can preserve source coverage, specification semantics, and proof correctness together while growing an integrated repository. We study this gap through formal repository translation, where the task is to translate formal source repositories into another formal language. We introduce FormalWeaver, a source-grounded pipeline that translates dependency-ready items against frozen upstream representations and interfaces, with compiler-guided repair scoped to the current item. Applied to Flocq, a Coq library for floating-point reasoning, the pipeline produces FloatSpec, a Lean port with 58 core files, 5,075 indexed items, and 194,704 lines of Lean code. We further conduct controlled experiments comparing FormalWeaver with different translation strategies on submodules of the Flocq translation task. We evaluate two aspects in sequence: whether a translation compiles and, for those that compile, whether it is semantically aligned with the source. Their conjunction defines translation accuracy. The results show that FormalWeaver substantially improves translation accuracy over simpler translation strategies.",
+    "title_zh": "FormalWeaver：大规模形式化仓库的依赖感知翻译",
+    "abstract_zh": "AI代理在给定规范下生成正式代码和证明的能力日益增强，但仓库构建需要在依赖项之间保持规范和证明的一致性，这超出了孤立的定理完成。现有的评估主要集中在声明级别的成功，因此不能直接衡量代理在扩展集成仓库时是否能同时保持源代码覆盖率、规范语义和证明正确性。我们通过正式仓库翻译研究这一差距，任务是将正式源代码仓库翻译成另一种形式语言。我们介绍了FormalWeaver，一个基于源的流水线，它针对冻结的上游表示和接口翻译依赖就绪项，并通过编译器指导的修复限定在当前项。应用于Flocq（一个用于浮点推理的Coq库），该流水线生成了FloatSpec，一个包含58个核心文件、5,075个索引项和194,704行Lean代码的Lean移植版本。我们进一步进行了对照实验，比较了FormalWeaver在Flocq翻译任务子模块上采用的不同翻译策略。我们依次评估两个方面：翻译是否能编译，以及对于能编译的翻译，其是否与源代码语义对齐。这两者的结合定义了翻译准确性。结果表明，与更简单的翻译策略相比，FormalWeaver显著提高了翻译准确性。"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "BECOS: Consolidating Session Evidence for Coding Teams",
+    "authors": "Nikhil Kumar Jha, Amitoj Cheema",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2611.40983v1",
+    "source": "arXiv",
+    "abstract": "Developers inherit each other's code, but not the reasons behind it, which stay in past coding-agent sessions. BECOS (Bidirectional Episodic Consolidated Over Sessions) turns those sessions into claims, such as decisions, requirements and findings, each kept with who stated it, whether it was proposed, adopted or tested, and its source session, and gives a later task a small packet of that evidence. We evaluated BECOS on five benchmarks. Team questions: on a real team's questions whose answers existed only in past sessions, an agent with BECOS was correct in 8 of 9 runs, against none without memory. Where the answer took a long investigation, it used 82% fewer tokens at 70% lower cost. Mobility: over ten sequential coding tasks, the final code passed about 18 of 21 hidden tests with BECOS, against 14 without. RAG in a Trenchcoat: BECOS scored highest of the memory systems compared on all four stated-rule tests, following a rule buried in 24 sessions in 67% of answers against 30%. LoCoMo: with a tenth of the text or less, BECOS beat the whole conversation by 7 to 11 points with one answer model and matched it with another. BEAM: with about 2% of the tokens, BECOS led on all ten abilities under the same prompt, and in 13 of 20 conversations under BEAM's own setup. Keeping each claim's source and status lets a small packet stand in for a long history, most of all where no note, commit or code holds the answer.",
+    "title_zh": "BECOS：为编码团队整合会话证据",
+    "abstract_zh": "开发者会继承彼此的代码，但不会继承代码背后的原因，这些原因保留在过去的编码代理会话中。BECOS（双向会话式合并记忆）将这些会话转化为声明，如决策、要求和发现，每个声明都记录了提出者、状态（提议、采纳或测试）及其来源会话，并为后续任务提供一小部分证据。我们在五个基准测试上评估了BECOS。团队问题：对于真实团队的问题（答案仅存在于过去的会话中），使用BECOS的代理在9次运行中有8次回答正确，而没有记忆的代理则全部错误。当答案需要大量调查时，BECOS使用的令牌减少了82%，成本降低了70%。移动性：在十个顺序编码任务中，使用BECOS的最终代码通过了约21个隐藏测试中的18个，而没有BECOS的通过了14个。外套中的RAG：在所有四个明确规则测试中，BECOS在比较的记忆系统中得分最高，在67%的回答中遵循了埋藏在24个会话中的规则，而没有记忆的只有30%。LoCoMo：使用十分之一或更少的文本，BECOS用一个回答模型比整个对话高7到11分，用另一个模型与整个对话持平。BEAM：使用约2%的令牌，BECOS在相同提示下在所有十项能力上领先，在BEAM自身设置的20个对话中有13个领先。保留每个声明的来源和状态，使得一小部分证据可以代表漫长的历史，特别是在没有任何笔记、提交或代码包含答案的情况下。"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "sail-x86: Formalizing x86-64 for Full-System Execution and Machine-Code Verification",
+    "authors": "Rui Ueyama, Takahiro Shinagawa",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2611.40606v1",
+    "source": "arXiv",
+    "abstract": "Executable formal specifications support reliable emulation, binary analysis, and formal verification of machine code. However, existing x86-64 specifications remain incomplete, and direct translations of instruction pseudocode introduce data-dependent branches that increase path exploration during symbolic execution. We present sail-x86, to our knowledge the most comprehensive executable formal specification of x86-64, written in Sail. It covers 96% (4,043 of 4,218) of the instructions in Intel's architecture manual and key system features including paging, exception handling, and virtualization. We construct and validate sail-x86 through large language model (LLM)-assisted translation, manual review, hardware differential testing, and full-system execution. Its emulator boots unmodified Linux and Windows 95 and runs a guest using Linux KVM. Validation also revealed a bug in Intel's architecture manual and a case where Linux relies on behavior that the manual leaves undefined. To reduce path exploration during symbolic execution, we use equivalence-checked refactoring to reduce data-dependent branching in the specification. To demonstrate the utility of sail-x86 for machine-code verification, we extract 5,446 straight-line blocks from the handwritten assembly of seven widely used programs and ask an LLM to propose shorter rewrites. sail-x86 proves 714 of the proposals equivalent to the originals and refutes 41 with concrete counterexamples.",
+    "title_zh": "sail-x86：为全系统执行和机器码验证形式化x86-64",
+    "abstract_zh": "可执行的形式规范支持机器码的可靠模拟、二进制分析和形式验证。然而，现有的x86-64规范仍然不完整，并且指令伪代码的直接翻译会引入数据相关分支，增加了符号执行期间的路径探索。我们提出了sail-x86，据我们所知，这是最全面的x86-64可执行形式规范，使用Sail编写。它涵盖了Intel架构手册中96%的指令（4,218条中的4,043条）以及关键系统功能，包括分页、异常处理和虚拟化。我们通过大型语言模型（LLM）辅助翻译、人工审查、硬件差异测试和全系统执行来构建和验证sail-x86。其模拟器可以启动未经修改的Linux和Windows 95，并使用Linux KVM运行客户机。验证还揭示了Intel架构手册中的一个错误，以及Linux依赖手册中未定义行为的情况。为了减少符号执行期间的路径探索，我们使用等价检查重构来规范中的减少数据相关分支。为了展示sail-x86在机器码验证中的实用性，我们从七个广泛使用的程序的手写汇编中提取了5,446个直线块，并要求大型语言模型提出更短的改写。sail-x86证明了714个提案与原始代码等价，并用具体反例反驳了41个。"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "BiArbiter: Anchored One-Pass Bidirectional Multimodal Scoring for Unified Routing, Verification, and Decision-Making",
+    "authors": "Haoyue Peng, Yuan Liu, Fanliang Hu, Lei Huang, Wenli Cai",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2611.40421v1",
+    "source": "arXiv",
+    "abstract": "Knowledge-based pipelines rely on four coupled decision primitives--checker routing, candidate ranking, trajectory verification, and multimodal choice. Current systems either deploy fragmented specialists or invoke generative chain-of-thought judges with multi-second latency and poor score calibration, while naive fine-tuning causes parameter drift and erodes unseen-domain transfer. We propose BiArbiter-4B on hybrid-attention H2O-Lightning-4B, unmasking its eight full-attention layers for bidirectional one-pass scalar readout from two terminal vocabulary rows without autoregressive decoding. Four-stage zero-overlap low-rank adaptation with asymmetric negative gating and L2 parameter anchoring unifies all four primitives in one frozen 4B checkpoint, cutting squared weight drift by 30.6%. At 1,024 tokens, scoring takes 132.6 ms (40.4-80.1 times faster than same-backbone chain-of-thought judging) with native expected calibration error of 0.030-0.043 on routing, research verification, and visual choice. Across 11 benchmarks, it beats the frozen bidirectional base on RewardBench v1 (89.09%), RuVerBench AgenticCoding (65.77%), and InFoBench routing (0.8584 Macro-F1; -75.2% calls), matches base on RewardBench 2, reaches 88.45% on unseen MMBench TEST, resolves 74.47% of held-out SWE-agent issues (-48.4% rollouts), and transfers zero-shot to unseen visual domains with quantified boundaries.",
+    "title_zh": "双路仲裁器：用于统一路由、验证和决策的锚定单向双向多模态评分",
+    "abstract_zh": "基于知识的管道依赖于四个耦合的决策原语——检查器路由、候选排名、轨迹验证和多模态选择。当前系统要么部署分散的专家，要么调用具有多秒延迟和较差分数校准的生成式思维链判断器，而简单的微调会导致参数漂移并削弱未见领域的迁移能力。我们在混合注意力H2O-Lightning-4B模型上提出了BiArbiter-4B，通过揭示其八个全注意力层，实现了从两个终端词汇行进行双向一次性标量读取，无需自回归解码。采用四阶段零重叠低秩适配，结合非对称负门控和L2参数锚定，将所有四个原语统一在一个冻结的4B检查点中，将平方权重漂移减少了30.6%。在1024个token的情况下，评分耗时132.6毫秒（比同骨干的思维链判断快40.4-80.1倍），在路由、研究验证和视觉选择方面，原生预期校准误差为0.030-0.043。在11个基准测试中，它超越了冻结的双向基础模型，在RewardBench v1上达到89.09%，在RuVerBench AgenticCoding上达到65.77%，在InFoBench路由上达到0.8584 Macro-F1（减少75.2%的调用次数）；与基础模型在RewardBench 2上持平；在未见的MMBench TEST上达到88.45%；解决了74.47%的保留SPE-agent问题（减少48.4%的展开次数）；并能零样本迁移到未见的视觉领域，并具有可量化的边界。"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "From Code to Architecture: Responsibility Analysis and Dependency Graphs in the Inference of Architectural Patterns in Kotlin",
+    "authors": "João Pedro Moura, Breno Miranda",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2611.40417v1",
+    "source": "arXiv",
+    "abstract": "Understanding software architecture is essential for maintenance and evolution. However, architectural decisions are often undocumented or outdated, forcing developers to infer architectural structures directly from source code. This task is challenging due to inconsistent naming, variable code quality, architectural erosion, hybrid styles, and the lack of systematic identification methods. In this work, we propose an automated pipeline to infer architectural patterns directly from Kotlin source code. The approach combines static code analysis, heuristic identification of class responsibilities, and dependency graph construction to capture both the roles of individual components and the structural relationships between them. Based on this representation, the pipeline is able to identify architectural patterns such as MVVM, MVP, MVC, MVI, and VIPER. To evaluate the effectiveness of the proposed approach, we conducted an empirical study using a dataset of Kotlin repositories collected from GitHub. The evaluation was performed on a statistically representative sample, comparing the inferred architectures with those explicitly declared by the repository authors. The results show that the pipeline achieves an accuracy of 69.8%, significantly outperforming benchmark strategies such as random and majority class classifiers. These results indicate that combining responsibility analysis with dependency-based structural representations provides a robust and scalable solution for inferring architectural patterns. The proposed approach can aid in software maintenance, architectural analysis, and large-scale empirical studies in modern software ecosystems.",
+    "title_zh": "从代码到架构：Kotlin中架构模式推断的责任分析与依赖图",
+    "abstract_zh": "理解软件架构对于软件的维护和演进至关重要。然而，架构决策往往缺乏文档记录或已过时，迫使开发人员直接从源代码中推断架构结构。由于命名不一致、代码质量参差不齐、架构退化、混合架构风格以及缺乏系统化的识别方法，这项任务具有挑战性。在这项工作中，我们提出了一种自动化流程，用于直接从Kotlin源代码中推断架构模式。该方法结合了静态代码分析、类职责的启发式识别和依赖图构建，以捕获单个组件的角色以及它们之间的结构关系。基于这种表示，该流程能够识别MVVM、MVP、MVC、MVI和VIPER等架构模式。为了评估所提出方法的有效性，我们使用从GitHub收集的Kotlin仓库数据集进行了一项实证研究。评估在具有统计代表性的样本上进行，将推断的架构与仓库作者明确声明的架构进行比较。结果表明，该流程的准确率达到69.8%，显著优于随机和多数类分类器等基准策略。这些结果表明，将职责分析与基于依赖的结构表示相结合，为推断架构模式提供了一种稳健且可扩展的解决方案。所提出的方法可以帮助软件维护、架构分析以及在现代软件生态系统中进行大规模实证研究。"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Everything Is a Commit: git-harness, a Git-Native Coding Agent Harness",
+    "authors": "Hejian Sang",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2611.40368v1",
+    "source": "arXiv",
+    "abstract": "Production coding agent harnesses routinely reinvent five subsets of version control: session trees, file snapshots, context compaction, subagent worktrees, and memory folders. Because these subsystems live in separate logs and mutable directories, rewinding files desynchronizes conversation history and rewriting prefixes invalidates KV-caches. We present git-harness, an open-source, zero-dependency coding agent harness that builds directly on Git's object model and plumbing. Every turn, workspace snapshot, offloaded tool output, and subagent branch becomes an immutable Git object in an isolated namespace, so the host repository stays untouched. This single store provides atomic conversation-and-code rewind, append-only prompt prefixes, exact recall of compacted history, and single-file Git bundle reproducibility. On the 89-task Terminal-Bench v2.1 sweep, git-harness matches Pi ($79/89$ vs.\\ $76/89$, $p = 0.549$), runs at $68.5\\,\\mathrm{s}$ vs.\\ $72.9\\,\\mathrm{s}$ median duration, and lowers mean API cost by $16\\%$ (\\$0.238 vs.\\ \\$0.282; median \\$0.150 vs.\\ \\$0.141). It adds only $0.55\\%$ median Git overhead and exports valid forensic bundles on all 89 runs. Across 240 cross-harness trials spanning four frontier models, git-harness remains competitive (up to $14/15$ on Opus 5.5 with the updated runtime) with zero Anthropic timeouts and shows where harness designs differ in cost, latency, and failure modes. Code is available at https://github.com/HJSang/git-harness.",
+    "title_zh": "一切都是提交：git-harness，一个 Git 原生的编码工具链",
+    "abstract_zh": "生产代码代理工具通常重新发明了版本控制的五个子集：会话树、文件快照、上下文压缩、子代理工作树和内存文件夹。由于这些子系统位于独立的日志和可变目录中，回滚文件会导致对话历史不同步，而重写前缀会使键值缓存失效。我们提出了git-harness，一个开源、零依赖的代码代理工具，它直接构建在Git的对象模型和底层命令之上。每次交互时，工作区快照、卸载的工具输出和子代理分支都会成为隔离命名空间中的不可变Git对象，因此主机仓库保持不变。这个单一存储提供了原子化的对话和代码回滚功能、仅追加的提示前缀、压缩历史的精确回忆以及单文件Git包的可重现性。在89项任务的Terminal-Bench v2.1测试中，git-harness与Pi的表现相当（79/89对76/89，p=0.549），运行中位时间为68.5秒对72.9秒，并将平均API成本降低16%（0.238美元对0.282美元；中位数0.150美元对0.141美元）。它仅增加0.55%的中位数Git开销，并在所有89次运行中导出有效的取证包。跨越四个前沿模型的240次跨工具测试中，git-harness保持竞争力（在使用更新运行时的Opus 5.5上达到14/15），没有出现任何Anthropic超时情况，并展示了不同工具设计在成本、延迟和故障模式方面的差异。代码可在https://github.com/HJSang/git-harness获取。"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "An Enhanced Adaptive Graph Neural Network (AGNN) for Hardware Trojan Identification",
+    "authors": "Banalata Bhunia, Malay Kule, Hafizur Rahaman",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2611.40534v1",
+    "source": "arXiv",
+    "abstract": "Integrated circuits (ICs) face increasingly critical security challenges as semiconductor design and manufacturing become more globally distributed. Malicious modifications, particularly Hardware Trojans (HTs), may be introduced during fabrication, potentially compromising system confidentiality, integrity, and reliability. Conventional detection techniques often struggle to identify stealthy and structurally complex HTs due to limited scalability and inadequate feature representation. To address these challenges, this paper proposes an Adaptive Graph Neural Network (AGNN)-based framework for Hardware Trojan detection and implementation analysis. Experimental evaluation demonstrates an average accuracy of 99.95%, precision of 99.06%, recall of 99.59%, and F-measure of 99.29%. Furthermore, comparisons with state-of-the-art techniques indicate that the proposed framework achieves competitive detection performance across key evaluation metrics. These results highlight the potential of the proposed framework as a scalable, learning-driven solution for strengthening hardware security and facilitating the design of trustworthy and reliable integrated circuits.",
+    "title_zh": "一种用于硬件木马识别的增强自适应图神经网络(AGNN)",
+    "abstract_zh": "随着半导体设计和制造变得越来越全球化，集成电路(ICs)面临着日益严峻的安全挑战。恶意修改，特别是硬件木马(HTs)，可能在制造过程中被引入，从而可能损害系统的机密性、完整性和可靠性。由于可扩展性有限和特征表示不足，传统检测技术往往难以识别隐蔽且结构复杂的硬件木马。为应对这些挑战，本文提出了一种基于自适应图神经网络(AGNN)的硬件木马检测和实现分析框架。实验评估显示，平均准确率达到99.95%，精确度为99.06%，召回率为99.59%，F测度为99.29%。此外，与最先进技术的比较表明，所提出的框架在关键评估指标上实现了具有竞争力的检测性能。这些结果突显了所提出框架作为可扩展、学习驱动的解决方案在加强硬件安全以及促进可信可靠集成电路设计方面的潜力。"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "A Statement-Block Relational Architecture for Three-Layer Static Analysis of C Memory-Safety Defects",
+    "authors": "Soo-Jin Hwang, Heung-Seok Chae",
+    "publish": "IEEE Access",
+    "url": "https://doi.org/10.1109/access.2026.3759024",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "用于C内存安全缺陷三层静态分析的语句块关系架构",
+    "abstract_zh": "None"
+  }
+]
