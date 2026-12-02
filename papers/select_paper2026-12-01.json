@@ -1,0 +1,222 @@
+[
+  {
+    "date": "2026-12-01",
+    "title": "FineCR: A Fine-Grained Benchmark for Evaluating LLMs on Raising Code Review and its Resolution",
+    "authors": "Taufiqul Islam Khan, Shaowei Wang, Haoxiang Zhang, Muhammad Asaduzzaman",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.01019v1",
+    "source": "arXiv",
+    "abstract": "Large language models (LLMs) are used in code review to write review comments and to revise code accordingly. However, existing benchmarks cover only one of these tasks and do not manually trace each reference comment to its resolution commit. We present FineCR, a fine-grained benchmark that evaluates LLMs on both tasks using the same review comments. FineCR contains 500 actionable review comments from 240 real pull requests in 10 Python repositories of SWE-bench, grouped into 349 instances. Each comment is manually verified, labeled with one of 14 fine-grained criteria from industry review guidelines and traced to its resolution commit. We evaluate review comment generation with an issue-level LLM-as-a-Judge and review comment resolution with the Review-Requirement Satisfaction Judge (RRSJ). Our evaluation of GPT-5.6 Luna, Qwen3-Coder-30B-A3B and Qwen3.5-9B shows that all three models perform much worse in raising the reviewer's issues than in resolving them. The models raise every reviewer issue in 45.8%, 25.8% and 26.4% of the instances, whereas their candidate patches are judged correct in 86.0%, 57.3% and 46.4%, respectively. Across the fine-grained criteria, the models raise requests for tests most often but rarely notice that existing tests do not verify the intended behavior.",
+    "title_zh": "FineCR：一个用于评估大语言模型在代码审查及问题解决方面能力的细粒度基准测试",
+    "abstract_zh": "大型语言模型(LLMs)用于代码审查，以撰写审查评论并相应地修改代码。然而，现有的基准测试仅涵盖这两项任务中的一项，并且没有手动追踪每条参考评论到其解决的提交。我们提出了FineCR，一个细粒度基准，使用相同的审查评论评估LLMs在两项任务上的表现。FineCR包含来自SWE-bench中10个Python代码库的240个实际拉取请求中的500条可操作的审查评论，分为349个实例。每条评论都经过人工验证，根据行业审查指南标注了14种细粒度标准之一，并追踪到其解决的提交。我们使用基于问题的LLM-as-a-Judge评估审查评论生成，使用审查-需求满足评估器(RRSJ)评估审查评论解决。我们对GPT-5.6 Luna、Qwen3-Coder-30B-A3B和Qwen3.5-9B的评估显示，这三款模型在提出审查者问题方面的表现远不如解决问题。这些模型在45.8%、25.8%和26.4%的实例中提出了所有审查者问题，而它们的候选补丁被判定为正确的比例分别为86.0%、57.3%和46.4%。在细粒度标准方面，模型最常请求测试，但很少注意到现有测试未验证预期行为。"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "VeriScope: Measuring Verification-Ready Verilog Artifacts",
+    "authors": "Wei Zhang, Jian Yang, Jiajun Wu, Junhang Cheng, Chufan He, Yihang Lou, Xianglong Liu",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.01356v1",
+    "source": "arXiv",
+    "abstract": "Large language models (LLMs) are increasingly used in hardware-oriented coding workflows, yet open resources for evaluating first-pass RTL beyond execution remain limited. We present VeriScope, an open benchmark and evaluation suite of 568 problems spanning basic combinational gates through module-level designs and a 95-task L4+ top-end slice (92 L4 system tasks plus 3 L5 stress tests). A developer agent receives a natural-language task brief, returns a single RTL draft, and that artifact is evaluated through objective execution plus RTL-level and artifact-level review incorporating waveform and circuit evidence. Across 26 public models plus two 32B calibration baselines, the best systems reach about 84/100 combined score on the full benchmark but drop to the high 70s on L3-L4+. The 60/40 combined leaderboard largely tracks functional execution (Spearman 0.998 with a functional-only ranking), while artifact scores are most useful as a post-simulation screening signal: 29.6% of L3-L4+ simulation-passing submissions receive artifact score below 6 and therefore need additional verification evidence. A 100-sample manual taxonomy of such disagreements finds 70% testbench coverage gaps, 12% real RTL defects, and 18% judge hallucinations (Wilson 95% intervals reported in the analysis), showing that artifact review surfaces both under-tested passes and model defects, but should not be treated as a standalone leaderboard refinement.",
+    "title_zh": "VeriScope：测量验证就绪的Verilog工件",
+    "abstract_zh": "大型语言模型(LLMs)越来越多地用于硬件导向的编码工作流程，但用于评估第一版RTL(寄存器传输级)代码的开放资源仍然有限，这些评估不仅限于执行层面。我们提出了VeriScope，这是一个包含568个问题的开放基准测试和评估套件，涵盖了从基本组合逻辑门到模块级设计的各种问题，以及一个包含95个任务的L4+高端切片(92个L4系统任务和3个L5压力测试)。开发者代理接收自然语言任务简述，返回单个RTL草案，然后该成果通过客观执行以及RTL级别和成果级别的评估进行检验，评估中融入了波形和电路证据。在26个公开模型加上两个32B校准基线的测试中，最佳系统在完整基准测试中达到约84/100的综合分数，但在L3-L4+级别下降到70多分。60/40的综合排行榜主要跟踪功能执行(与仅功能排名的Spearman相关系数为0.998)，而成果分数在模拟后筛选中最有用：29.6%的通过L3-L4+模拟的提交获得低于6的成果分数，因此需要额外的验证证据。对100个此类分歧样本的手动分类发现，70%是测试台覆盖缺口，12%是真实的RTL缺陷，18%是评估者的幻觉(分析中报告了Wilson 95%置信区间)，这表明成果审查既揭示了测试不足的通过情况，也暴露了模型缺陷，但不应该被用作独立的排行榜优化标准。"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Evaluating Code Slop in Long-Horizon Coding Agents",
+    "authors": "Shubham Gandhi, Shyam Agarwal, Nachiket Kotalwar, Atharva Naik",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.01914v1",
+    "source": "arXiv",
+    "abstract": "Coding-agent evaluations typically measure whether an agent solves a task and ignore the code it leaves for humans to review and maintain. We call unnecessary code volume, control-flow complexity, and maintainability debt beyond task requirements code slop, and operationalize it as trajectory-induced changes in three static-analysis metrics. Across a 2,268-run evaluation covering 42 SWE-EVO tasks, three coding models, three seeds, and six cleanup settings, we measure functional outcomes alongside code slop. Aggregate functional utility stays within a narrow band (70-76%), yet code-volume deltas range from -14.3 to -79.3 across policies, with substantial differences in complexity and debt. A single final cleanup pass barely reduces slop. Periodic in-trajectory cleanup reduces slop but is costly and requires a fixed cadence, whereas a monitor-triggered policy gives the largest reduction on all three slop metrics and costs about 25% less than the strongest periodic schedule. The reduction holds across most runs and does not depend on a few outliers. It is largest for weaker models; the strongest model already writes compact code and changes little. We therefore argue that coding agents should be evaluated by the maintainability of their work as well as by whether they complete tasks.",
+    "title_zh": "评估长时程编程代理中的代码冗余",
+    "abstract_zh": "代码代理评估通常只衡量代理是否解决了任务，而忽略了留给人类审查和维护的代码。我们将超出任务需求的不必要代码量、控制流复杂性和可维护性债务称为代码冗余（code slop），并通过三个静态分析指标的轨迹变化来量化它。在覆盖42个SWE-EVO任务、三种编码模型、三种种子和六种清理设置的2,268次运行评估中，我们测量了功能结果和代码冗余。总体功能效用保持在狭窄范围内（70-76%），但不同策略下的代码量变化范围从-14.3到-79.3，复杂性和债务也存在显著差异。仅进行一次最终清理几乎无法减少冗余。定期轨迹清理可以减少冗余，但成本高昂且需要固定节奏，而监控触发的策略在所有三个冗余指标上实现了最大减少，且成本比最强的定期计划低约25%。这种减少在大多数运行中都存在，并且不依赖于少数异常值。对于较弱的模型，这种减少最为明显；而最强的模型已经编写了紧凑的代码，变化不大。因此，我们认为代码代理的评估应基于其工作的可维护性，而不仅仅是任务完成情况。"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "ReleaseSynth: Scaling Data from Software Evolution for Long-Horizon Coding Agents",
+    "authors": "Man Ho Lam, Chaozheng Wang, Zongjie Li, Ting Peng, Yulun Wu, Hange Liu, Jen-tse Huang, Terry Yue Zhuo, Michael R. Lyu",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.01824v1",
+    "source": "arXiv",
+    "abstract": "As coding-agent evaluation expands from issue resolution to long-horizon software development, existing training tasks mostly focus on single pull requests or small units of code. Software releases capture development at a coarser grain and highlight core features, but a whole version transition is too large to serve as a training task. We introduce ReleaseSynth, a pipeline that decomposes version transitions into individual changes, extracts the feature seeds, and synthesizes them into executable training tasks. From 8,604 transitions in 6,062 repositories, we use ReleaseSynth to construct 45,262 tasks whose reference solutions have a median of 400 changed lines across 7 files. Using DeepSeek-V4.1-Flash-1017 with Claude Code as a teacher, we successfully roll out 19,461 of these tasks. Fine-tuning Qwen3.6-27B, Qwen3.6-35B-A3B, and Qwen3.8-27B on them improves all three on DeepSWE v1.1, with Qwen3.6-27B rising from 13.3% to 33.3% (+20.0 pp). Training on feature implementation also improves Qwen3.6-27B on SWE-Bench Pro v2 (+12.1 pp), Terminal-Bench 2.1 (+12.6 pp), and NL2Repo-Bench (+10.5 pp), surpassing base Qwen3.8-27B. Code is available at https://github.com/DonaldLamNL/ReleaseSynth",
+    "title_zh": "ReleaseSynth：从软件演化中扩展数据以支持长期规划代码生成代理",
+    "abstract_zh": "随着编码代理评估从问题解决扩展到长期软件开发，现有的训练任务大多集中在单个拉取请求或小型代码单元上。软件发布以更粗粒度的方式捕捉开发过程并突出核心功能，但整个版本过渡太大，无法作为训练任务。我们引入了ReleaseSynth，一个将版本过渡分解为单个变更、提取功能种子并将它们合成为可执行训练任务的流程。从6,062个仓库中的8,604次过渡中，我们使用ReleaseSynth构建了45,262个任务，这些任务的参考解决方案平均跨越7个文件，包含400行变更代码。使用DeepSeek-V4.1-Flash-1017和Claude Code作为教师模型，我们成功部署了其中的19,461个任务。在这些任务上对Qwen3.6-27B、Qwen3.6-35B-A3B和Qwen3.8-27B进行微调，使这三个模型在DeepSWE v1.1上的表现都有所提升，其中Qwen3.6-27B从13.3%提升到33.3%（+20.0个百分点）。在功能实现方面的训练也使Qwen3.6-27B在SWE-Bench Pro v2（+12.1个百分点）、Terminal-Bench 2.1（+12.6个百分点）和NL2Repo-Bench（+10.5个百分点）上的表现提升，超越了基础版的Qwen3.8-27B。代码可在https://github.com/DonaldLamNL/ReleaseSynth获取。"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Dynamic Processing During Generation: Quality Checking and Rewind in the LLM Inference Server",
+    "authors": "Liwei Zhang, Xinguang Xiao, Mochen Guan, ZhiMing Tong, Linzhe Li",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.00779v1",
+    "source": "arXiv",
+    "abstract": "Serving-side components of LLM inference have so far targeted speed, leaving output quality to the model. We propose the Quality Checker (QC), a form of intelligent inference serving: while the large model generates, the server hands each paragraph to a checker and, depending on the verdict, continues, rewinds and rewrites, or ends the thinking phase. Rewind stores no snapshot: the server cancels the request and continues from the kept output, so the prefix cache leaves only tens to about a hundred tokens to recompute, with no scheduler change. We implement QC in SGLang and evaluate it on a character-level 27B model, with four conclusions. (1) Asking whether a response contains a hallucination does not work: all four checkers are near chance. (2) The server holds the complete session and should make the question narrow: rules do verbatim checks, and the checker only judges whether session facts are consistent. Asked this way, a 27B dense model without decision training gets every item right regardless of material length and placement, a decision-trained 35B-A3B is sensitive to placement, and neither 9B nor 122B-A10B is good enough. (3) Rewind needs a clue: in production cases where the model denies a tool that is in its tool list, rewriting with only a new random seed lowers the share of outputs still denying from 69% to 47%, while writing the checker's clue into the context brings it to 11%. (4) Repetition must also be asked narrowly: comparing the new paragraph pairwise with earlier ones raises AUC from 0.94-0.95 to 0.99, and rules plus ending the thinking phase when the budget runs out cut severe loops from 5.2% to 0.3%.",
+    "title_zh": "生成过程中的动态处理：LLM推理服务器中的质量检查与回退",
+    "abstract_zh": "大语言模型推理的服务端组件迄今为止一直专注于速度，而将输出质量留给模型本身。我们提出了质量检查器（QC），这是一种智能推理服务形式：在大模型生成内容的同时，服务器将每个段落交给检查器，并根据检查结果决定是继续生成、回退并重写，还是结束思考阶段。回退操作不存储快照：服务器取消请求并从保留的输出继续，因此前缀缓存只需重新计算约几十到一百个token，无需更改调度器。我们在SGLang中实现了QC，并在一个27B的字符级模型上进行了评估，得出四点结论。（1）询问回答是否包含幻觉是无效的：所有四个检查器的表现都接近随机水平。（2）服务器应掌握完整会话并使问题具体化：规则进行逐字检查，检查器仅判断会话事实是否一致。以这种方式提问，一个未经决策训练的27B密集模型能够正确判断所有项目，无论材料长度和位置如何；一个经过决策训练的35B-A3B模型对位置敏感；而9B和122B-A10B模型表现均不够好。（3）回退需要线索：在生产案例中，当模型拒绝其工具列表中的工具时，仅使用新的随机种子重写可将仍然拒绝的输出比例从69%降至47%，而将检查器的线索写入上下文可将其降至11%。（4）重复问题也需要具体化：将新段落与早期段落进行成对比较，可将AUC从0.94-0.95提高到0.99，加上在预算用尽时结束思考阶段，可将严重循环从5.2%降至0.3%。"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "LASSI-Verify: Adaptive Empirical Verification of LLM-Generated Parallel Scientific Code Transformations",
+    "authors": "Matthew T. Dearing, Xingfu Wu, Zhiling Lan, Valerie Taylor",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.00686v1",
+    "source": "arXiv",
+    "abstract": "Large language models transform parallel scientific code faster than humans can review. Existing pipelines accept transformations that compile, run, and satisfy an LLM judge, none of which provides evidence for behavior preservation, while whole-program formal proof remains impractical for kernels lacking formal specifications. We present LASSI-Verify, a work-in-progress adaptive empirical verification framework treating the source's observable behavior as its specification and grounding acceptance in three tiers: invariant assertions, observational equivalence, and metamorphic relations. A seeded witness chain, added after observing LLMs delete timed work to fabricate speedups, supplies iteration-integrity evidence toward operational equivalence, and every failure doubles as a repair signal. Because a verifier must itself be verified, we grade benchmark checks before trusting them as oracles. In preliminary results, the framework rejected all 13 oracle-detected defects across 350 self-corrected variants of 16 HeCBench CUDA kernels, while an LLM judge, reasoning over code text and output rather than executed state, accepted three.",
+    "title_zh": "LASSI-Verify：自适应的大语言模型生成并行科学代码转换的经验验证",
+    "abstract_zh": "大型语言模型转换并行科学代码的速度比人类审查更快。现有的流水线接受那些能够编译、运行并通过LLM判断的转换，但这些转换都不能提供行为保留的证据，而全程序形式化证明对于缺乏形式化规范的内核来说仍然不切实际。我们提出了LASSI-Verify，一个正在进行中的自适应经验验证框架，将源代码的可观察行为视为其规范，并将接受度建立在三个层次上：不变断言、观察等价性和变形关系。在观察到LLM删除耗时工作以伪造加速后，我们添加了一个种子见证链，为操作等价性提供迭代完整性证据，并且每次失败都作为修复信号。因为验证器本身也需要被验证，我们在将其作为可信来源之前会对基准检查进行评分。在初步结果中，该框架拒绝了16个HeCBench CUDA内核的350个自我修正变体中所有13个由可信来源检测到的缺陷，而一个仅基于代码文本和输出而非执行状态进行推理的LLM判断则接受了其中的三个。"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "LegoReview: Scaling Code Review Data with Verification from Pull Request Histories",
+    "authors": "Ruoyu Wang, Jierun Chen, Yuxin Jiang, Chaofan Tao, Shaowei Wang, Sidi Yang, Conghao Xiong, Yiming Du, Tiezheng Yu, Kim-Hui Yap, Lifeng Shang, Xiao-Hui Li, Haoli Bai",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.00862v1",
+    "source": "arXiv",
+    "abstract": "As coding agents write a growing share of software, automated code review becomes increasingly necessary. Training capable reviewers calls for scaling verifiable tasks and verified trajectories. However, code review produces open-ended, natural-language findings whose correctness cannot be verified simply by running tests. We observe that pull request (PR) histories provide an implicit verification signal: discussions, code revisions, and other actions reveal which findings were accepted or fixed and which were withdrawn or rejected. Therefore, we introduce LegoReview, a pipeline that reconstructs reviewed code snapshots from merged GitHub PRs and uses their discussions and revisions to construct verifiable review tasks and verify training trajectories. From 556k merged PRs, we build 168k review tasks and 60k verified trajectories, spanning eight programming languages and eight finding categories such as correctness, maintainability, and design. Fine-tuning Qwen3.5-35B-A3B-Base on just 1k verified trajectories raises F1 score from 5.7 to 43.1 on our proposed LegoReview-Bench, and scaling to 60k raises it further to 56.1. Further, the benefits of review training extend to coding tasks like feature implementation and issue resolution: compared to coding-only training, joint training with review trajectories raises scores from 26.5 to 31.9 on DeepSWE and from 62.8 to 70.6 on SWE-bench Pro V2 Hard. Behavioral analysis suggests that review training encourages more frequent code checks during implementation and improves the recognition and revision of incorrect patches.",
+    "title_zh": "LegoReview：利用拉取请求历史记录进行验证以扩展代码审查数据",
+    "abstract_zh": "随着编码代理编写软件的比例不断增加，自动化代码审查变得越来越必要。训练能够胜任的审查者需要扩展可验证的任务和已验证的轨迹。然而，代码审查产生的是开放式的自然语言发现，其正确性无法简单地通过运行测试来验证。我们观察到，拉取请求(PR)历史提供了隐式的验证信号：讨论、代码修订和其他行为揭示了哪些发现被接受或修复，哪些被撤回或拒绝。因此，我们引入了LegoReview，一个从已合并的GitHub PR中重建已审查代码快照的流程，并利用其讨论和修订来构建可验证的审查任务和验证训练轨迹。从55.6万个已合并的PR中，我们构建了16.8万个审查任务和6万个已验证的轨迹，涵盖八种编程语言和八种发现类别，如正确性、可维护性和设计。仅用1千个已验证的轨迹对Qwen3.5-35B-A3B-Base进行微调，在我们提出的LegoReview-Bench上，F1分数从5.7提高到43.1；扩展到6万个则进一步提高到56.1。此外，审查训练的好处也延伸到编码任务，如功能实现和问题解决：与仅编码训练相比，结合审查轨迹的联合训练在DeepSWE上的分数从26.5提高到31.9，在SWE-bench Pro V2 Hard上从62.8提高到70.6。行为分析表明，审查训练鼓励在实施过程中进行更频繁的代码检查，并提高了对错误补丁的识别和修订能力。"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "It's the Writer, Not the Reader: Why Hidden-State Probes of Code Correctness Weaken on Chat-Format Instruct Models",
+    "authors": "Gaurab Panthee",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.01106v1",
+    "source": "arXiv",
+    "abstract": "Linear probes on hidden states can predict which of a code model's own attempts will fail its tests, which makes them attractive as cheap verifiers. Measured within each task, so that knowing which tasks are hard does not help, this signal is much weaker for instruction-tuned models. On six base/instruct pairs from three families (1.5B to 14B parameters) on HumanEval and MBPP, the within-task AUROC falls from 0.78 to 0.64, and 10 of 12 comparisons pass a rule fixed in advance. A cross-reading design shows that the instruct model is not a worse reader: it finds the failures in base-written programs as well as the base model does (12 of 12), while the base model cannot find the failures in instruct-written programs (11 of 12). The signal follows the writer. The same instruct weights writing in completion format recover most of it (0.74 against 0.62 in chat format). Chat-format failures read as correct to every reader we tried: they do not surprise the reader, and evidence of the error does not build up along the program. Seven other explanations account for almost none of the gap. In practice, on chat-format output a probe is no better than the writer's own token probability. Follow-up tests with rules fixed in advance show that reading the program inside the chat request changes nothing, that the gap survives removing type hints and renaming variables, and that it repeats for Qwen3-8B; on tasks that both models get partly right it is about half as large. A weak probe on an instruct model is therefore not evidence of a hidden representation.",
+    "title_zh": "是作者而非读者：为什么针对代码正确性的隐藏状态探测在聊天格式指令模型上效果减弱",
+    "abstract_zh": "对隐藏状态的线性探测可以预测代码模型自身的哪些尝试会通过测试，这使得它们成为廉价的验证工具。在每个任务内部进行测量，这样了解哪些任务困难与否不会有所帮助，对于指令微调模型，这种信号要弱得多。在三个家族（参数规模从1.5B到14B）的六组基础/指令模型对在HumanEval和MBPP上的测试中，任务内部的AUROC从0.78下降到0.64，12次比较中有10次通过了预先设定的规则。交叉阅读设计表明，指令模型并非阅读能力较差：它能像基础模型一样找出基础模型编写的程序中的失败（12/12），而基础模型却无法找出指令模型编写的程序中的失败（11/12）。信号跟随编写者。相同的指令权重以补全格式编写时，大部分信号得以恢复（0.74对比聊天格式的0.62）。聊天格式的失败在我们尝试的所有阅读者看来都是正确的：它们不会让阅读者感到意外，并且错误证据不会在程序中累积。其他七个解释几乎无法解释这一差距。实际上，对于聊天格式的输出，探测器的表现并不优于编写者自身的令牌概率。后续使用预先设定规则的测试表明，在聊天请求中阅读程序不会改变任何结果，差距在删除类型提示和重命名变量后仍然存在，并且在Qwen3-8B上重复出现；在两个模型都部分正确的任务上，差距大约减半。因此，指令模型上的弱探测并不能证明存在隐藏表示。"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Beyond Equivalence: Task-Level Verification Unlocks Architectural Optimizations by LLM Agents",
+    "authors": "Felix Arnold, Ryan Amaudruz, Renzo Andri, Lukas Cavigelli",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.01783v1",
+    "source": "arXiv",
+    "abstract": "Automated RTL optimization is conventionally verified by logical equivalence. The optimized design must reproduce the reference's cycle-by-cycle I/O behavior, which fixes the schedule and the memory access pattern. We relax the verification contract to the task level, where the only requirement is correctness of the output data for given input data, leaving the cycle schedule, memory access order, and internal architecture free. On six benchmarks ranging from matrix multiplication to a RISC-V ALU, an LLM optimization agent improves the baseline RTL design under both formulations. As objectives we use cycle-aware cost metrics on a fixed workload: the area-runtime product and its energy-weighted extension. Equivalence-constrained optimization reduces the area-runtime product by up to 62%, while task-level freedom reaches up to 82%. However, the winning design may consume more energy than the baseline. On matrix multiplication, where this occurs, we show that energy-directed optimization yields leaner designs that use 28% less energy than the baseline at competitive area-runtime product. A further analysis on the matrix multiplication benchmark weights the cost by data-movement count and shows that an exponent on the movement term acts as a dial over the accelerator design space, steering the optimal architecture from a single multiplier through operand-reuse tiles to a fully buffered parallel array.",
+    "title_zh": "超越等价性：任务级验证解锁LLM智能体的架构优化",
+    "abstract_zh": "传统的RTL自动化优化通常通过逻辑等价性进行验证。优化后的设计必须能够重现参考设计的逐周期I/O行为，这固定了调度和内存访问模式。我们将验证合同放宽到任务级别，唯一要求是给定输入数据的输出数据正确性，从而允许周期调度、内存访问顺序和内部架构自由变化。在从矩阵乘法到RISC-V ALU的六个基准测试中，一个LLM优化代理在两种优化方案下都改进了基线RTL设计。我们使用固定工作负载下的周期感知成本指标作为目标：面积-运行时间乘积及其能量加权扩展。等价约束优化将面积-运行时间乘积最多减少了62%，而任务级别自由度则达到了82%。然而，获胜的设计可能比基线消耗更多能量。在矩阵乘法基准测试中，当这种情况发生时，我们表明能量导向的优化能够产生更精简的设计，在具有竞争力的面积-运行时间乘积的情况下，比基线少消耗28%的能量。对矩阵乘法基准测试的进一步分析按数据移动次数加权成本，并显示移动项上的指数可以作为加速器设计空间的调节旋钮，将最优架构从单个乘法器引导到操作重用瓦片，再到全缓冲并行阵列。"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Managing Specification. Not code: A feasibility study of Graph -> Contract -> Code Deployment and Maintenance",
+    "authors": "Henry Yeung",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.01657v1",
+    "source": "arXiv",
+    "abstract": "Version control is built on source diffs, but a line diff does not say which logic changed or what it affects. We test, at feasibility scale, an agentic-AI development method in which the managed unit is the specification, not the code: a rulebook plus a few human rulings is turned into a typed knowledge graph; per-module contracts are generated from the graph mechanically, with zero model tokens; independent coder agents write code from the contracts only; and the result is judged by rule tests. A change request becomes a graph and contract diff rather than a line diff. We compare against ordinary AI-assisted development (same model, same rules, same tests, no graph or contract). On the rules engine of a commercial board game (374 rules, 116 tests), cloud coders pass 113/116 tests with interface nodes in the graph (86/116 without); an open-weight model (DeepSeek V4 Flash) passes 94/116 in one shot and 103/116 after a no-test repair loop, for under US$0.11, while a conventional coder passes 0/116 without interface names and 87/116 with them. Patching from the contract diff reproduced the reference pass/fail set in 4/4 changes using 7k-22k input tokens, against about 126k for uploading all source (also 4/4), and uploads no source code; regenerating whole modules matched in only 2/4. On a second, open test bed (D&D 5e SRD 5.1 combat rules, CC-BY-4.0, 299 tests) the contract pipeline passes 288/299 against 243/299 for a conventional build, but the maintenance token advantage over uploading source shrinks to about 3x with no accuracy gain. Contract diffs are longer than source diffs, so we claim addressability, not brevity. Not shown: fewer defects, easier debugging, lower CI/CD cost, local-model feasibility, and any benefit of a proposed hyperbolic layer.",
+    "title_zh": "管理规范，而非代码：从图到合约再到代码部署与维护的可行性研究",
+    "abstract_zh": "版本控制建立在源代码差异的基础上，但行级差异并不能说明逻辑发生了什么变化或其影响范围。我们在可行性规模上测试了一种代理式AI开发方法，其中管理单元是规范而非代码：将规则手册加上几条人工裁决转化为类型化知识图谱；从图谱中自动生成模块级合约，无需任何模型令牌；独立的编码器代理仅根据合约编写代码；结果通过规则测试进行评判。变更请求变成图谱和合约差异而非行级差异。我们将其与普通AI辅助开发（相同模型、相同规则、相同测试，无图谱或合约）进行比较。在商业棋盘游戏的规则引擎上（374条规则，116项测试），云编码器在图中包含接口节点的情况下通过了113/116项测试（无接口节点为86/116）；一个开源权重模型（DeepSeek V4 Flash）一次性通过94/116项测试，在无测试修复循环后通过103/116项测试，成本低于0.11美元，而传统编码者在无接口名称的情况下通过0/116项测试，有接口名称的情况下通过87/116项测试。从合约差异进行修补在4次变更中均重现了参考通过/失败集，使用7k-22k输入令牌，而上传所有源代码大约需要126k令牌（同样是4/4次通过），且不上传任何源代码；重新生成整个模块仅在2/4次情况下匹配。在第二个开放测试平台（D&D 5e SRD 5.1战斗规则，CC-BY-4.0，299项测试）上，合约流水线通过了288/299项测试，而传统构建通过243/299项测试，但与上传源代码相比，维护令牌的优势缩小到约3倍，且没有准确性提升。合约差异比源代码差异更长，因此我们主张的是可寻址性而非简洁性。未展示的内容：更少的缺陷、更轻松的调试、更低的CI/CD成本、本地模型的可行性，以及提议的双曲层带来的任何好处。"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Few Anomaly Labels Are Better Spent on Training Than on Detector Selection",
+    "authors": "Alexander Apartsin, Yehudit Aperstein",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.01629v1",
+    "source": "arXiv",
+    "abstract": "When a few anomalies have been confirmed, they are often used to choose among unsupervised detectors. We find that the same few labels are worth far more as training data for a classifier than as evidence for picking a detector. We measure both uses under a pre-registered protocol. ADReal, a benchmark we construct, removes duplicated and mislabeled anomalies, train/test leakage and trivially separable anomalies without consulting any detector. The confirmatory study runs on 328 held-out tabular tasks from sources that never entered development, most of them one-vs-rest conversions. Without labels, no normal-data-only selection criterion beats always deploying one good detector at a 2% anomaly rate. With five labeled anomalies, selecting a detector reaches a base-rate-normalized average precision of only 0.082, below the 0.096 of the detector that a large labeling pool would select. Training on the same five labels reaches 0.121 with logistic regression and 0.265 with the pretrained classifier TabPFN, and a TabPFN version pretrained on synthetic data only keeps most of this lead. Training also beats selection when labels come only from a detector's own alerts, and the pretrained classifier keeps a clear lead at the native anomaly rate, on unseen anomaly classes, on unhardened data, on real semantic anomalies and on tasks that no single feature separates. Teams with a few confirmed anomalies should train a classifier on them; code, task lists and per-task results are released.",
+    "title_zh": "少数异常标签最好用于训练而非检测器选择",
+    "abstract_zh": "当少数异常被确认后，它们通常被用于选择无监督检测器。我们发现，同样的少数标签作为分类器的训练数据，比作为选择检测器的证据要有价值得多。我们在预注册的协议下测量了这两种用途。我们构建的ADReal基准测试，在未咨询任何检测器的情况下，去除了重复和错误标记的异常、训练/测试泄露以及可轻易分离的异常。确认性研究在328个保留的表格任务上进行，这些任务来源从未进入开发阶段，其中大多数是一对 rest 转换。在没有标签的情况下，任何仅使用正常数据的选择标准都无法在2%的异常率下始终优于部署一个好的检测器。使用五个标记的异常，选择检测器的基率归一化平均精度仅为0.082，低于大型标记池所选检测器的0.096。使用相同的五个标签进行训练，逻辑回归达到0.121，预训练分类器TabPFN达到0.265，而仅在合成数据上预训练的TabPFN版本保持了大部分领先优势。当标签仅来自检测器自身的警报时，训练仍然优于选择，预训练分类器在原生异常率、未见过的异常类别、未加固数据、真实语义异常以及没有任何单一特征可分离的任务上保持明显优势。拥有少数已确认异常的团队应该基于这些异常训练分类器；代码、任务列表和每任务结果已发布。"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Blocked Is Not Fixed: Validating C/C++ Spatial Out-of-Bounds Patches with Counterexamples and Runtime Evidence",
+    "authors": "Yi Chen, HaiQuan Wang, Shihao Li, Yun Bian, Zhe Cui",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.01207v1",
+    "source": "arXiv",
+    "abstract": "Accepting security patches solely because the original proof-of-vulnerability (PoV) input no longer crashes admits incomplete fixes with residual paths, yet our empirical study shows only 14.3% of refutation rationales from LLM vulnerability verifiers are source-grounded. We formulate patch acceptance as selective prediction with abstention and present Assay, a recompilation-free validator for interprocedural C/C++ spatial out-of-bounds patches. Unlike fuzzing (which struggles with structured formats and makes no acceptance decisions) and review methods trusting model refutations, Assay confines the LLM to input generation in isolated containers while retaining host-side adjudication. It uses binary debug and linkage metadata to deterministically locate unprotected high-risk call sites, then runs two isolated sessions with reachability feedback to synthesize replayable residual counterexamples. Any input reliably crashing the fixed build at the target sink yields an incomplete-fix verdict; otherwise, the host decides acceptance versus abstention from runtime evidence (baseline PoV differential validation, patch-line coverage, exploration steps, and candidate function entry). On 42 patch pairs from 24 unseen projects with official PoVs, PoV replay admits all incomplete fixes (100.0% false acceptance rate, FAR) and 12 CPU-hours of seeded fuzzing detects 15.4%, whereas Assay averages 76.9% detection, 12.8% FAR, and 69.0% valid-patch acceptance (zero false positives). Without official PoVs, Assay averages 71.8% detection, 2.6% FAR, and 58.6% acceptance (zero false positives), outperforming static/review baselines (15.4%-46.2% FAR) and a patch-aware coding agent (61.5% detection, 23.1% FAR), with single-run FAR <= 7.7% across four open-weight model families. On 17 recent pairs (2024-2026) without PoVs, Assay detects 75.0% of incomplete fixes and discovers four unfixed upstream zero-days.",
+    "title_zh": "阻塞未修复：使用反例和运行时证据验证C/C++空间越界补丁",
+    "abstract_zh": "仅仅因为原始的漏洞证明(PoV)输入不再崩溃就接受安全补丁，会承认存在残留路径的不完整修复，然而我们的实证研究表明，来自LLM漏洞验证器的反驳理由中只有14.3%是源代码基础的。我们将补丁接受形式化为选择性预测与弃权，并提出了Assay，一个用于验证C/C++跨过程空间越界补丁的无需重新编译的验证器。与模糊测试(难以处理结构化格式且不做接受决策)和信任模型反驳的审查方法不同，Assay将LLM限制在隔离容器中的输入生成，同时保留主机端裁决。它使用二进制调试和链接元数据确定性定位未受保护的高风险调用站点，然后运行两个具有可达性反馈的隔离会话，以合成可重放的残留反例。任何在目标汇点处可靠崩溃修复构建的输入都会产生不完整修复的判定；否则，主机根据运行时证据(基础PoV差异验证、补丁行覆盖率、探索步骤和候选函数入口)决定接受或弃权。在来自24个未见项目的42个补丁对(带有官方PoV)上，PoV重放接受了所有不完整修复(100.0%假接受率，FAR)，12小时的种子模糊测试检测了15.4%，而Assay平均检测率为76.9%，FAR为12.8%，有效补丁接受率为69.0%(零假阳性)。在没有官方PoV的情况下，Assay平均检测率为71.8%，FAR为2.6%，接受率为58.6%(零假阳性)，优于静态/审查基线(15.4%-46.2% FAR)和补丁感知编码代理(61.5%检测率，23.1% FAR)，在四个开放权重模型系列中单次运行FAR <= 7.7%。在17个最近的补丁对(2024-2026年，无PoV)上，Assay检测了75.0%的不完整修复，并发现了四个未修复的上游零日漏洞。"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Now You See It, Now You Don't: Manipulating Perception and Attention in Code Vulnerability Detection LLM Agents",
+    "authors": "Shanquan Yang, Boyu Kuang, Chunyi Zhou, Yifeng Zheng, Yansong Gao, Anmin Fu",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.00836v1",
+    "source": "arXiv",
+    "abstract": "Emerging code vulnerability detection agents (VDAs) enhance conventional LLM-based vulnerability detectors (LLM-VDs) by using tools to acquire program structure, non-local context, or vulnerability knowledge, enabling reasoning beyond initial prompts. However, whether this perception augmentation provides adversarial robustness remains unknown. Our pilot evaluation reveals that tool augmentation reduces the average evasion rate of existing attacks from 61.19% against LLM-VDs to 25.43% against LLM-VDAs. This poses a new challenge: effective attacks must manipulate both the underlying LLM and the agent's code-dependent acquisition and integration of supplementary information. We uncover a coupled attack surface spanning VDA perception and LLM attention. Attacker-controlled semantic anchors influence what supplementary information a VDA acquires and associates with vulnerable code, while dispersed vulnerability cues and plausible safety semantics redirect the LLM toward an incorrect hypothesis. Based on this insight, we present PAMA (Perception and Attention Manipulation Attack), a black-box attack framework that jointly targets both layers. PAMA composes four strategies that manipulate lexical anchors, vulnerability-related logic, non-executable context, and defensive semantics. It systematically explores their combinations, infers the victim's perception mode, and selects a mode-matched combination while validating syntax, perturbation magnitude, and vulnerability preservation. PAMA achieves a 60.98% average evasion rate across diverse LLM-VDAs, outperforming the strongest baseline by 25.23%. It generalizes across four underlying LLMs and generates adversarial samples that are hardest for human evaluators to detect. Furthermore, PAMA is highly cost-efficient, requiring only 17,706.36 tokens per attack (2.7 to 5.8 less than baselines).",
+    "title_zh": "现在你看到，现在你不见：在代码漏洞检测LLM代理中操控感知与注意力",
+    "abstract_zh": "新兴的代码漏洞检测代理(VDAs)通过使用工具获取程序结构、非局部上下文或漏洞知识，增强了传统的基于大型语言模型(LLM)的漏洞检测器(LLM-VDs)，使其能够超越初始提示进行推理。然而，这种感知增强是否提供了对抗鲁棒性仍然未知。我们的初步评估显示，工具增强将现有攻击的平均规避率从针对LLM-VDs的61.19%降低到针对LLM-VDAs的25.43%。这带来了新的挑战：有效的攻击必须同时操纵底层LLM和代理的代码依赖型信息获取与整合。我们发现了一个跨越VDA感知和LLM注意力的耦合攻击面。攻击者控制的语义锚点影响VDA获取与漏洞代码关联的补充信息，而分散的漏洞提示和看似合理的安全语义则将LLM引向错误的假设。基于这一见解，我们提出了PAMA(感知和注意力操纵攻击)，一个同时针对这两个层面的黑盒攻击框架。PAMA包含四种策略，分别操纵词汇锚点、漏洞相关逻辑、不可执行上下文和防御语义。它系统地探索这些策略的组合，推断受害者的感知模式，并选择模式匹配的组合，同时验证语法、扰动幅度和漏洞保留。PAMA在多样化的LLM-VDAs上实现了60.98%的平均规避率，比最强的基线方法高出25.23%。它能够跨四种底层LLM泛化，并生成人类评估者最难检测的对抗样本。此外，PAMA具有很高的成本效率，每次攻击仅需17,706.36个标记(比基线方法少2.7至5.8倍)。"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Complexity as Change Cost: A Unified Software Complexity Model and the Solvability Boundary of AI Coding Agents",
+    "authors": "Yun Wang",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.00752v1",
+    "source": "arXiv",
+    "abstract": "Software complexity research speaks four incommensurable languages: complexity of code, of problem and state space (Brooks, Moseley and Marks), of working memory (Sweller, Ousterhout), or of the dependency graph. Practice picked the most computable, which fails where gates need it; AI coding agents make it a daily decision: what to hand to an agent. We define complexity as the expected cost of a typical change, relative to a change distribution, a partitioning, and an executor profile: an additive scalar - locate, model, write, verify, ripple. The Brooks essential/accidental dichotomy becomes operational - essential complexity is the infimum of change cost over all feasible partitions. Layering, the modular monolith, microservices, and DDD become special cases of one constrained graph-partitioning problem; aggregate boundaries turn verification from a product into a sum; changes are graded by the design surface they touch (code, schema, data pipeline), each paying in a different component. Agent solvability reduces to three hard constraints; back-inference from public benchmarks calibrates per-step reliability $p$ from 0.83 (2025) to 0.965 (2026), making the measured SWE-bench staircase the arithmetic of $R = p^n$. Whether a feature lands scattered across modules is predicted by change count and author concentration (cross-validated AUC 0.62; leave-one-repo-out 0.63); frozen coefficients transfer cold to unseen microservice and data-warehouse systems (0.586, 0.67), and an ex-ante guardrail replicated alarm precision on three systems (lift 1.88/1.87). The dispersion-to-defect link was null under three instruments; guardrails are therefore qualified as change-organization risk predictors. Directions and orderings extrapolate; magnitudes do not. Eight falsifiable predictions and an executable governance protocol close the paper.",
+    "title_zh": "复杂性作为变更成本：统一的软件复杂性模型与AI编码 agents的可解边界",
+    "abstract_zh": "软件复杂性研究涉及四种不可通约的语言：代码复杂性、问题和状态空间复杂性（Brooks、Moseley和Marks）、工作记忆复杂性（Sweller、Ousterhout）或依赖图复杂性。实践选择了最具计算性的方法，但在需要门级控制的地方失败了；AI编码代理使其成为日常决策：将什么交给代理处理。我们将复杂性定义为典型变更的预期成本，相对于变更分布、分区和执行器配置：一个可加的标量 - 定位、建模、编写、验证、涟漪效应。Brooks的本质/偶然二分法变得可操作 - 本质复杂性是在所有可行分区中变更成本的下确界。分层、模块化单体、微服务和DDD成为受限图分区问题的特例；聚合边界将验证从乘积转变为求和；变更根据它们所接触的设计表面（代码、模式、数据管道）进行分级，每个都在不同组件中付出代价。代理可解性简化为三个硬约束约束；从公共基准进行反向推断校准了每步可靠性p，从0.83（2025年）到0.965（2026年），使得测量的SWE-bench阶梯成为R = p^n的算术。特性是否分散在各个模块中可通过变更计数和作者集中度来预测（交叉验证AUC为0.62；留一仓库验证为0.63）；冻结的系数在未见的微服务和数据仓库系统中表现不佳（0.586，0.67），而事前护栏在三个系统上复制了警报精确度（提升1.88/1.87）。在三种工具下，分散度与缺陷之间的联系为空；因此，护栏被限定为变更组织风险预测器。方向和顺序可以外推，但幅度不能。八个可证伪的预测和一个可执行的治理协议结束了本文。"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "SALTyRN: An End-to-End Tool for Verified and Optimized Neon-to-RVV Kernel Translation",
+    "authors": "Keagan Chern, Charles Hong, Yakun Sophia Shao, Alvin Cheung",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.01113v1",
+    "source": "arXiv",
+    "abstract": "Modern CPUs rely on SIMD extensions to accelerate data-parallel workloads, but optimized intrinsic code remains difficult to port across vector ISAs. Arm Neon exposes fixed-size vector operations, whereas RISC-V Vector (RVV) uses a vector-length-agnostic execution model, so migration requires changes to loop structure, tail handling, and intrinsic selection. Manual rewriting is slow and error-prone, while existing portable approaches do not provide automated Neon-to-RVV translation with formal correctness checking. In this tool paper, we present SALTyRN, an end-to-end tool for AI-assisted Neon-to-RVV translation. SALTyRN first uses structured prompts with architectural constraints and intrinsics semantics to generate compilable RVV candidates, using compiler feedback for iterative repair. It then checks bounded semantic equivalence using SMT-based symbolic execution over modeled Neon and RVV intrinsic semantics. Finally, the verified RVV baselines are optimized against the Saturn RVV backend using compilation, correctness, and performance feedback, with the final optimized candidate symbolically re-verified before acceptance. We evaluate SALTyRN on 35 XNNPack kernels with both Neon implementations and handwritten RVV baselines. The generated RVV kernels pass bounded equivalence checks across representative batch sizes. At VLEN=512, optimized RVV kernels achieve per-kernel geometric-mean speedups over the evaluated workload sizes of up to $3.3\\times$ over handwritten RVV and up to $28.3\\times$ over state-of-the-art baselines, demonstrating a practical path toward correctness-aware and performance-conscious SIMD kernel migration.",
+    "title_zh": "SALTyRN：一个经过验证和优化的 Neon 到 RVV 内核翻译的端到端工具",
+    "abstract_zh": "现代CPU依赖SIMD扩展来加速数据并行工作负载，但优化的内联代码难以跨向量ISA移植。Arm Neon暴露固定大小的向量操作，而RISC-V Vector (RVV)使用向量长度不可知的执行模型，因此迁移需要更改循环结构、尾处理和内联选择选择。手动重写既缓慢又容易出错，而现有的可移植方法不能提供带有形式正确性检查的自动Neon到RVV翻译。在这篇工具论文中，我们介绍了SALTyRN，一个用于AI辅助Neon到RVV翻译的端到端工具。SALTyRN首先使用带有架构约束和内联语法的结构化提示生成可编译的RVV候选代码，并使用编译器反馈进行迭代修复。然后，它使用基于SMT的符号执行检查有界语义等价性，该执行基于建模的Neon和RVV内联语法。最后，经过验证的RVV基线使用编译、正确性和性能反馈针对Saturn RVV后端进行优化，最终优化的候选代码在接受前会进行符号重新验证。我们在35个XNNPack内核上评估了SALTyRN，这些内核既有Neon实现，也有手写的RVV基线。生成的RVV内核在代表性的批量大小上通过了有界等价性检查。在VLEN=512时，优化的RVV内核在评估的工作负载大小上，相对于手写RVV实现了每个内核几何平均加速比高达3.3倍，相对于最先进的基线实现了高达28.3倍的加速，展示了面向正确性和性能意识的SIMD内核迁移的实用路径。"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Codit-Bench - Can Large Language Models Find Bugs in Code Auditing?",
+    "authors": "Yuesong Feng, Zheng Zhang, Haoran Ding, Zhaoguo Wang",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.01110v1",
+    "source": "arXiv",
+    "abstract": "Large language models (LLMs) are increasingly used in code auditing, yet their ability to find unknown bugs remains insufficiently evaluated. Existing benchmarks emphasize fixing known bugs, reviewing code changes, or exposing bugs through execution and repair. We introduce Codit-Bench to evaluate models' ability to find bugs in code auditing. An automated pipeline converts real GitHub issues and linked pull requests into tasks with bounded call graphs, behavioral specifications, and hidden ground truth. Models inspect the repository through read-only tools without execution feedback. Evaluation checks predicted faulty functions and uses LLM judges to match root-cause explanations against ground truth. Codit-Bench contains 516 tasks from 39 repositories. Evaluating 11 LLMs yields pass rates of 12.02--48.06%. In a paired comparison, bug-fixing pass rates exceed bug-finding pass rates by 48--50 percentage points, indicating that finding unknown bugs is more difficult than fixing known ones. Further analyses reveal where models struggle from code inspection to bug reporting, how stronger models outperform weaker ones, and why models fail on difficult tasks. These results highlight the need to directly evaluate LLMs' ability to find bugs in code auditing.",
+    "title_zh": "Codit-Bench - 大型语言模型能在代码审计中找到漏洞吗？",
+    "abstract_zh": "大型语言模型(LLMs)在代码审计中的应用日益增多，但其发现未知漏洞的能力尚未得到充分评估。现有基准测试侧重于修复已知漏洞、审查代码变更，或通过执行和修复来暴露漏洞。我们引入Codit-Bench来评估模型在代码审计中发现漏洞的能力。一个自动化流程将真实的GitHub问题和相关的拉取请求转换为具有有界调用图、行为规范和隐藏真实答案的任务。模型通过只读工具检查代码库，无需执行反馈。评估检查预测的故障函数，并使用LLM裁判将根本原因解释与真实答案进行匹配。Codit-Bench包含来自39个仓库的516个任务。对11个LLM的评估显示通过率为12.02%-48.06%。在成对比较中，漏洞修复的通过率比漏洞发现的通过率高48-50个百分点，这表明发现未知漏洞比修复已知漏洞更困难。进一步的分析揭示了模型从代码检查到漏洞报告的困难之处，强模型如何优于弱模型，以及模型在困难任务上失败的原因。这些结果突显了直接评估LLM在代码审计中发现漏洞能力的必要性。"
+  },
+  {
+    "date": "2026-12-1",
+    "title": "Spec2Service: Closed-Loop Generation of Backend Skeletons, Tests, and Regression Cases from API Contracts",
+    "authors": "Hanyu Zhu, Yuxuan Fang, Zilong Wang, Jiongyi Shao, Gan Yang",
+    "publish": "2026 7th International Conference on Information Science, Parallel and Distributed Systems (ISPDS)",
+    "url": "https://doi.org/10.1109/ispds72500.2026.11808882",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "Spec2Service：从API合约生成后端骨架、测试和回归测试用例的闭环生成",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-1",
+    "title": "Building Secure Software with SonarQube for Continuous Code Quality and Security Analysis",
+    "authors": "J. Lenin, J Venkatesh, R. Kavitha, Palasatti Srinivasa Reddi, Shiva Prakash, Monisha R",
+    "publish": "2026 International Conference on Intelligent and Smart Computing (iSmartComp)",
+    "url": "https://doi.org/10.1109/ismartcomp69669.2026.11800611",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "使用SonarQube构建安全软件：实现持续代码质量与安全分析",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-1",
+    "title": "VulnBridge: Program Semantics Guided Agents for Vulnerability Discovery",
+    "authors": "Xu Han, Guangliang Yang, Yi Wang, Can Li, YangShuo Bai, XinMing Guo, AoHan Mei, Keke Lian, Dong Zhang, Qiaodan Hou, Min Yang",
+    "publish": "ACM Transactions on Software Engineering and Methodology",
+    "url": "https://doi.org/10.1145/3860539",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "VulnBridge: 基于程序语义的漏洞发现智能体",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-1",
+    "title": "Can Smaller Models Compete? Evaluating Fine-Tuned Code LLMs for Automated Smart Contract Auditing",
+    "authors": "Cristian Da Silva Anterio, Karin Satie Komati, Jefferson Oliveira Andrade",
+    "publish": "2026 LII Latin American Computer Conference (CLEI)",
+    "url": "https://doi.org/10.1109/clei71791.2026.11808792",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "小型模型能否竞争？评估用于智能合约自动化审计的微调代码大语言模型",
+    "abstract_zh": "None"
+  }
+]
