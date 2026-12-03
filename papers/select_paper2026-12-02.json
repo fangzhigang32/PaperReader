@@ -1,0 +1,68 @@
+[
+  {
+    "date": "2026-12-3",
+    "title": "Beyond Surrogate Accuracy: Credibility-Aware LLM-Guided Design Space Exploration for High-Level Synthesis",
+    "authors": "Yujie Yan, Guanhua Chen, Yukang Chen, Jiaxin Huang, Jianyi Cheng, Keren Zhu",
+    "publish": "ACM Transactions on Reconfigurable Technology and Systems",
+    "url": "https://doi.org/10.1145/3871844",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "超越代理准确性：面向高级综合的感知可信度的大语言模型引导设计空间探索",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-3",
+    "title": "Development of Code-Level Change Impact Analysis Tool for Software Maintenance Process",
+    "authors": "Muhammad Rafi Haidar, Yani Widyani",
+    "publish": "2026 IEEE International Conference on Data and Software Engineering (ICoDSE)",
+    "url": "https://doi.org/10.1109/icodse72222.2026.11811533",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "面向软件维护过程的代码级变更影响分析工具开发",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-2",
+    "title": "A Method for Autogeneration of Formally Verified Flight Software Using Large Language Models",
+    "authors": "Akhil A, Swethalakshmi H, Deepak Mishra",
+    "publish": "2026 IEEE Space, Aerospace and Defence Conference (SPACE)",
+    "url": "https://doi.org/10.1109/space70111.2026.11742287",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "一种使用大型语言模型自动生成形式化验证飞行软件的方法",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-2",
+    "title": "A Comparative Study on Static Analysis Software Tools for MISRA Compliance of Aero Engine Control Software",
+    "authors": "Hem Kapil, Niranjan Patil, Omkar Kanetkar",
+    "publish": "2026 IEEE Space, Aerospace and Defence Conference (SPACE)",
+    "url": "https://doi.org/10.1109/space70111.2026.11741973",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "航空发动机控制软件MISRA合规性静态分析软件工具比较研究",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-3",
+    "title": "Efficient and Reliable On-Premise Language Models-Based SVA Generation using Typed Guarded Transition Systems",
+    "authors": "Javier Romero, María Soledad Escolar Díaz, Jesús Barba Romero, Fernando Rincón, Julián Caba, Melisa Kuzman",
+    "publish": "2026 41st Conference on Design of Circuits and Integrated Systems (DCIS)",
+    "url": "https://doi.org/10.1109/dcis71832.2026.11813404",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于类型化受保护转换系统的高效可靠本地语言模型SVA生成",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-2",
+    "title": "SSTA-Trace: LLM-Learned Scheduling of Statistical Static Timing Graphs on GPU",
+    "authors": "Chedi Morchdi, Cheng-Hsiang Chiu, Tsung-Wei Huang, Yi Zhou",
+    "publish": "2026 IEEE High Performance Extreme Computing Conference (HPEC)",
+    "url": "https://doi.org/10.1109/hpec72120.2026.11802112",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "SSTA-Trace：基于GPU的统计静态时序图调度的大语言模型学习方法",
+    "abstract_zh": "None"
+  }
+]
