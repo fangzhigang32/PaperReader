@@ -1,0 +1,112 @@
+[
+  {
+    "date": "2026-12-4",
+    "title": "VioAgent: LLM-Powered Logical Bug Detection in Autonomous Driving System",
+    "authors": "Zongan Huang, Zhiyi Yin, Jiarun Dai, Jiayi Zhao, Zhile Chen, Jingren Huang, Yuan Zhang, Min Yang",
+    "publish": "ACM Transactions on Software Engineering and Methodology",
+    "url": "https://doi.org/10.1145/3872273",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "VioAgent：基于大语言模型的自动驾驶系统逻辑错误检测",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-4",
+    "title": "VibeTesting: An Agentic AI Framework for Automated Test Case Generation",
+    "authors": "Daniel Egiant Sitanggang, Yani Widyani",
+    "publish": "2026 13th International Conference on Advanced Informatics: Concepts, Theory and Applications (ICAICTA)",
+    "url": "https://doi.org/10.1109/icaicta72237.2026.11811741",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "VibeTesting：一种用于自动化测试用例生成的智能体AI框架",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-4",
+    "title": "Local Hardware Design Assistant Based on Fine-Tuning and Graph Database Design",
+    "authors": "Xinran Tian, Nikita Ivanov",
+    "publish": "2026 International Conference on Electrical Engineering and Photonics (EExPolytech)",
+    "url": "https://doi.org/10.1109/eexpolytech71502.2026.11804630",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于微调和图数据库设计的本地硬件设计助手",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-4",
+    "title": "A Verilator-Based Framework for End-to-End Validation and Software Integration of Post-Quantum Cryptographic Accelerators",
+    "authors": "Matteo Giannini, Stefano Di Matteo, Sergio Saponara, Cinzia Bernardeschi",
+    "publish": "2026 International Conference on Emerging Trends in Engineering and Computing (ETECOM)",
+    "url": "https://doi.org/10.1109/etecom71863.2026.11811315",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于Verilator的后量子密码加速器端到端验证与软件集成框架",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-4",
+    "title": "Agentic Hardware Security: Policy-Governed LLM Agents for Silicon Immunity",
+    "authors": "Dipal Halder, Progga Paromita Dutta, Sandip Ray",
+    "publish": "2026 IEEE 35th Microelectronics Design &amp; Test Symposium (MDTS)",
+    "url": "https://doi.org/10.1109/mdts70192.2026.11811300",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "智能硬件安全：用于硅免疫的策略治理大语言模型智能体",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-4",
+    "title": "From Prompting Recipes to Harnesses: What Still Matters in LLM Code Generation, and Where It Breaks",
+    "authors": "Diego Avalos, Cesar Mecinas Estrada, Victor Terrón-Macias, Gilberto Ochoa-Ruiz, Enrique Garcia-Ceja, Diego Oliva, Salvador Hinojosa",
+    "publish": "IEEE Access",
+    "url": "https://doi.org/10.1109/access.2026.3760693",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "从提示食谱到代码生成：大语言模型代码生成中哪些仍然重要，以及它在哪里失效",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-4",
+    "title": "Automated Discovery of Prompt Injection Vulnerabilities via Mutated Prompt Generation",
+    "authors": "Bogdan Stelea, Arnav Garg",
+    "publish": "2026 IEEE International Conference on Engineering, Technology and Innovation (ICE/ITMC)",
+    "url": "https://doi.org/10.1109/ice/itmc69012.2026.11814897",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "通过变异提示生成自动发现提示注入漏洞",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-4",
+    "title": "Assertain: Automated Security Assertion Generation Using Large Language Models",
+    "authors": "Shams Tarek, Dipayan Saha, Khan Thamid Hasan, Sujan Kumar Saha, Mark Tehranipoor, Farimah Farahmandi",
+    "publish": "2026 IEEE 35th Microelectronics Design &amp; Test Symposium (MDTS)",
+    "url": "https://doi.org/10.1109/mdts70192.2026.11811354",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "Assertain: 使用大型语言模型进行自动化安全断言生成",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-4",
+    "title": "Automated Schematic-to-Netlist Conversion and Analog Circuit Structure Recognition",
+    "authors": "Jaipriya Narahari, Ghilas Kahlouche, Matthew Bio, Santiago Sondon, Johannes Sturm",
+    "publish": "2026 Austrochip Workshop on Microelectronics (Austrochip)",
+    "url": "https://doi.org/10.1109/austrochip73105.2026.00013",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "自动化原理图到网表转换及模拟电路结构识别",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-4",
+    "title": "STM32AI: Large Model Driven Embedded Development Full Process Automation Method for STM32",
+    "authors": "Shuailong Zhong, Binchang Shi",
+    "publish": "2026 6th International Conference on Electronic Information Engineering and Computer Science (EIECS)",
+    "url": "https://doi.org/10.1109/eiecs72464.2026.11805329",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "STM32AI：面向STM32的大模型驱动嵌入式开发全流程自动化方法",
+    "abstract_zh": "None"
+  }
+]
