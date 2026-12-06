@@ -1,0 +1,36 @@
+[2026-12-06 02:59:33] 开始执行论文搜索任务
+搜索关键词: code
+搜索日期范围: 2026-12-05
+正在获取论文...
+[ACM] 2026-12-5 | A Systematic Survey for Audio Data Augmentation
+[IEEE] 2026-12-5 | Author response for "ASC-ADMM-Net: ADMM Unfolding Network with ASC Prior for Undersampled SAR Imaging"
+[IEEE] 2026-12-5 | Review for "ASC-ADMM-Net: ADMM Unfolding Network with ASC Prior for Undersampled SAR Imaging"
+[IEEE] 2026-12-5 | Decision letter for "ASC-ADMM-Net: ADMM Unfolding Network with ASC Prior for Undersampled SAR Imaging"
+[ACM] 2026-12-5 | Beyond One-Step Fragmentation: Lifetime-Aware Resource-Shape Preservation for Fractional GPU-Sharing Clusters
+[ACM] 2026-12-5 | Unified Design Sequence for Parsing Generation
+[IEEE] 2026-12-5 | Decision letter for "ASC-ADMM-Net: ADMM Unfolding Network with ASC Prior for Undersampled SAR Imaging"
+[ACM] 2026-12-5 | Rethinking LLM Language Adaptation: A Case Study on Chinese Mixtral
+[ACM] 2026-12-5 | Towards Robust Real-World Multi-Modal Recommendation: Disentangling and Generating Missing Modalities
+[IEEE] 2026-12-5 | Review for "ASC-ADMM-Net: ADMM Unfolding Network with ASC Prior for Undersampled SAR Imaging"
+[ACM] 2026-12-5 | Scalable Fair Sharing of Solar Energy Costs in Communities
+[ACM] 2026-12-5 | Fairness Is Not Enough: Auditing Competence and Intersectional Bias in AI-Powered Résumé Screening
+[IEEE] 2026-12-5 | Review for "ASC-ADMM-Net: ADMM Unfolding Network with ASC Prior for Undersampled SAR Imaging"
+共写入 13 条记录，保存到 papers/paper2026-12-05.json。
+论文获取成功，文件路径: papers/paper2026-12-05.json
+正在筛选、翻译并发送邮件...
+[NO] 1/13 | A Systematic Survey for Audio Data Augmentation
+[NO] 2/13 | Author response for "ASC-ADMM-Net: ADMM Unfolding Network with ASC Prior for Undersampled SAR Imaging"
+[NO] 3/13 | Review for "ASC-ADMM-Net: ADMM Unfolding Network with ASC Prior for Undersampled SAR Imaging"
+[NO] 4/13 | Decision letter for "ASC-ADMM-Net: ADMM Unfolding Network with ASC Prior for Undersampled SAR Imaging"
+[NO] 5/13 | Beyond One-Step Fragmentation: Lifetime-Aware Resource-Shape Preservation for Fractional GPU-Sharing Clusters
+[NO] 6/13 | Unified Design Sequence for Parsing Generation
+[NO] 7/13 | Decision letter for "ASC-ADMM-Net: ADMM Unfolding Network with ASC Prior for Undersampled SAR Imaging"
+[NO] 8/13 | Rethinking LLM Language Adaptation: A Case Study on Chinese Mixtral
+[NO] 9/13 | Towards Robust Real-World Multi-Modal Recommendation: Disentangling and Generating Missing Modalities
+[NO] 10/13 | Review for "ASC-ADMM-Net: ADMM Unfolding Network with ASC Prior for Undersampled SAR Imaging"
+[NO] 11/13 | Scalable Fair Sharing of Solar Energy Costs in Communities
+[NO] 12/13 | Fairness Is Not Enough: Auditing Competence and Intersectional Bias in AI-Powered Résumé Screening
+[NO] 13/13 | Review for "ASC-ADMM-Net: ADMM Unfolding Network with ASC Prior for Undersampled SAR Imaging"
+筛选完成：共 13 篇；Yes = 0 篇；已保存到 papers/select_paper2026-12-05.json。
+邮件发送成功！
+[2026-12-06 03:00:37] 任务执行成功！
