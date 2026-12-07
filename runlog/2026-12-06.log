@@ -1,0 +1,20 @@
+[2026-12-07 03:00:38] 开始执行论文搜索任务
+搜索关键词: code
+搜索日期范围: 2026-12-06
+正在获取论文...
+[ACM] 2026-12-6 | Augmented Real-Audio Reality for HeARables
+[ACM] 2026-12-6 | \(\mathcal{A}\textit{rt2}\mathcal{M}\textit{us}\) : Artwork-to-Music Generation via Visual Conditioning and Large-Scale Cross-Modal Alignment
+[ACM] 2026-12-6 | Dynamic API Role Perimeter Discovery for Broken Function Level Authorization Detection
+[ACM] 2026-12-6 | MAQuE: Benchmarking the Inquiry Capability of Medical Agents in Interactive Settings
+[ACM] 2026-12-6 | Empirical Evaluation of Log Parsing and Anomaly Detection in Heterogeneous Modern Systems
+共写入 5 条记录，保存到 papers/paper2026-12-06.json。
+论文获取成功，文件路径: papers/paper2026-12-06.json
+正在筛选、翻译并发送邮件...
+[NO] 1/5 | Augmented Real-Audio Reality for HeARables
+[NO] 2/5 | \(\mathcal{A}\textit{rt2}\mathcal{M}\textit{us}\) : Artwork-to-Music Generation via Visual Conditioning and Large-Scale Cross-Modal Alignment
+[NO] 3/5 | Dynamic API Role Perimeter Discovery for Broken Function Level Authorization Detection
+[NO] 4/5 | MAQuE: Benchmarking the Inquiry Capability of Medical Agents in Interactive Settings
+[NO] 5/5 | Empirical Evaluation of Log Parsing and Anomaly Detection in Heterogeneous Modern Systems
+筛选完成：共 5 篇；Yes = 0 篇；已保存到 papers/select_paper2026-12-06.json。
+邮件发送成功！
+[2026-12-07 03:01:13] 任务执行成功！

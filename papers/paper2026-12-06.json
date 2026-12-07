@@ -1,0 +1,47 @@
+[
+  {
+    "date": "2026-12-6",
+    "title": "Augmented Real-Audio Reality for HeARables",
+    "authors": "Vivian Shen, Chris Harrison",
+    "publish": "ACM Transactions on Computer-Human Interaction",
+    "url": "https://doi.org/10.1145/3872840",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-6",
+    "title": "\\(\\mathcal{A}\\textit{rt2}\\mathcal{M}\\textit{us}\\) : Artwork-to-Music Generation via Visual Conditioning and Large-Scale Cross-Modal Alignment",
+    "authors": "Ivan Rinaldi, Matteo Mendula, Nicola Fanelli, Florence Levé, Matteo Testi, Giovanna Castellano, Gennaro Vessio",
+    "publish": "ACM Transactions on Multimedia Computing, Communications, and Applications",
+    "url": "https://doi.org/10.1145/3872438",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-6",
+    "title": "Dynamic API Role Perimeter Discovery for Broken Function Level Authorization Detection",
+    "authors": "Anbin Wu, Zhiyong Feng, Ruitao Feng, Haifeng Shen, Zhenchang Xing, Yang Liu",
+    "publish": "ACM Transactions on Software Engineering and Methodology",
+    "url": "https://doi.org/10.1145/3872842",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-6",
+    "title": "MAQuE: Benchmarking the Inquiry Capability of Medical Agents in Interactive Settings",
+    "authors": "Linlu Gong, Ante Wang, Yunghwei Lai, Weizhi Ma, Yang Liu",
+    "publish": "ACM Transactions on Information Systems",
+    "url": "https://doi.org/10.1145/3872967",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-6",
+    "title": "Empirical Evaluation of Log Parsing and Anomaly Detection in Heterogeneous Modern Systems",
+    "authors": "Yicheng Sun, Jacky Wai Keung, Zhen Yang, Hongyu Zhang, Xiaoxue Ma, Xiao Yu, Shuo Liu",
+    "publish": "ACM Transactions on Software Engineering and Methodology",
+    "url": "https://doi.org/10.1145/3873115",
+    "source": "ACM",
+    "abstract": "None"
+  }
+]
