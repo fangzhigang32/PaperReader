@@ -1,0 +1,145 @@
+[
+  {
+    "date": "2026-12-07",
+    "title": "ReFuzzRTL: Fuzzing RISC-V RTL with Reinforcement Learning and Mined Assertions",
+    "authors": "Mohammad Reza Heidari Iman, Oscar Francisco Lopez Carrasco, Giorgio Di Natale",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.11070v1",
+    "source": "arXiv",
+    "abstract": "Modern hardware verification faces escalating challenges as processor designs grow increasingly complex, with traditional verification approaches struggling to provide adequate design behavior coverage while maintaining efficiency. Random testing fails to systematically explore critical corner cases, whereas formal verification suffers from scalability limitations and requires significant manual effort. Furthermore, emerging machine learning-guided verification techniques are limited by the lack of high-quality assertion datasets and intelligent stimulus generation strategies. This paper presents ReFuzzRTL, a reinforcement learning-based RTL fuzzing framework that combines intelligent mutation selection with adaptive assertion processing and validation. Our framework introduces two key innovations: (i) a Multi-Armed Bandit mutation engine (UCB1, $\\varepsilon$-greedy) that dynamically optimizes stimulus generation, and (ii) a systematic assertion fault-tagging and filtering procedure that identifies potentially unreliable mined assertions. Together, these components enable adaptive mutation selection and provide complementary property-level validation during fuzzing. Evaluation on three RISC-V processor architectures (Boom, Rocket, and CVA6) demonstrates improvements in coverage and differential-mismatch detection efficiency, together with successful detection of all nine injected Hardware Trojans. In addition to immediate verification gains, ReFuzzRTL establishes an open research platform with automated reporting and standardized datasets to support future ML-assisted verification. ReFuzzRTL thus advances RTL verification by delivering both practical improvements in fuzzing effectiveness and a long-term foundation for intelligent, data-driven hardware verification.",
+    "title_zh": "ReFuzzRTL：使用强化学习和挖掘的断言进行RISC-V RTL模糊测试",
+    "abstract_zh": "随着处理器设计日益复杂，现代硬件验证面临不断升级的挑战，传统验证方法在提供充分设计行为覆盖的同时难以保持效率。随机测试无法系统性地探索关键边界情况，而形式验证则面临可扩展性限制且需要大量人工工作。此外，新兴的机器学习引导验证技术受限于高质量断言数据集的缺乏和智能激励生成策略。本文提出了ReFuzzRTL，一种基于强化学习的RTL模糊测试框架，结合了智能变异选择和自适应断言处理与验证。我们的框架引入了两项关键创新：(i) 多臂老虎机变异引擎（UCB1、ε-贪婪算法），能够动态优化激励生成；(ii) 系统性的断言故障标记和过滤程序，用于识别可能不可靠的挖掘断言。这些组件共同实现了自适应变异选择，并在模糊测试期间提供互补的属性级验证。在三种RISC-V处理器架构（Boom、Rocket和CVA6）上的评估表明，该方法提高了覆盖率和差异不匹配检测效率，并成功检测出所有九个注入的硬件木马。除了即时的验证收益外，ReFuzzRTL还建立了一个开放研究平台，具有自动化报告和标准化数据集，以支持未来的机器学习辅助验证。ReFuzzRTL通过提供模糊测试有效性的实际改进和智能、数据驱动硬件验证的长期基础，推动了RTL验证的发展。"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "LibEnc: A Liberty-Native Inductive Encoder for AI-EDA Pipelines",
+    "authors": "Jeongyeol Lee, Tae-Min Park, Sung-Hyuk Cho, Je-Woo Jang, Junyong Oh, Joon-Sung Yang",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.10689v1",
+    "source": "arXiv",
+    "abstract": "Standard-cell information is increasingly used by AI-EDA frameworks, yet existing cell representations are tied to the task or the flow that produces them. As libraries evolve through Design-Technology Co-Optimization, updating a flow-supervised or transductive representation requires repeated design-flow execution or another round of training. We present LibEnc, a self-supervised inductive encoder for combinational cells that follows Liberty's structure: the lookup tables of each pin are aggregated into a pin-level vector, and pin vectors are fused with the cell's function and static scalars into a fixed-size embedding. Once pretrained, the encoder remains frozen and embeds unseen cells and libraries through inference alone. On a 28nm library, lightweight probes recover area, leakage, and delay more accurately from its frozen embeddings than from those of LLM baselines and the prior Liberty encoder, and the same encoder transfers without retraining to unseen 14nm and 7nm libraries while embedding a full library over 40$\\times$ faster than the LLM baselines. In netlist-level PPA prediction, LibEnc gives the lowest error on area, arrival time, and total power both before and after a new $V_{th}$ variant enters the library, with neither the encoder nor the predictor retrained. LibEnc therefore supplies cell embeddings that downstream models reuse as libraries evolve.",
+    "title_zh": "LibEnc：一种面向AI-EDA流程的自由原生归纳编码器",
+    "abstract_zh": "标准单元信息正被越来越多的AI-EDA框架使用，然而现有的单元表示方法依赖于特定任务或生成它们的流程。随着库通过设计技术协同优化(DTCO)不断演进，更新流程监督或归纳表示需要重复执行设计流程或进行另一轮训练。我们提出了LibEnc，这是一种用于组合单元的自监督归纳编码器，遵循Liberty的结构：将每个引脚的查找表聚合成引脚级向量，然后将引脚向量与单元的功能和静态标量融合为固定大小的嵌入。一旦预训练完成，编码器将保持冻结状态，仅通过推理就能嵌入未见过的单元和库。在一个28nm库上，轻量级探针从其冻结嵌入中恢复面积、漏电和延迟的准确性，优于LLM基线和先前的Liberty编码器，并且相同的编码器无需重新训练即可迁移到未见过的14nm和7nm库，同时嵌入完整库的速度比LLM基线快40倍以上。在网表级PPA预测中，无论是在新的Vth变体进入库之前还是之后，LibEnc在面积、到达时间和总功耗方面都给出了最低的误差，且无需重新训练编码器或预测器。因此，LibEnc提供了下游模型可重用的单元嵌入，使库能够持续演进。"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Practical Binary 1-day Vulnerability Discovery via Binary-to-Source Code Matching",
+    "authors": "Zhipeng Xue, Zhijie Liu, Zhipeng Gao, Yutian Tang, Ling Jiang, Sen Nie, Shi Wu",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.10160v1",
+    "source": "arXiv",
+    "abstract": "Detecting vulnerabilities in binary code, such as third-party library packages, is an important task, because many software applications are distributed without source code and only release stripped binary packages. Previous studies achieved promising performance on this task by employing the \\textit{binary-to-binary} matching techniques. However, \\textit{binary-to-binary} matching heavily relies on the availability of a binary vulnerability database, which is hard to obtain and update. For example, the newest binary vulnerability database was constructed in 2025 and only contains around 600 CVEs, severely limiting its practical usage. To address the shortcomings of \\textit{binary-to-binary} matching methods, in this study, we propose a \\textit{binary-to-source} vulnerability detection approach, \\tool, to detect binary vulnerabilities by directly matching binary functions to the CVE-related source code. Specifically, \\tool first trains a binary-to-source alignment model to retrieve possible vulnerabilities for the binary functions. Following that, it uses a context-aware vulnerability filter to alleviate the false positive problem and uses an LLM-based validator to further distinguish patched and unpatched cases. The evaluation results demonstrate that \\tool outperforms the state-of-the-art baseline, BinaryAI, by 25.0\\%, 9.5\\%, and 18.0\\% in Precision, Recall, and F1 score, respectively. Our practical case study shows that \\tool successfully detects two newly exploited vulnerabilities, highlighting its practicality and effectiveness in real-world applications.",
+    "title_zh": "通过二进制到源代码匹配实现实用的1天漏洞发现",
+    "abstract_zh": "检测二进制代码中的漏洞，例如第三方库包，是一项重要任务，因为许多软件应用程序在没有源代码的情况下分发，仅发布剥离的二进制包。先前的研究通过采用二进制到二进制匹配技术在此任务上取得了有前景的性能。然而，二进制到二进制匹配严重依赖于二进制漏洞数据库的可用性，而这类数据库难以获取和更新。例如，最新的二进制漏洞数据库构建于2025年，仅包含约600个CVE，严重限制了其实际应用。为解决二进制到二进制匹配方法的不足，本研究提出了一种二进制到源代码的漏洞检测方法\\tool，通过直接将二进制函数与CVE相关的源代码匹配来检测二进制漏洞。具体而言，\\tool首先训练一个二进制到源代码的对齐模型，为二进制函数检索可能的漏洞。随后，它使用一个上下文感知的漏洞过滤器来减轻误报问题，并使用基于大型语言模型的验证器来进一步区分已修补和未修补的情况。评估结果表明，在精确率、召回率和F1分数方面，\\tool分别比最先进的基线方法BinaryAI高出25.0%、9.5%和18.0%。我们的实际案例研究表明，\\tool成功检测到两个新被利用的漏洞，突显了其在实际应用中的实用性和有效性。"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "cd1: Reinforcing Causal Diffusion Language Models with Exact Likelihood Policy Optimization over Contiguous Parallel Decoding",
+    "authors": "Qi He, Yiyang Fang, Minghao Liu, Guanyu Jiang, Zhennan Shen, James Kwok, Yi R. Fung",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.11346v1",
+    "source": "arXiv",
+    "abstract": "Causal diffusion language models (DLMs) combine the parallel decoding of diffusion with the tractability of autoregressive models. However, existing practice largely inherits its decoding order and reinforcement learning (RL) objective from bidirectional DLMs, leaving principles specific to the causal setting underexplored. We show that the confidence-based arbitrary order adopted from bidirectional DLMs is harmful, as it lets the model commit leap tokens before the context on their left is decided, and it lowers accuracy, exploration capability and decoding speed at inference. Decoding in the sequential order, in which every pass commits a contiguous run of tokens, removes leap tokens while keeping parallel commits and raises average code accuracy from 53.7% to 63.9%. We further show that under this contiguous parallel decoding the likelihood of a decoding trajectory can be computed exactly in a single forward pass, and propose Exact Likelihood Policy Optimization (ELPO), which optimizes the parallel decoding policy that is executed at inference. ELPO outperforms all baselines on math and code benchmarks across different backbones, exceeding the strongest baseline by up to 13.4 points in average accuracy, and it remains the most accurate method when all methods are decoded at the same speed. Together, contiguous parallel decoding and ELPO form cd1, a unified framework for decoding and reinforcing causal DLMs. Our code is publicly available at https://github.com/H0key-22/cd1.",
+    "title_zh": "cd1: 通过连续并行解码的精确似然策略优化强化因果扩散语言模型",
+    "abstract_zh": "因果扩散语言模型(DLMs)结合了扩散的并行解码与自回归模型的易处理性。然而，现有实践在很大程度上从双向DLMs继承了其解码顺序和强化学习(RL)目标，导致特定于因果设置的原则探索不足。我们表明，从双向DLMs采用的基于置信度的任意顺序是有害的，因为它让模型在左侧上下文确定之前就提交跳跃令牌，并且在推理时降低了准确性、探索能力和解码速度。顺序解码，即每次提交连续的令牌序列，消除了跳跃令牌，同时保持并行提交，并将平均代码准确性从53.7%提高到63.9%。我们进一步表明，在这种连续并行解码下，解码轨迹的可能性可以在单次前向传播中精确计算，并提出了精确似然策略优化(ELPO)，该方法优化了在推理时执行的并行解码策略。ELPO在数学和代码基准测试中优于所有基线模型，在不同骨干模型上平均准确率最高超过最强基线13.4个百分点，并且在所有方法以相同速度解码时，它仍然是最准确的方法。连续并行解码和ELPO共同构成了cd1，一个用于解码和强化因果DLMs的统一框架。我们的代码已在https://github.com/H0key-22/cd1上公开可用。"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Leveraging API Documentation for Constraint-Aware Fuzzing",
+    "authors": "Facundo Molina, José Antonio Zamudio Amaya, Alessandra Gorla, Andreas Zeller",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.11345v1",
+    "source": "arXiv",
+    "abstract": "Testing software libraries is challenging because APIs often impose complex, informally documented input constraints that are difficult to encode and maintain. This limits grammar-based and constraint-aware fuzzing, which rely on accurate specifications. We present DoGFuzz, a documentation-guided approach that uses large language models (LLMs) to translate API documentation into input constraints for off-the-shelf grammar-based fuzzers. On 1,100 Python APIs from several domains, DoGFuzz generates 11.1% more valid inputs than plain grammar-based fuzzing and explores more of the valid input space than a direct LLM baseline; its constraints reach 69.3% precision and 70.7% recall. On deep-learning libraries, it raises the pass rate from 46.5% (DocTer) to 70.3%, improves the pass rate of ACETest by 11.5 percentage points, and increases code coverage. Compared with the LLM-based fuzzer Centaur, it generates valid inputs for 243-252 of 264 APIs (vs. 163) and ten times more distinct valid inputs. On a scalability analysis, across 2,048 APIs, DoGFuzz generates grammars for 99.8% and valid inputs for 1,010 (49.3%) without manual tuning, and exposes crashes in 25 PyTorch and TensorFlow APIs, including a previously unreported uninitialized-memory disclosure in TensorFlow, fixed upstream with our patch. These results show that LLM-based constraint extraction effectively enhances grammar-based fuzzing.",
+    "title_zh": "利用API文档进行感知约束的模糊测试",
+    "abstract_zh": "测试软件库具有挑战性，因为API通常施加复杂且非正式记录的输入约束，这些约束难以编码和维护。这限制了基于语法和感知约束的模糊测试，因为这些方法依赖于准确的规范。我们提出了DoGFuzz，一种文档引导的方法，利用大型语言模型(LLM)将API文档转换为现成语法模糊测试器的输入约束。在来自多个领域的1,100个Python API上，DoGFuzz比普通语法模糊测试生成11.1%的有效输入，并且比直接LLM基线探索了更多有效输入空间；其约束达到69.3%的精确度和70.7%的召回率。在深度学习库上，它将DocTer的通过率从46.5%提高到70.3%，将ACETest的通过率提高11.5个百分点，并增加了代码覆盖率。与基于LLM的模糊测试器Centaur相比，它为264个API中的243-252个生成有效输入(而Centaur为163个)，并且生成的不同有效输入数量是后者的十倍。在可扩展性分析中，跨2,048个API，DoGFuzz无需手动调整为99.8%的API生成语法，为1,010个(49.3%)生成有效输入，并在25个PyTorch和TensorFlow API中暴露崩溃，包括TensorFlow中先前未报告的未初始化内存泄露问题，该问题已通过我们的补丁在上游修复。这些结果表明，基于LLM的约束提取有效增强了语法模糊测试。"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "LLM-OpBench: Efficient Benchmarking and Selection of LLM Operators for Automated Algorithm Design",
+    "authors": "Iryna Kovalchyk, Koen Simonides, Thiago Rios, Thomas H. W. Bäck, Anna V. Kononova, Niki van Stein",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.11438v1",
+    "source": "arXiv",
+    "abstract": "Large language model-driven evolutionary frameworks such as LLaMEA discover optimization algorithms by using prompts as variation operators. Despite their central role in the search process, these variation operators are chosen ad hoc (typically uniformly at random), and their cost and effectiveness across the search are largely unknown. In this paper, we propose LLM-OpBench a benchmarking methodology for evaluating prompt operators through isolated parent-child comparisons, allowing their individual effects to be assessed independently of population dynamics and selection processes in full evolutionary runs, which requires less cost than full runs. We experimentally evaluate ten mutation and crossover operators on the MA-BBOB benchmark suite with two LLM backbones (Gemini-3-flash and Qwen3-Coder). We also propose and evaluate offline and adaptive online operator selection strategies using complete evolutionary runs to determine whether informed operator selection improves optimization performance compared to uniform random selection. The results show that prompt operators differ in reliability in generating valid offspring, step size, and effect on code structure, and their utility depends on parent fitness. There is no single operator that performs best throughout the whole search. Furthermore, crossover operators perform competitively with mutation in isolation and contribute the most to improvements in later generations. Finally, informed operator selection strategies like SW-UCB-L consistently outperform uniform random sampling for both LLM backbones. All three informed operator selection strategies outperform random selection from generation 10 onward for Gemini-3-flash, while for Qwen3-Coder, this advantage appears after the first generation. Our results show that operator choice should be treated as an explicit, learnable component of automated algorithm design.",
+    "title_zh": "LLM-OpBench：自动化算法设计中LLM算子的高效基准测试与选择",
+    "abstract_zh": "大型语言模型驱动的进化框架（如LLaMEA）通过使用提示作为变异算子来发现优化算法。尽管这些变异算子在搜索过程中扮演核心角色，但它们的选择通常是随意进行的（通常是均匀随机选择），并且它们在整个搜索过程中的成本和效果在很大程度上是未知的。在本文中，我们提出了LLM-OpBench，一种通过独立的父子比较来评估提示算子的基准测试方法，使其个体效应能够独立于完整进化运行中的种群动态和选择过程进行评估，且成本低于完整运行。我们在MA-BBOB基准测试套件上使用两个LLM骨干模型（Gemini-3-flash和Qwen3-Coder）对十种变异和交叉算子进行了实验评估。我们还提出了并评估了离线和自适应在线算子选择策略，通过完整的进化运行来确定，与均匀随机选择相比，信息丰富的算子选择是否能提高优化性能。结果表明，提示算子在生成有效后代、步长和对代码结构的影响方面存在可靠性差异，其效用取决于父代适应度。在整个搜索过程中，没有单一算子表现最佳。此外，交叉算子在单独使用时与变异算子具有竞争力，并对后期代的改进贡献最大。最后，信息丰富的算子选择策略（如SW-UCB-L）在两个LLM骨干模型上都 consistently优于均匀随机采样。对于Gemini-3-flash，所有三种信息丰富的算子选择策略从第10代开始优于随机选择；而对于Qwen3-Coder，这种优势在第一代之后出现。我们的结果表明，算子选择应被视为自动化算法设计的明确、可学习的组成部分。"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "DecompilAI: Training LLM Decompilers on Behaviour, Not Tests",
+    "authors": "Shreyas Avadhoot Gosavi",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.11061v1",
+    "source": "arXiv",
+    "abstract": "Large language models (LLMs) now rewrite decompiler output into readable C, and they are trained and evaluated by whether that C compiles and passes a function's shipped tests. We show that this signal is weak: on HumanEval-Decompile, 8-33% of the outputs of five open models that pass every shipped test still behave differently from the original function on other inputs. We present DecompilAI, a test-free behaviour checker that uses no predefined or human-written test cases. It runs the original and the candidate side by side on seeded, type-aware inputs and a coverage-guided corpus, under sanitizers, and compares return values, written memory, reachable heap objects and printed output. Finding no divergence is evidence of agreement on the inputs tried, not a proof of equivalence. Comparing each of 164 functions with itself raises no false alarm, and the checker finds 41% of the injected bugs that the shipped tests miss. A cheap setting of the same checker is fast enough to serve as a reinforcement learning reward; of the outputs it accepts, 0.86-2.2% are rejected by the full setting. Using it as the only reward, six hours of GRPO with LoRA on a single L4 GPU raise Decaf-Gen-1.3B from 27.1% to 41.2% of the 656 HumanEval-Decompile prompts with no divergence found (+14.1 points; +13.6 after removing six evaluation functions found copied into the training data). The share of test-passing outputs that diverge falls from 33% to 11%. A second run with a different seed and prompt order reaches 41.8%. On FreshCode, a new set of 227 C functions (908 prompts) from repositories created after the evaluated models were released, the trained model goes from 13.4% to 25.8%. With options for structs and callees, added after these experiments, the checker can check 67% of 5,000 real functions from AnghaBench (65% against their gcc -O2 binaries), up from 2.8%. We release the checker under Apache-2.0.",
+    "title_zh": "DecompilAI：基于行为而非测试训练LLM反编译器",
+    "abstract_zh": "大型语言模型(LLMs)现在可以将反编译器输出重写为可读的C代码，并且它们通过生成的C代码能否编译并通过函数的已发布测试来进行训练和评估。我们表明，这个信号是薄弱的：在HumanEval-Decompile上，五个开源模型中每个模型都能通过所有已发布测试，但它们8-33%的输出在其他输入上仍与原始函数表现不同。我们提出了DecompilAI，一个无需测试用例的行为检查器，它不使用任何预定义或人工编写的测试用例。它在种子化、类型感知的输入和覆盖率引导的语料库上并行运行原始函数和候选函数，并在sanitizers环境下比较返回值、写入的内存、可达的堆对象和输出。未发现分歧仅表明在尝试的输入上一致，而非等价的证明。将164个函数中的每个与自身比较不会引发误报，并且该检查器能发现已发布测试遗漏的41%的注入错误。该检查器的一种廉价设置足够快，可用作强化学习奖励；在其接受的输出中，0.86-2.2%被完整设置拒绝。将其作为唯一奖励，在单个L4 GPU上使用LoRA进行六小时GRPO训练，使Decaf-Gen-1.3B模型在656个HumanEval-Decompile提示中无分歧发现的占比从27.1%提升到41.2%（+14.1分；去除六个被发现复制到训练数据中的评估函数后为+13.6）。通过测试但表现不一致的输出比例从33%降至11%。第二次使用不同种子和提示顺序的运行达到41.8%。在FreshCode上（这是一个包含227个C函数（908个提示）的新集合，这些函数来自评估模型发布后创建的仓库），训练后的模型表现从13.4%提升到25.8。在添加结构和被调用者选项后（这些是在实验后添加的），该检查器可以检查AnghaBench中5,000个真实函数的67%（对比其gcc -O2二进制文件为65%），远高于之前的2.8%。我们在Apache-2.0许可下发布了该检查器。"
+  },
+  {
+    "date": "2026-12-7",
+    "title": "WIP: The \"Trojan Horse\" Approach: Teaching Students to Audit Flawed AI-Generated Code",
+    "authors": "Inna Shvartsman",
+    "publish": "2026 IEEE Frontiers in Education Conference (FIE)",
+    "url": "https://doi.org/10.1109/fie68827.2026.11807138",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "工作中：特洛伊木马教学法：教导学生审计有缺陷的AI生成代码",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-7",
+    "title": "AI- and Transfer-Learning-Based Multiobjective Synthesis of mm-Wave Circuits With PVT Modeling and Automatic Full Layout Generation",
+    "authors": "Ricardo Martins, Luís Mendes, João Caldinhas Vaz, Fábio Passos",
+    "publish": "IEEE Transactions on Microwave Theory and Techniques",
+    "url": "https://doi.org/10.1109/tmtt.2026.3759396",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于AI和迁移学习的毫米波电路多目标综合，包含PVT建模和全自动布局生成",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-7",
+    "title": "WIP: Chat-Debugging: Large Language Model as a Hardware Debugging Assistant",
+    "authors": "Andrew Ash, John Hu",
+    "publish": "2026 IEEE Frontiers in Education Conference (FIE)",
+    "url": "https://doi.org/10.1109/fie68827.2026.11807100",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "开发中：聊天调试：大型语言模型作为硬件调试助手",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-7",
+    "title": "WIP: Learning by Fixing-a Collection of Broken Programs for Learning Programming",
+    "authors": "Edvard Pedersen, Øyvind Nohr",
+    "publish": "2026 IEEE Frontiers in Education Conference (FIE)",
+    "url": "https://doi.org/10.1109/fie68827.2026.11807548",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "边修复边学习：编程学习中的故障程序集",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-7",
+    "title": "CodeStylist: Supporting Early Undergraduate Programmers with Course-Aware Code Style Feedback",
+    "authors": "Ethan Dickey, Libra Vento, Peter Kurto, Andres Bejarano",
+    "publish": "2026 IEEE Frontiers in Education Conference (FIE)",
+    "url": "https://doi.org/10.1109/fie68827.2026.11806962",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "CodeStylist：通过课程感知的代码风格反馈支持早期本科程序员",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-7",
+    "title": "WIP: Usefulness-Gated, Intent-Aware Code Comment Generation with Large Language Models",
+    "authors": "Sankar Raghuthaman, Kenil M. Patel, Vihar Shah, Edward F. Gehringer",
+    "publish": "2026 IEEE Frontiers in Education Conference (FIE)",
+    "url": "https://doi.org/10.1109/fie68827.2026.11807253",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于实用性门控和意图感知的大型语言模型代码注释生成",
+    "abstract_zh": "None"
+  }
+]
