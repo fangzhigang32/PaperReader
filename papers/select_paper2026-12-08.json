@@ -1,0 +1,222 @@
+[
+  {
+    "date": "2026-12-08",
+    "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+    "authors": "Xinyu Ye, Kaiwen Xiong, Haoqin Tu, Siwei Han, Haonian Ji, Junlin Chen, Meng Chen, Jianwen Chen, Shi Qiu, Wenhao Zheng, Zhaoyang Wang, Huichi Zhou, Sicong Jiang, Haoting Zhang, Jiaqi Liu, Xingbo Du, Yanqing Liu, Nuo Yi, Peng Xia, Xiaoke Huang, Lei Cai, Fang Wu, Zijun Wang, Juncheng Wu, Siyu Lin, Yixuan Wang, Yiyang Zhou, Brian R. Bartoldson, Mingyu Chen, Sasha Cui, Haoyue Dai, Daize Dong, Jiawen Du, Zhenbang Du, Ansel Kaplan Erol, Shicheng Fan, Yangzhenyu Gao, Yifeng Guan, Qijun Han, Yuwei Han, Jinghai He, Thorben Jansen, Nanshan Jia, Yingxin Jia, Yanqiong Jiang, Bhavya Kailkhura, Chenxin Li, Hangqi Li, Jiahan Li, Kaican Li, Shangzhe Li, Yiyao Li, Yuchen Li, Zhi Li, Zhixu Li, Zhongzhi Li, Zongxia Li, Yuanze Lin, Yue Liu, Zhiwei Liu, Mengyao Lu, Yifan Lu, Nanqing Luo, Satya Sai Srinath Namburi GNVV, Junzhi Ning, Peizhi Niu, Mika Okamoto, Shu Pu, Tianhao Qi, Sucheng Ren, Chandan Singh, Haoran Sun, Jiankai Sun, Yehui Tang, Bo Wang, Chao Wang, Feng Wang, Jiayu Wang, Kangrui Wang, Tianfu Wang, Yuhan Wang, Dongxia Wu, Huaijin Wu, Xiyang Wu, Renqiu Xia, Zhiqiu Xia, Weihang Xiao, Hao Xiong, Xinyu Yang, Yaolong Yu, Long Yuan, Kaide Zeng, Congyu Zhang, Rongzhi Zhang, Tiezheng Zhang, Yuhui Zhang, Zhixian Zhang, Zongzheng Zhang, Bingchen Zhao, Haoyu Zhao, Yusheng Zhao, Jie Zhu, Rojin Ziaei, Meng Fang, Jingshen Wang, Zilong Zheng, Yu An, Hector Liu, Jiawei Zhou, Yuejiang Liu, Weitong Zhang, Xiao Wang, Ying Wei, Yao Lu, Tong Xie, Sheng Wang, Dongruo Zhou, Ningyu Zhang, Jiaheng Zhang, Manling Li, Linjie Li, Zhen-Yu Zhang, Calvin Xiao, Huan-ang Gao, Patrick Diamond, Jianqing Fan, Peter Glynn, Yun Li, Tengyu Ma, Yejin Choi, David Pennock, Jun Wang, Lei Xing, Alan Yuille, James Zou, Chaithanya Bandi, Vincent Sunn Chen, Steven Dillmann, Zhen Dong, Yuyin Zhou, Junchi Yan, Hongyi Wang, Linjun Zhang, Zeyu Zheng, Cihang Xie, Huaxiu Yao",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.12838v1",
+    "source": "arXiv",
+    "abstract": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a method that fails on unseen inputs. Existing evaluations largely assess whether an agent can complete a task from a specification, leaving open whether it can improve a method that already works such that the gain holds on unseen inputs. We introduce RSI-Exam 1.0, a benchmark of 80 research tasks in six domains, with 35 public and 45 private tasks. In each task, an agent has up to 12 hours to improve a working method with a self-check on visible inputs, and a separate verifier then executes the submitted method once on hidden inputs, so that the score measures whether the improvement generalizes. The tasks are contributed by more than 130 domain experts from 50 institutions, and each task passes four stages of review before it is admitted. Scores are reported on a common scale on which the starter scores 0, a measured reference solution scores 60, and a justified ceiling scores 100. Among the 19 model-harness systems that we evaluate, the strongest system, GPT-6.2 Astra with Codex, obtains a mean score of 48.7 out of 100, which leaves substantial room for improvement. Every system scores lower on the hidden inputs than on the visible ones, and the decrease is smallest for the Claude models. Stronger systems still improve many tasks even when starting from the strongest available submission, whereas a weaker system rarely does. Code, public tasks, and the leaderboard are available at https://rsi-exam.ai.",
+    "title_zh": "RSI-Exam 1.0：通过可执行研究评估递归自我改进的基准",
+    "abstract_zh": "大型语言模型(LLM)代理可以自主执行研究循环数小时，修订代码、运行实验并将结果纳入下一次修订。然而，运行的循环并不等同于改进的循环：代理可能会提高其观察到的指标，同时产生一种在未见输入上失败的方法。现有评估主要关注代理能否根据规范完成任务，而未明确代理能否改进已有效的方法，使改进在未见输入上依然有效。我们引入RSI-Exam 1.0，这是一个包含六个领域80个研究任务的基准，其中35个为公开任务，45个为私有任务。在每个任务中，代理有最多12小时的时间来改进一个有效的方法，并在可见输入上进行自我检查，然后独立的验证器会在隐藏输入上执行一次提交的方法，以衡量改进是否具有泛化能力。这些任务由来自50个机构的130多名领域专家贡献，每个任务在纳入前需经过四个阶段的评审。分数在统一量表上报告，其中初始得分为0，测量的参考解决方案得分为60，有理化的上限得分为100。在我们评估的19个模型系统中，最强的系统GPT-6.2 Astra与Codex组合获得了48.7的平均分（满分100），仍有很大的改进空间。所有系统在隐藏输入上的得分都低于可见输入，而Claude模型的下降幅度最小。即使从最强的可用提交开始，更强的系统仍能改进许多任务，而较弱的系统则很少能做到。代码、公开任务和排行榜可在https://rsi-exam.ai获取。"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution",
+    "authors": "Rahul Chandelkar",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.12500v1",
+    "source": "arXiv",
+    "abstract": "LLM decompiler refiners rewrite noisy static-decompiler pseudocode into cleaner C, yet models trained with supervised cross-entropy or sparse unit tests often fail agreement on verifier-tested behaviour, hallucinate symbols, and silently erase memory-safety vulnerabilities (Crash Absence). We introduce Rosetta, a 3.4B-active rank-32 LoRA family on Inkling-2-Mini (Rosetta, zero-thinking Rosetta-Fast, and an optional blind repair loop Rosetta-Repair on the same weights) trained over free Ghidra 12.2 inputs via four-stage reinforcement learning (GSPO, privileged-teacher Decomp-SDPO, and KL-anchored GSPO) on 5,908 tasks with no duplicate or near-duplicate rows detected by our audit. Every rollout is graded inside a bubblewrap sandbox by a four-gate verifier combining differential fuzzing, AddressSanitizer/UBSan, explicit Crash Parity, behaviour-gated readability, and AST anti-invention checks. On HumanEval-Decompile Track B, Rosetta's output passes the re-execution tests on 85.37% of stripped binaries, compared with 76.83% for the same backbone before post-training, using the same prompt and inference effort setting, while generating 62% fewer tokens. At higher effort, it achieves 86.59% re-execution on Track B and 81.09% exact agreement on differential fuzz tests across eight benchmarks (N = 1,481). On 454 out-of-distribution builds spanning 169 functions, it reaches 91.41%, a 3 74-point gain over the base model (paired, function-clustered 95% CI: 0.66-6.77 points), and yields 78/108 live ASan-verified PoCs under an independent Qwen3.8-27B security auditor (3.39x Raw Ghidra). With up to two rounds of repair using feedback from the binary, the same model reaches 90.48% across all eight benchmarks and 95.59% on the out-of-distribution builds without access to ground-truth signatures.",
+    "title_zh": "Rosetta：通过差分执行实现二进制反编译的强化学习",
+    "abstract_zh": "LLM反编译器优化器将嘈杂的静态反编译伪代码重写为更简洁的C代码，但通过监督交叉熵或稀疏单元测试训练的模型通常在验证器测试的行为上难以达成一致，会产生符号幻觉，并默默地抹除内存安全漏洞（崩溃缺失）。我们引入了Rosetta，这是一个基于Inkling-2-Mini的32个活跃秩的3.4B LoRA系列（包括Rosetta、零思考的Rosetta-Fast，以及在相同权重上可选的盲点修复循环Rosetta-Repair），通过四个阶段的强化学习（GSPO、特权教师Decomp-SDPO和KL锚定的GSPO）在5,908个任务上进行了训练，这些任务基于免费的Ghidra 12.2输入，且未检测到我们审计中发现的重复或近重复行。每次展开都在bubblewrap沙箱内通过四门验证器进行评分，该验证器结合了差异模糊测试、AddressSanitizer/UBSan、明确的崩溃一致性、行为门控可读性和AST反发明检查。在HumanEval-Decompile Track B上，Rosetta的输出在85.37%的剥离二进制文件上通过了重新执行测试，而同一骨干模型在微前训练前为76.83%，使用相同的提示和推理努力设置，同时生成了62%更少的标记。在更高努力下，它在Track B上达到86.59%的重新执行率，并在八个基准测试（N = 1,481）的差异模糊测试中达到81.09%的完全一致率。在涵盖169个函数的454个分布外构建中，它达到91.41%，比基础模型提高了3.74个百分点（配对、函数聚类95%置信区间：0.66-6.77个百分点），并在独立的Qwen3.8-27B安全审计下产生78/108个实时ASan验证的PoC（是原始Ghidra的3.39倍）。使用来自二进制文件的反馈进行最多两轮修复后，同一模型在所有八个基准测试上达到90.48%，在分布外构建上达到95.59%，无需访问真实签名。"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models",
+    "authors": "Yucheng Zhang, Yuhang Zhou, Bo Peng, Yifan Wu, Zhuokai Zhao, Serena Li, Bruno Ribeiro, Lizhu Zhang, Mingyi Wang",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.12385v1",
+    "source": "arXiv",
+    "abstract": "Looped language models (LoopLMs) increase effective depth by repeatedly applying shared Transformer blocks, offering a parameter-efficient approach to reasoning. While knowledge distillation provides a promising way for further enhancing their reasoning capabilities, conventional distillation does not explicitly account for their recurrent computation. In particular, readouts at different recurrent depths can generate reasoning trajectories with different lengths and structures. A single teacher trajectory may therefore provide uneven supervision across loops, while training only the final readout leaves intermediate loops without direct reasoning supervision. We introduce LoopDistill, a student-aware distillation framework that leverages trajectories generated at selected recurrent depths to construct depth-specific supervision targets. Each selected loop is supervised with a target adapted to its own reasoning behavior, while final-loop-anchored gradient alignment mitigates interference among depth-specific learning objectives. We evaluate LoopDistill on four mathematical reasoning benchmarks (AIME24, AIME25, AIME26, and OlympiadBench) and one code generation benchmark (LiveCodeBench v5), using Ouro-2.6B-Base as the student and Qwen3-30B-A3B or gpt-oss-20B as the teacher. Across the five benchmarks, LoopDistill achieves the highest average score with both teachers, outperforming the strongest baseline by 12.7 and 3.5 percentage points with Qwen3-30B-A3B and gpt-oss-20B, respectively.",
+    "title_zh": "循环蒸馏：面向循环语言模型的学生感知知识蒸馏",
+    "abstract_zh": "循环语言模型(LoopLMs)通过重复应用共享的Transformer块来增加有效深度，提供了一种参数高效的推理方法。虽然知识蒸馏为增强其推理能力提供了有前景的途径，但传统蒸馏并未明确考虑其循环计算特性。特别是，不同循环深度的读出可以生成具有不同长度和结构的推理轨迹。因此，单个教师轨迹可能在各个循环之间提供不均衡的监督，而仅训练最终读出则使中间循环缺乏直接的推理监督。我们引入了LoopDistill，一种学生感知的蒸馏框架，它利用在选定循环深度生成的轨迹来构建特定深度的监督目标。每个选定的循环都使用适应其自身推理行为的目标进行监督，同时以最终循环为锚点的梯度对齐减轻了特定深度学习目标之间的干扰。我们在四个数学推理基准测试(AIME24、AIME25、AIME26和OlympiadBench)和一个代码生成基准测试(LiveCodeBench v5)上评估了LoopDistill，使用Ouro-2.6B-Base作为学生模型，Qwen3-30B-A3B或gpt-oss-20B作为教师模型。在这五个基准测试中，LoopDistill在使用两位教师模型时均获得了最高平均分，分别比最强的基线模型高出12.7和3.5个百分点。"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation",
+    "authors": "Arian Yavari, Christian Gagné, Jiayi Hong",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.13330v1",
+    "source": "arXiv",
+    "abstract": "Natural language visualization (NL2Vis) systems increasingly answer a request by generating chart code, yet generated code does not always run, and code that runs can still draw the wrong chart. We present a multiagent NL2Vis framework that treats execution as a delivery contract: we return code only after it runs and produces a chart. The framework routes each request, infers its intent, grounds it in the data, plans and styles the chart, and generates code with an orchestrator and workers. Each worker's code passes a four-gate harness with typed repair, wrapped in a reliability loop that ends in a minimal verified scaffold. To evaluate the framework, we compare it with a stock minimal coding agent on the same model, inputs, sandbox, image blocking, and delivery check, with fixed, logged limits on executions, calls, time, and output length. On VisEval, the framework delivers its first executed program on 135/150 items against 14/150 for the baseline, with mean executions of 1.16 against 3.06, and legality is tied (82/150 against 81/150; McNemar p = 1.00). On an unpaired 54-file Vega corpus, it is non-shippable on 1/54 against 11/54, and on 0/54 with a second model; the reliability loop recovers 22 of 24 corpus runs that needed a later round. These gains do not come from the fallback: the scaffold shipped on 0/150 VisEval items and on one run in each corpus batch. Execution verification guarantees delivery, not correctness, which positions rendered-chart verification as the next stage.",
+    "title_zh": "执行验证的多智能体管道用于自然语言可视化代码生成",
+    "abstract_zh": "自然语言可视化(NL2Vis)系统越来越多地通过生成图表代码来响应用户请求，但生成的代码并不总是能够运行，即使能够运行的代码也可能绘制出错误的图表。我们提出了一个多代理NL2Vis框架，将执行视为交付契约：只有在代码运行并生成图表后，我们才返回代码。该框架通过编排器和工作器来路由每个请求、推断其意图、将其与数据关联、规划和设计图表样式并生成代码。每个工作者的代码通过一个带有类型修复的四门测试装置，包装在一个可靠性循环中，最终以最小验证支架结束。为了评估该框架，我们在相同的模型、输入、沙箱、图像阻止和交付检查条件下，将其与一个基础的最小编码代理进行比较，并设置了固定的、记录在案的执行次数、调用次数、时间和输出长度限制。在VisEval上，该框架在150个项目中有135个成功交付首次执行的程序，而基线只有14个，平均执行次数为1.16次，对比基线的3.06次；合法性持平(82/150对81/150；McNemar p = 1.00)。在一个包含54个文件的非配对Vega语料库中，该框架有1/54个不可交付，而使用第二个模型时为0/54；可靠性循环恢复了24个需要后续运行的语料库运行中的22个。这些收益并非来自回退机制：支架在VisEval的150个项目中有0个交付，在每个语料库批次中各有一次运行。执行验证保证了交付，而非正确性，这使渲染图表验证成为下一阶段。"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "EnMem: Experience as Intuitive Encoder Memory",
+    "authors": "Tianyi Li, Wenxuan Dong, Nan Wang, Donger Luo, Xinyun Zhang, Hao Geng",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.13219v1",
+    "source": "arXiv",
+    "abstract": "LLM agents can retrieve rules or query generative memory models, yet still lack fast, internalized intuition for real-time action. Simply training experience into weights fails when rules shift conditionally: old habits are hard to erase, and continual updates turn overconfident or unstable. To separate rule editing from fast execution, we introduce EnMem (Experience as Intuitive Encoder Memory). EnMem marks invalid records inactive in an auditable Explicit Bank and periodically compiles active experience into a 435M cross-encoder with Brier training, flushing transient patches. In 20-39 ms with zero output tokens, one encoder supports local tool gating with any System 2 LLM and closed-loop candidate ranking. Across five runs under conditional policy shifts, EnMem leads mixed accuracy (89.5%) and selective coverage (91.8%), improves retention over naive fine-tuning (92.6% vs. 90.5%), curbs variance, and ports across five LLMs. On 15,274 lithography trials, it beats neural and tree surrogates (82.4% vs. 73.0%/78.4% Top-1) and accelerates closed-loop Calibre optimization by 10 rounds with 40% fewer failures, matching a 78-feature GBDT asymptotically.",
+    "title_zh": "EnMem：作为直观编码器记忆的经验",
+    "abstract_zh": "LLM代理可以检索规则或查询生成式记忆模型，但仍然缺乏实时行动的快速内化直觉。简单地将经验训练到权重中，在规则条件性变化时会失效：旧习惯难以消除，持续更新会导致过度自信或不稳定。为了将规则编辑与快速执行分离，我们引入了EnMem（经验作为直观编码器记忆）。EnMem在可审计的显式银行中将无效记录标记为非活动状态，并定期将活跃经验编译成一个435M的交叉编码器，采用Brier训练，刷新临时补丁。在20-39毫秒且零输出令牌的情况下，一个编码器支持任何系统2 LLM的本地工具门控和闭环候选排名。在五次条件性策略转移运行中，EnMem在混合准确率（89.5%）和选择性覆盖率（91.8%）方面领先，比简单微调提高了保留率（92.6% vs 90.5%），抑制了方差，并可移植到五个LLM上。在15,274次光刻试验中，它优于神经和树代理（82.4% vs 73.0%/78.4% Top-1），并将闭环Calibre优化加速10轮，失败减少40%，渐近匹配78特征的GBDT。"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization",
+    "authors": "Yicheng Tao, Jun Araki, Lukas Lange",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.13150v1",
+    "source": "arXiv",
+    "abstract": "Software issue localization is essential to bug repair, and coding agents are increasingly capable of performing it through iterative repository search and code inspection. Traditional code retrieval-augmented generation (RAG) must build an index for each repository and update it as code changes, which incurs substantial overhead. Instead, agentic code retrieval commonly runs grep directly on the current working tree, so searches reflect edits without index maintenance. However, grep returns unranked results that can introduce substantial irrelevant context and increase token consumption. We propose Agentic-Grep, a grep-centric retrieval framework with trajectory-aware context management and feedback-trained reranking. It generates candidates with grep, then uses the current trajectory context to prioritize matches, optionally expand evidence, and account for code already shown in earlier turns. To prioritize results that help the agent at its current step rather than relying on query-code relevance alone, we train the reranker using feedback from subsequent views, edits, tests, and patches. On LocBench, Agentic-Grep cuts estimated cost to 40.3% of plain grep's and model calls by 42.2% while achieving the highest NDCG among evaluated agents; on SWE-bench Verified, it resolves the most issues with 10% fewer tokens than plain grep. These results show that trajectory-aware ranking makes grep more effective and economical by reducing irrelevant and repeated context.",
+    "title_zh": "Agentic-Grep：基于Grep的上下文管理与反馈训练重排序在软件问题定位中的应用",
+    "abstract_zh": "软件问题定位对错误修复至关重要，而编码代理正通过迭代代码库搜索和代码检查日益能够执行此任务。传统的代码检索增强生成(RAG)必须为每个代码库构建索引并在代码变更时更新，这会产生大量开销。相反，代理代码检索通常直接在当前工作树上运行grep，因此搜索能够反映编辑情况而无需维护索引。然而，grep返回未排序的结果，可能会引入大量无关上下文并增加token消耗。我们提出了Agentic-Grep，这是一个以grep为中心的检索框架，具有轨迹感知的上下文管理和反馈训练的重排序功能。它使用grep生成候选结果，然后利用当前轨迹上下文来优先匹配结果，可选择扩展证据，并考虑在先前轮次中已经显示的代码。为了优先考虑有助于代理当前步骤的结果，而不仅仅依赖于查询代码的相关性，我们使用后续视图、编辑、测试和补丁的反馈来训练重排序模型。在LocBench上，Agentic-Grep将估计成本降低到普通grep的40.3%，模型调用减少42.2%，同时在评估的代理中实现了最高的NDCG；在SWE-bench Verified上，它解决了最多的问题，使用的token比普通grep少10%。这些结果表明，轨迹感知排序通过减少无关和重复的上下文，使grep更加有效和经济。"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Leveraging Graph Decompositions for Faster Program Analysis and Compiler Optimization",
+    "authors": "Kerim Kochekov",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.12706v1",
+    "source": "arXiv",
+    "abstract": "Parameterized complexity offers a principled way to tackle computationally hard problems by exploiting structural properties of inputs. This thesis applies this framework to program analysis, formal verification, and compiler optimization, focusing on graph-based representations of programs such as control-flow and call graphs. For program analysis, we leverage structural parameters such as treewidth and treedepth to design fixed-parameter tractable algorithms within the Algebraic Program Analysis (APA) framework. We present an efficient on-demand APA approach that answers multiple source-target queries by combining tree decompositions with centroid decompositions, avoiding the treewidth blowup present in prior work and significantly improving runtime performance. For compiler optimization, we study function merging for binary-size reduction. We introduce a generalized formulation that allows semantics-preserving reordering of branches, enabling more flexible matching between functions. While this generalization makes the problem NP-hard, we analyze it using parameterized complexity and identify key parameters, including branching factor and nesting depth, that govern tractability. In formal verification, we bridge the gap in SAT-based program analysis between theoretically efficient dynamic programming and practically fast conflict-driven clause learning (CDCL). By proving that control-flow graphs of structured programs possess bounded treedepth, we introduce a novel treedepth-guided CDCL algorithm. This hybrid method achieves both practical efficiency and worst-case runtime guarantees that are linear in instance size and exponential only in treedepth. Overall, this thesis demonstrates how exploiting structural parameters enables efficient algorithms across program analysis, verification, and compiler optimization, bridging theory and practical performance improvements.",
+    "title_zh": "利用图分解加速程序分析与编译器优化",
+    "abstract_zh": "参数复杂性提供了一种利用输入结构特性来处理计算难题的系统性方法。本论文将这一框架应用于程序分析、形式验证和编译优化，重点关注程序的基于图的表示，如控制流图和调用图。在程序分析方面，我们利用树宽(treewidth)和树深度(treedepth)等结构参数，在代数程序分析(APA)框架内设计固定参数可追踪算法。我们提出了一种高效的按需APA方法，通过结合树分解和质心分解来回答多个源-目标查询，避免了先前工作中存在的树宽膨胀问题，并显著提高了运行时性能。在编译优化方面，我们研究了用于减小二进制大小的函数合并问题。我们引入了一种广义表述，允许对分支进行语义保持的重排序，从而实现函数之间更灵活的匹配。虽然这种广义化使问题变得NP难，但我们使用参数复杂性对其进行分析，并确定了决定可追踪性的关键参数，包括分支因子和嵌套深度。在形式验证方面，我们弥合了基于SAT的程序分析中理论上高效的动态编程与实践中快速的冲突驱动子句学习(CDCL)之间的差距。通过证明结构化程序的控制流图具有有界的树深度，我们引入了一种新颖的树深度引导的CDCL算法。这种混合方法既实现了实际效率，又获得了与实例大小成线性关系、仅与树深度成指数关系的最坏情况运行时间保证。总体而言，本论文展示了如何利用结构参数在程序分析、验证和编译优化中实现高效算法，从而弥合理论与实际性能改进之间的差距。"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "From LLM Reasoning to Verified Behavior: Execution-Grounded Specification Induction for Compatibility Auditing",
+    "authors": "Yuchen Zhang, Yuwei Liu, Yanhao Wang, Minghua Wang, Lin Huang",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.12648v1",
+    "source": "arXiv",
+    "abstract": "Large language models (LLMs) can reason about software behavior from documentation and source code, but their conclusions are difficult to check when requirements are implicit. In compatibility auditing, test suites encode behavioral expectations in individual tests, while direct LLM auditing can report differences that the systems do not exhibit. We present SysAudit, an LLM-agent framework for execution-grounded specification induction and compatibility auditing. SysAudit independently infers a specification for each implementation, expressing each claim as a condition and an expected observable outcome. It generates probes to test and refine claims on the corresponding system, then aligns the supported claims under a shared schema to identify candidate differences. For each candidate, SysAudit checks that the preconditions hold on both systems and reports a divergence only if the probes reproduce the predicted difference. We evaluated SysAudit on all 239 system calls implemented by Asterinas, a memory-safe, Linux-compatible operating system. Across three runs, SysAudit found 18 distinct compatibility bugs that Asterinas developers confirmed. Direct LLM auditing found 12, Syzkaller found 8, and each of the three syscall test suites found at most 4. These results demonstrate that execution-grounded, falsifiable reasoning can make LLM agents more reliable for semantic analysis under implicit behavioral requirements.",
+    "title_zh": "从LLM推理到验证行为：面向兼容性审计的执行基础规范归纳",
+    "abstract_zh": "大型语言模型(LLMs)能够根据文档和源代码对软件行为进行推理，但当需求是隐式的时，其结论难以验证。在兼容性审计中，测试套件将行为期望编码到各个测试中，而直接LLM审计可能会报告系统实际并不存在的差异。我们提出了SysAudit，这是一个基于执行的基础规范诱导和兼容性审计的LLM智能体框架。SysAudit独立推断每个实现的规范，将每个声明表达为一个条件和预期的可观察结果。它生成探测来测试和改进对应系统上的声明，然后在共享模式下对支持的声明进行对齐，以识别候选差异。对于每个候选差异，SysAudit检查两个系统上的前提条件是否成立，并且只有当探测能够重现预测的差异时，才会报告分歧。我们在Asterinas（一个内存安全、Linux兼容的操作系统）实现的所有239个系统调用上评估了SysAudit。经过三次运行，SysAudit发现了18个不同的兼容性错误，这些错误均被Asterinas开发人员确认。直接LLM审计发现了12个错误，Syzkaller发现了8个错误，而三个系统调用测试套件各自最多发现了4个错误。这些结果表明，基于执行的可证伪推理可以使LLM智能体在隐式行为需求下的语义分析更加可靠。"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "ARGOT: Detecting Zero-Day Vulnerabilities via Natural-Language Intermediate Representation",
+    "authors": "Zhijie Liu, Xinyou Huang, Linxi Jiang, Haotian Luo, Zhiqiang Lin",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.13651v1",
+    "source": "arXiv",
+    "abstract": "Large language model (LLM) agents are reshaping automated vulnerability discovery, as they can understand code semantics to audit like human experts. However, existing LLM-based approaches are less capable of flexibly applying their security knowledge and reasoning to target repositories, leaving many sophisticated vulnerabilities undetected. In this paper, we propose ARGOT, a new paradigm for agentic vulnerability discovery. Specifically, ARGOT introduces a natural-language intermediate representation (NLIR) that unifies known vulnerabilities and the repository context to guide the entire discovery process. On this unified layer, ARGOT bridges concrete program semantics with general vulnerability knowledge, so that agents can adapt their reasoning to diverse vulnerability scenarios, construct new attack chains, and uncover sophisticated vulnerabilities overlooked by existing approaches. Evaluated on 100 popular open-source repositories, ARGOT detects hundreds of previously unknown vulnerabilities, which we have reported to their developers, and consistently outperforms state-of-the-art approaches across backbone models. With Claude Opus 5, it also detects more vulnerabilities than Model X, a leading cybersecurity model, on a subset of 30 repositories.",
+    "title_zh": "ARGOT：通过自然语言中间表示检测零日漏洞",
+    "abstract_zh": "大型语言模型(LLM)代理正在重塑自动化漏洞发现领域，因为它们能够理解代码语义，像人类专家一样进行审计。然而，现有的基于LLM的方法在灵活应用其安全知识和推理能力以针对目标存储库方面能力有限，导致许多复杂漏洞未被检测到。在本文中，我们提出了ARGOT，这是一种用于代理漏洞发现的新范式。具体而言，ARGOT引入了一种自然语言中间表示(NLIR)，它将已知漏洞和存储库上下文统一起来，指导整个发现过程。在这个统一的层面上，ARGOT连接了具体的程序语义与通用漏洞知识，使代理能够适应不同的漏洞场景，构建新的攻击链，并发现现有方法忽视的复杂漏洞。在100个流行的开源存储库上评估时，ARGOT检测到了数百个先前未知的漏洞，这些漏洞已报告给其开发者，并且在各种骨干模型上始终优于最先进的方法。使用Claude Opus 5时，它在30个存储库的子集上比领先的网络安全模型Model X检测到更多漏洞。"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "A Typestate-Guided Agent with Multi-Dimensional Kernel Knowledge for Cost-Effective Bug Detection",
+    "authors": "Tuo Li, Shi-Min Hu",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.12419v1",
+    "source": "arXiv",
+    "abstract": "Detecting bugs in the Linux kernel remains challenging. Traditional static analysis scales to the entire kernel but often produces false positives because it cannot capture kernel-specific semantic information. LLM-based agents can reason about such information, but applying them to the Linux kernel is expensive and may require processing substantial irrelevant context. We present KernelSleuth, a typestate-guided agent with multi-dimensional kernel knowledge for cost-effective Linux bug detection. It collects information from source code, comments, documentation, and build information to construct multi-dimensional kernel knowledge. It then performs alias-aware typestate analysis to identify potential bugs and narrow the verification space. Finally, an agent uses the constructed knowledge to verify reports and eliminate false positives. By focusing verification on potential bug reports and providing precise evidence, KernelSleuth reduces the amount of information that must be analyzed. We evaluate KernelSleuth, powered by DeepSeek-V4.1-Flash, on Linux 6.16 for null-pointer dereferences, use-before-initialization, and use-after-free bugs. It identifies 109 potential issues, 80 of which are confirmed as real bugs, yielding a 26.6% false-positive rate. Of the 80 bugs, 54 were fixed in subsequent Linux versions, while 26 were previously unknown. We reported all previously unknown bugs to developers, and 22 have been confirmed. Notably, 8 bugs have received CVE identifiers. Analyzing the entire Linux kernel incurs approximately $32 in API costs. These results demonstrate that KernelSleuth enables practical, cost-effective LLM-assisted bug detection at the scale of a production operating system kernel.",
+    "title_zh": "一种具有多维核知识的状态引导代理，用于成本效益的缺陷检测",
+    "abstract_zh": "在Linux内核中检测漏洞仍然具有挑战性。传统的静态分析方法可以扩展到整个内核，但由于无法捕获内核特定的语义信息，常常产生误报。基于大型语言模型(LLM)的代理能够推理此类信息，但将其应用于Linux内核成本高昂，且可能需要处理大量无关上下文。我们提出了KernelSleuth，一种基于类型状态引导的代理，具有多维度内核知识，可实现经济高效的Linux漏洞检测。它从源代码、注释、文档和构建信息中收集信息，构建多维度内核知识。然后执行感知别名的类型状态分析，以识别潜在漏洞并缩小验证范围。最后，代理利用构建的知识验证报告并消除误报。通过专注于潜在漏洞报告并提供精确证据，KernelSleuth减少了必须分析的信息量。我们使用DeepSeek-V4.1-Flash评估了KernelSleuth在Linux 6.16上对空指针解引用、初始化前使用和释放后使用漏洞的检测能力。它识别出109个潜在问题，其中80个被确认为真实漏洞，误报率为26.6%。在这80个漏洞中，54个在后续Linux版本中得到修复，26个是先前未知的。我们将所有先前未知的漏洞报告给开发人员，其中22个已得到确认。值得注意的是，8个漏洞已获得CVE标识符。分析整个Linux内核的API成本约为32美元。这些结果表明，KernelSleuth实现了在生产规模操作系统内核上实用且经济高效的LLM辅助漏洞检测。"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
+    "authors": "Haowen Gao, Shasha Guo, Liang Pang, Haoran Chen, Zhaoyang Liu, Huawei Shen, Xueqi Cheng",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.12533v1",
+    "source": "arXiv",
+    "abstract": "Adapting tool-using agents to new API ecosystems presents two challenges. First, the scarcity of demonstrations involving unfamiliar APIs limits the initial policy's ability to generate successful trajectories. Under binary outcome rewards, GRPO assigns zero advantages when all rollouts in a group fail. Second, vanilla GRPO assigns a uniform trajectory-level advantage across generated tokens, overlooking differences among necessary, redundant, and erroneous API calls. We introduce AnyTool-Agent, a two-stage framework that leverages API specifications and sandbox execution to address these challenges. API-Guided Compositional Synthesis constructs tasks bottom-up from target API combinations and existing environment entities. Expert trajectories that pass semantic verification provide supervised fine-tuning demonstrations, while their core API sequences, after successful replay in fresh sandboxes, provide verified references for reinforcement learning. Execution-Grounded Policy Optimization (EGPO) combines reference matching, deterministic execution feedback, and within-group scarcity weighting of reference APIs to score actions without additional model inference during RL. Centered action scores multiplicatively reweight the outcome advantage while preserving the sum of action-level advantages within each trajectory. On AppWorld, our synthesis method covers 2.4 times as many distinct APIs as random exploration at 800 retained tasks per method. Compared with an AppWorld adaptation of APIGen-MT, our method yields 2.16 times as many verified demonstrations per recorded token and, under matched demonstration counts and SFT budgets, improves SFT avg@4 by 10.26 percentage points. Across three backbones on AppWorld and two on BFCL multi-turn, EGPO improves avg@4 over vanilla GRPO by 2.53-6.60 and 3.81-7.38 percentage points, respectively, from matched SFT initializations.",
+    "title_zh": "AnyTool-Agent：通过执行基础策略优化为数据稀缺生态系统提供API引导的工具使用",
+    "abstract_zh": "将工具使用代理适应新的API生态系统面临两个挑战。首先，涉及不熟悉API的演示稀缺性限制了初始策略生成成功轨迹的能力。在二元结果奖励下，当组中所有回滚都失败时，GRPO分配零优势。其次，普通GRPO在生成的标记上分配统一的轨迹级优势，忽视了必要、冗余和错误API调用之间的差异。我们引入AnyTool-Agent，这是一个利用API规范和沙盒执行来解决这些挑战的两阶段框架。API引导的合成组合从目标API组合和现有环境实体自下而上构建任务。通过语义验证的专家轨迹提供监督微调演示，而它们的核心API序列在新鲜沙盒中成功重放后，为强化学习提供验证参考。基于执行的政策优化(EGPO)结合参考匹配、确定性执行反馈和组内参考API的稀缺性加权，在强化学习期间无需额外模型推理即可对动作进行评分。以动作为中心的分数乘法重新加权结果优势，同时保留每个轨迹内动作级优势的总和。在AppWorld上，我们的合成方法在每个方法保留800个任务时，覆盖的 distinct API数量是随机探索的2.4倍。与APIGen-MT的AppWorld适配相比，我们的方法在每个记录标记上产生2.16倍的验证演示，并且在匹配的演示数量和SFT预算下，将SFT avg@4提高了10.26个百分点。在AppWorld上的三个主干和BFCL多回合上的两个主干上，从匹配的SFT初始化开始，EGPO将avg@4比普通GRPO提高了2.53-6.60和3.81-7.38个百分点。"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "ProSPECT: Progress-State Consistency for Task Progress Tracking and Error Propagation Control in LLM Agents",
+    "authors": "Tengda Guo, Qingyue Zhang, Shuocheng Hei, Juntian Huang, Shao-Lun Huang",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.12854v1",
+    "source": "arXiv",
+    "abstract": "Large language model (LLM)-based agents have demonstrated increasing capability in executing long-horizon tool-interaction tasks. However, existing agent supervision methods mainly rely on final task outcomes or explicit error detection, limiting their ability to determine whether intermediate actions genuinely advance the task before failures emerge. During execution, irrelevant actions, redundant exploration, and unverified action consequences may consume interaction budgets and allow local deviations to propagate into trajectory-level failures. To address this challenge, we introduce Task Progress Tracking, which evaluates whether an agent action establishes new task-relevant facts supported by environmental evidence while satisfying task constraints and preserving previously established progress. We formulate Task Progress Tracking as a consistency verification problem between action semantics and external task states, and propose ProSPECT, a lightweight online framework for progress tracking and error propagation control in LLM agents. ProSPECT maintains an external progress state independent of the actor and performs prospective and retrospective consistency verification before and after action execution. It combines rule-based risk screening with a structured LLM verifier to identify state inconsistencies and provides localized feedback to guide the original agent in correcting subsequent behaviors without requiring a dedicated recovery agent or full trajectory replanning. Furthermore, we construct ProSPECT-Diag, a diagnostic benchmark for task progress assessment and first-error localization. Experiments on WebShop, $τ^2$-bench, and AppWorld demonstrate that ProSPECT improves long-horizon task execution reliability while introducing limited computational overhead.",
+    "title_zh": "ProSPECT：LLM智能体中的任务进度跟踪与错误传播控制的进展状态一致性",
+    "abstract_zh": "基于大型语言模型(LLM)的代理在执行长时程工具交互任务方面展现出日益增强的能力。然而，现有的代理监督方法主要依赖最终任务结果或显式错误检测，这限制了它们在失败出现前判断中间行为是否真正推动任务进展的能力。在执行过程中，无关行为、冗余探索和未经验证的行为后果可能会消耗交互预算，并允许局部偏差传播为轨迹级别的失败。为应对这一挑战，我们引入了任务进度跟踪(Task Progress Tracking)，评估代理行为是否建立了由环境证据支持的新任务相关事实，同时满足任务约束并保留已建立的进展。我们将任务进度跟踪表述为行为语义与外部任务状态之间的一致性验证问题，并提出了ProSPECT，一个用于LLM代理中进度跟踪和错误传播控制的轻量级在线框架。ProSPECT维护一个与执行者独立的外部进度状态，并在行为执行前后进行前瞻性和回顾性一致性验证。它结合基于规则的风险筛选和结构化LLM验证器来识别状态不一致，并提供局部反馈以指导原始代理纠正后续行为，而无需专门的恢复代理或完整轨迹重新规划。此外，我们构建了ProSPECT-Diag，一个用于任务进度评估和首次错误定位的诊断基准。在WebShop、$τ^2$-bench和AppWorld上的实验表明，ProSPECT提高了长时程任务执行的可靠性，同时引入了有限的计算开销。"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Coding Agents (Don't) Adhere to Process Requirements",
+    "authors": "Zipeng Ling, Dayi Lin, Prachi Patel, Summer Davies, Sarah Payne, Judge Hiciano, Gemma Garriga, Zhou Yang",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.12229v1",
+    "source": "arXiv",
+    "abstract": "Software development builds on shared processes that turn past experience into guidance for everyday work. For example, reproducing a bug before editing and checking it again after a repair helps developers establish what failed and whether their changes addressed it. As coding agents take over development tasks, they also need to follow the processes specified for their work. Yet current evaluation (e.g., checking a patch against tests) does not establish that the agent followed those processes. This motivates us to conduct a study of such process requirements and agents' adherence to them. We extract 771 process requirements from 51 instruction sources, and then mutate them by changing their semantics. We run four models with mini-SWE-agent on 100 SWE-bench Pro tasks under the original and the mutated process requirements. Our evaluation reveals substantial gaps in agents' adherence to process requirements. Even under the original ones, the four models follow only 38.4%-52.5% of the evaluated requirements on average. In our mutation experiments, removing a requirement from the prompt lowers adherence to it, but agents still adhere to it at 28.2%-42.4%, far higher than zero, while reversing a requirement lowers adherence to its revised version. Our findings motivate training AI agents to follow process requirements and correcting violations during agent runtime.",
+    "title_zh": "编码代理（不）遵循流程要求",
+    "abstract_zh": "软件开发建立在共享流程之上，这些流程将过去的经验转化为日常工作的指导。例如，在修复错误前重现它，并在修复后再次检查，这有助于开发者确定失败的原因以及他们的更改是否解决了问题。随着编码代理接管开发任务，它们也需要遵循为其工作指定的流程。然而，当前的评估（例如，将补丁与测试进行对比）并不能确定代理是否遵循了这些流程。这促使我们研究这些流程要求以及代理对它们的遵循情况。我们从51个指导来源中提取了771个流程要求，然后通过改变其语义来变异这些要求。我们在原始和变异的流程要求下，使用四个模型在100个SWE-bench Pro任务上运行mini-SWE-agent。我们的评估揭示了代理在遵循流程要求方面存在显著差距。即使在原始要求下，四个模型平均只遵循了38.4%-52.5%的评估要求。在我们的变异实验中，从提示中移除一个要求会降低对它的遵循度，但代理仍然以28.2%-42.4%的遵循率遵守它，远高于零；而反转一个要求则会降低对其修订版本的遵循度。我们的研究结果促使我们训练AI代理遵循流程要求，并在代理运行时纠正违规行为。"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "SpecBench: Evaluating Coding Agents on Specification-Driven Repository Generation",
+    "authors": "Chuan Xiao, Zhengbo Jiao, Yiming Cheng, Juanxi Tian, Weiwei Xu, Bingxiang He, Hongyu Xian, Zhikang Chen, Chenhang Cui, Rui Huang, Jiadong Hou, Zhiqian Li, Junming Liu, Tailai Chen, Yuxin Tang, Yanghao Zhou, Jiahao Ni, Yangfu Li, Yanhan Zhou, Chenyu Liu, Zijian Zhou, Kaijie Zhang, Weidong Tang, Xin Yan, Qinglong Wang, Tianle Pu, Lingxiao Jing, Bofan Zhu, Zifan Zhang, Tianyi Jiang, Baojie Wang, Haizhao Fan, Fushun Cui, Qinlei Xie, De Hua, Chenxu Zhang, Jianghan Shen, Haitian Li, Mingyu Luo, Shanyu Rong, Wanhua Li, Zhijiang Guo, Mouxiang Chen, Qi Wang, Jingyuan Zhang, Wei Wang, Bing Zhao",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.13254v1",
+    "source": "arXiv",
+    "abstract": "Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and making every design decision themselves. A benchmark in this setting should leave the design to the agent and use unit tests to check the correctness of the code. Existing benchmarks for code generation at the repository level include the module layout or the function signature and types in the input document, or check the correctness of a submission against a reference solution. We introduce SpecBench to evaluate the ability of language models to generate code for a software repository across 150 tasks in five programming languages from a behavioral specification and an empty workspace. The test suite contains a total of 16,597 test cases to verify the correctness of a submission through the declared public interface alone, checking requirements individually and across components. Grouping the test cases into the 1,962 capabilities in the dataset, we measure model performance on the benchmark using the functional completion rate (FCR), the fraction of capabilities that pass all test cases. A large-scale evaluation of six frontier language models on SpecBench tests each model under two agent scaffolds. The best-performing model is able to solve 73.2% of the capabilities in the dataset and resolves only 8.7% of the problems. Our results show that models miss only one or two behaviors of a capability at the hand-offs between components, where in most cases the code for the requirement exists in the submission but is wrong. Agents check the correctness of the generated code using unit tests written from the same reading of the specification as the implementation, so they stop once they pass the unit tests and not when the generated code is correct.",
+    "title_zh": "SpecBench：基于规范驱动的代码仓库生成评估编码智能体",
+    "abstract_zh": "编码代理正日益被期望从头开始构建软件，根据程序的自然语言描述进行工作，并自行做出所有设计决策。在此场景下的基准测试应将设计决策留给代理，并使用单元测试来检查代码的正确性。现有针对代码生成的仓库级基准测试包括在输入文档中提供模块布局或函数签名和类型，或者将提交的代码与参考解决方案进行正确性对比。我们引入了SpecBench，用于评估语言模型根据行为规范和空白工作空间，为五种编程语言的150个任务生成软件代码仓库的能力。测试套件包含总计16,597个测试用例，仅通过声明的公共接口来验证提交代码的正确性，单独检查各项需求以及跨组件需求。我们将测试用例分组为数据集中的1,962项能力，使用功能完成率(FCR)（即通过所有测试用例的能力比例）来衡量模型在基准测试上的表现。我们对六种前沿语言模型在SpecBench上进行的大规模评估，使用两种代理框架对每个模型进行了测试。表现最佳的模型能够解决数据集中73.2%的能力，但仅解决了8.7%的问题。我们的结果表明，模型在组件交接处通常只遗漏一到两个行为，在大多数情况下，需求的代码存在于提交的代码中，但实现有误。代理使用从与实现相同的规范解读中编写的单元测试来检查生成代码的正确性，因此它们一旦通过单元测试就停止，而不是在生成代码完全正确时停止。"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency",
+    "authors": "Gianluca De Stefano, Aleksei Stafeev, Prerak Mittal, Tim Recktenwald, Davide Bombelli, Andrea Lanzi, Giancarlo Pellegrino",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.13578v1",
+    "source": "arXiv",
+    "abstract": "A web vulnerability scanner cannot find flaws in functionality it never visits. In today's web applications, much of the security-critical behavior sits behind multi-step, state-dependent interactions that automated tools fail to navigate reliably, as traditional crawling strategies frequently break down on them. Large language models can reason about what a particular application does and how it is meant to be used, but turning that ability into a working scanner means tying such reasoning together across three tasks: finding workflows, recovering when their execution fails, and testing for vulnerabilities in a state-aware manner. We introduce Scannolo, an LLM-driven scanner built around application workflows, designed to deliberately limit the model's autonomy. LLM-based components are consulted only for judgments that depend on application semantics, whereas orchestration of the scan as a whole stays in explicit control logic. One component proposes workflows the application supports, a second chooses the browser actions needed to carry them out, and a third judges the outcome of each execution. A central scan loop combines their decisions and handles scheduling, state management, recovery, execution trace recording, and vulnerability testing. Our evaluation compares Scannolo with 10 classical scanners drawn from commercial, open-source, and academic sources, as well as two agentic penetration-testing tools, on 17 instances of 8 real-world web applications. Scannolo explores more thoroughly than every competitor: it places first in both code and form coverage on 11 instances, reaches more known vulnerable endpoints than any other tool, and finds 24.62% more unique forms than the runner-up. Of the 73 confirmed true positives reported across all scanners, Scannolo accounts for 49; 13 of these are previously unknown vulnerabilities, and 34 were detected by no other tool.",
+    "title_zh": "基于有限代理的LLM网络漏洞扫描再思考",
+    "abstract_zh": "网络漏洞扫描器无法发现它从未访问过的功能中的缺陷。在当今的Web应用程序中，许多安全关键行为位于多步骤、状态相关的交互之后，自动化工具无法可靠地导航这些交互，因为传统的爬取策略经常在这些交互上失效。大型语言模型可以推理特定应用程序的功能和预期用途，但将这种能力转化为可工作的扫描器意味着需要将推理能力整合到三个任务中：查找工作流、执行失败时的恢复，以及以状态感知方式测试漏洞。我们介绍了Scannolo，这是一个围绕应用程序工作流构建的LLM驱动扫描器，旨在限制模型的自主性。基于LLM的组件仅用于依赖应用程序语义的判断，而整个扫描的编排则保持在显式控制逻辑中。一个组件提出应用程序支持的工作流，第二个组件选择执行这些工作流所需的浏览器操作，第三个组件判断每次执行的结果。中央扫描循环结合了它们的决策，并处理调度、状态管理、恢复、执行轨迹记录和漏洞测试。我们的评估将Scannolo与来自商业、开源和学术来源的10个经典扫描器以及两个代理渗透测试工具进行了比较，测试对象是8个真实世界Web应用程序的17个实例。Scannolo的探索比每个竞争对手都更彻底：在11个实例中，它在代码和表单覆盖率方面均排名第一，到达的已知易受攻击端点比任何其他工具都多，并且比第二名发现了24.62%的唯一表单。在所有扫描器报告的73个确认真实阳性中，Scannolo发现了49个；其中13个是先前未知的漏洞，34个是其他工具未检测到的。"
+  },
+  {
+    "date": "2026-12-8",
+    "title": "PCB-SAGE: LLM-Assisted Security Assessment with Grounded Evidence Across PCB Artifacts",
+    "authors": "Parsa Mirfasihi, Sina Ghazali, Xavier Ramus, Muhtasim Alam Chowdhury, Sujan Ghimire, Pratik Satam, Soheil Salehi",
+    "publish": "2026 IEEE Physical Assurance and Inspection of Electronics (PAINE)",
+    "url": "https://doi.org/10.1109/paine71115.2026.11820004",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "PCB-SAGE：基于PCB工件的综合证据支持的安全评估",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-8",
+    "title": "LLM-Guided Automated Assertion Generation Enhanced by Machine Learning",
+    "authors": "Niraj Prasad Bhatta, Ranga Vemuri",
+    "publish": "2026 IEEE Physical Assurance and Inspection of Electronics (PAINE)",
+    "url": "https://doi.org/10.1109/paine71115.2026.11819990",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "机器学习增强的LLM引导自动断言生成",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-8",
+    "title": "Universality Study on CopilotAD for Logical Anomaly Detection",
+    "authors": "Chenwei Cai, Hao San, Masashi Kono",
+    "publish": "2026 International Symposium on Intelligent Signal Processing and Communication Systems (ISPACS)",
+    "url": "https://doi.org/10.1109/ispacs70819.2026.11813229",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "CopilotAD逻辑异常检测的普适性研究",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-8",
+    "title": "Direct Generation of Diverse Design Parameters for Analog Circuit Sizing Using cINNs",
+    "authors": "Hayato Yamaura, Nobukazu Takai",
+    "publish": "2026 International Symposium on Intelligent Signal Processing and Communication Systems (ISPACS)",
+    "url": "https://doi.org/10.1109/ispacs70819.2026.11813289",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "使用条件反向神经网络(cINNs)直接生成模拟电路尺寸的多样化设计参数",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-8",
+    "title": "A Novel Interpretable Cyberatttacks Detection Scheme for Smart Digital Substations Using LLMs",
+    "authors": "Matthew Oinonen, Walid G. Morsi",
+    "publish": "2026 IEEE Electrical Power and Energy Conference (EPEC)",
+    "url": "https://doi.org/10.1109/epec70149.2026.11817037",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于大语言模型的智能数字变电站可解释网络攻击检测新方案",
+    "abstract_zh": "None"
+  }
+]
