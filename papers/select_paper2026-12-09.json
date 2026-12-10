@@ -1,0 +1,156 @@
+[
+  {
+    "date": "2026-12-09",
+    "title": "Diffo: Differential Auditing of Formalizations of Code",
+    "authors": "Yifeng He, Yinzhe Zhao, Hao Chen",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.15219v1",
+    "source": "arXiv",
+    "abstract": "Developers and coding agents increasingly label existing software \"verified in Lean\" after writing a formal verification model in a proof assistant and proving theorems about the model. Yet \"verified in Lean\" does not mean the program is correct: Lean checks only the model, and without evidence that theorems transfer, valid proofs routinely coexist with bugs in both the model and the original program. We formulate this transfer problem: a theorem about a model transfers to the original at an input if its statement holds of the original's outcome there. We give three conditions under which proved theorems rule out a discrepancy between the model and the original, derive five exhaustive, minimal reasons why proved theorems and a discrepancy can coexist (mechanized in Lean), and characterize what proofs, translators, and tests establish. We survey 279 public Lean repositories that formalize software and find that only 20 (7.2%) run the original and an executable model on shared inputs. Existing checks fail outside the inputs or definitions their authors chose. We present Diffo, which audits a finished formalization of an original in any language by pairing every executable Lean definition (including every copy) with its counterpart, validating test harnesses against silent agreement, running property-based differential testing, and classifying discrepancies against proved theorems. Across 34 public Lean models, Diffo finds 148 distinct errors in 19 repositories (138 in models and 10 across six originals, spanning all five reasons). We reported 144 of them, and maintainers have fixed 37 and confirmed six more so far.",
+    "title_zh": "Diffo：代码形式化的差异审计",
+    "abstract_zh": "越来越多的开发者和编码助手在编写形式化验证模型并在证明助手（Lean）中证明定理后，将现有软件标记为\"已在Lean中验证\"。然而，\"已在Lean中验证\"并不意味着程序是正确的：Lean仅验证模型，而没有证据表明定理能够转移，有效的证明与模型和原始程序中的错误常常共存。我们阐述了这种转移问题：如果关于模型的定理在其陈述中适用于原始程序在特定输入下的结果，则该定理转移到原始程序。我们给出了三个条件，在这些条件下，已证明的定理可以排除模型与原始程序之间的差异，推导出五个详尽且最小的原因，解释为什么已证明的定理与差异可以共存（在Lean中形式化），并阐明证明、翻译器和测试所建立的内容。我们调查了279个公开的Lean存储库，这些存储库对软件进行了形式化，发现只有20个（7.2%）在共享输入上运行原始程序和可执行模型。现有的检查在作者选择的输入或定义之外会失效。我们提出了Diffo，它通过将每个可执行的Lean定义（包括每个副本）与其对应项配对，对照静默一致性验证测试工具，运行基于属性的差异测试，并根据已证明的定理对差异进行分类，从而对任何语言中的原始程序的完整形式化进行审计。在34个公开的Lean模型中，Diffo在19个存储库中发现了148个不同的错误（其中138个在模型中，10个分布在六个原始程序中，涵盖了所有五个原因）。我们报告了其中的144个，维护者已经修复了37个，并确认了另外6个。"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Preserving Developer Intent in AI-Assisted Software Engineering: A Vision and a Research Roadmap",
+    "authors": "Fabio Palomba, Simone Scalabrino, Vittorio Cortellessa, Fabio Calefato, Davide Falessi, Alessandro Margara, Gemma Catolino, Dario Di Nucci, Rocco Oliveto, Daniele Di Pompeo, Michele Tucci, Luca Traini, Federico Di Menna, Marcello M. Bersani",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.14807v1",
+    "source": "arXiv",
+    "abstract": "AI coding agents are changing what developers produce: instead of code, developers increasingly express intent, i.e., goals, requirements, constraints, and trade-offs that agents turn into software. Intent thus becomes the system specification, the source of oracles for judging the work of agents, the memory of why the system is as it is, and the basis for accountability. Yet it is still handled as a prompt that is lost when the session ends or, at best, as free text against which nothing is checked. Incidents in which agents destroyed production data despite a rule in their context show the cost of this intent debt. Prompt and context engineering improve how intent is phrased and persisted. However, what happens to intent after it has been expressed? We propose intent engineering, a discipline that treats intent as a first-class, versioned artifact against which the plans, code, and actions of AI agents are continuously verified and validated, under the governance of its owners. We motivate the necessity for such a discipline through a real incident and a critical analysis of the state of the art. Then, we characterize it through the intent artifact and five principles that organize its lifecycle. Finally, we derive a roadmap of seven research challenges, each framed by one open question.",
+    "title_zh": "在AI辅助软件工程中保留开发者意图：一个愿景与研究路线图",
+    "abstract_zh": "AI 编码代理正在改变开发者的产出：开发者不再编写代码，而是 increasingly 表达意图，即目标、需求、约束和权衡，这些意图由代理转化为软件。因此，意图成为系统规范、判断代理工作的依据、系统现状的原因记忆以及问责的基础。然而，它仍然被当作提示词处理，在会话结束时丢失，或者最多被视为自由文本，没有任何检查。尽管代理的上下文中存在规则，但它们仍然破坏了生产数据的事件，显示了这种意图债务的代价。提示词和上下文工程改进了意图的表达和持久化。然而，意图在表达后会发生什么？我们提出了意图工程，一门将意图视为一流、版本化工件的学科，在所有者的治理下，持续验证和验证 AI 代理的计划、代码和行动。我们通过一个真实事件和对当前技术状态的批判性分析，论证了这一学科的必要性。然后，我们通过意图工件和五个组织其生命周期的原则来描述它。最后，我们推导出七个研究挑战的路线图，每个挑战都由一个开放性问题框定。"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Which Rules Govern Which Actions: Specification Modeling of Agent Skills",
+    "authors": "Xiaokun Luan, Xinyi Zheng, Feiran Lei, Guanzhang Yue, Jin Song Dong, Meng Sun, Kailong Wang",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.14628v1",
+    "source": "arXiv",
+    "abstract": "Agent Skills package instructions, scripts, and configuration that direct an agent's external actions. Checking compliance requires identifying the Skill's declared rules and determining which actions they govern and under what conditions. We present Remit, a specification modeling method that combines static code analysis, large language models (LLMs), and human review to model interactions, declared rules, and rule applicability with source evidence. An action is recorded as ungoverned only when every declared rule in the reviewed model is judged not to apply. We evaluate whether the models support answers to questions derived from the source and whether their statements have source support. Across 20 real Skill packages, two answering LLMs using the reviewed models achieved macro-averaged accuracies of 86.4% and 87.3%, compared with 69.2% and 72.5% when the same LLMs answered directly from source. Automatic and reviewed models also yielded higher answer accuracy than other tools' static outputs on matched packages and questions. In a case study, identified rules and additional source provisions guided manual TLA+ modeling of a script; model checking found paths through the model that violated the selected requirements.",
+    "title_zh": "哪些规则 govern 哪些行动：Agent 技能的规范建模",
+    "abstract_zh": "代理技能包是指指导代理外部操作的指令、脚本和配置。检查合规性需要识别技能声明的规则，并确定这些规则管辖哪些操作以及在什么条件下适用。我们提出了Remit，一种规范建模方法，它结合静态代码分析、大型语言模型（LLMs）和人工审查，以建模交互、声明规则及其适用性，并提供源证据支持。只有当审查模型中的每条声明规则都被判定不适用时，操作才会被记录为不受管辖。我们评估了模型是否支持基于源代码衍生的问题回答，以及其陈述是否有源代码支持。在20个真实技能包测试中，使用审查模型的两个回答型LLM实现了86.4%和87.3%的宏平均准确率，而相同LLM直接从源代码回答时准确率分别为69.2%和72.5%。自动和审查模型在匹配的技能包和问题上，也产生了比其他工具静态输出更高的回答准确率。在一个案例研究中，识别出的规则和额外的源代码指导了脚本的TLA+手动建模；模型检查发现了违反选定要求的模型路径。"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "When Firmware Analysis Gets Taint Wrong: LLM-Guided Taint Analysis of IoT Source Code",
+    "authors": "Zhenhao Tian, Jingwei Feng, Jianwei Zhuge, Hetian Shi, Jingqin Lin, Shuai Wang, Yi He",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.14384v1",
+    "source": "arXiv",
+    "abstract": "IoT devices are widely deployed and expose network-facing services, making firmware vulnerabilities security-critical. Existing static taint analysis tools for IoT primarily operate on firmware binaries, where the semantic gap hinders the precise recovery of sources reachable from externally exposed services and accurate reasoning about source-to-sink flows, leading to both missed vulnerabilities and excessive false positives. We revisit IoT vulnerability discovery from a source-code perspective and present Claris, an agentic framework that shifts detection left into the vendors' development phase. It leverages Large Language Models (LLMs) to resolve hard-to-model semantics--such as complex data structures, boundary-related constraints, and project-specific sanitization logic--and converts them into checkable constraints. To improve precision while preserving recall, Claris introduces two novel mechanisms: (1) backward constraint analysis to verify whether candidate sources are externally reachable, and (2) an LLM-agent-based symbolic verification engine to validate whether candidate taint paths are feasible. We evaluate Claris on 36 real-world firmware codebases (5 vendors, 6 device types) against state-of-the-art research prototypes (e.g., SaTC, FirmAgent), industrial tools (e.g., Semgrep, CodeQL), and frontier LLMs (e.g., Claude-Opus-4.7, Codex-5.5). On a manually validated subset, Claris identifies 707 of 762 ground-truth sources (92.8% recall, 92.9% precision), whereas the best traditional baseline recovers only 349 sources with 35.3% precision, improving the F1 score by 53.0%. Furthermore, Claris confirms 167 real vulnerabilities with 90.3% precision, outperforming baselines (e.g., FirmAgent: 47, OctopusTaint: 28) and SOTA LLMs (e.g., Claude-Opus-4.7: 16, Codex-5.5: 19). Finally, Claris discovers 132 previously unknown vulnerabilities, 38 of which have been assigned CVEs.",
+    "title_zh": "当固件分析出现污点错误时：基于大语言模型的物联网源代码污点分析",
+    "abstract_zh": "物联网设备被广泛部署并提供面向网络的服务，这使得固件漏洞成为安全关键问题。现有的面向物联网的静态污点分析工具主要处理固件二进制文件，其中语义鸿沟阻碍了从外部暴露服务可到达的源的精确恢复以及对源到汇流路的准确推理，导致既漏报漏洞又产生过多误报。我们从源代码角度重新审视物联网漏洞发现，并提出了Claris，一个将检测提前到供应商开发阶段的智能框架。它利用大型语言模型(LLMs)来解决难以建模的语义问题——如复杂数据结构、边界相关约束和项目特定的净化逻辑——并将它们转换为可检查的约束。为了在保持召回率的同时提高精确度，Claris引入了两种新机制：(1)反向约束分析，用于验证候选源是否可从外部到达；(2)基于LLM智能体的符号验证引擎，用于验证候选污点路径是否可行。我们在36个真实世界的固件代码库（5个供应商，6种设备类型）上评估了Claris，与最先进的研究原型（如SaTC、FirmAgent）、工业工具（如Semgrep、CodeQL）和前沿LLMs（如Claude-Opus-4.7、Codex-5.5）进行比较。在手动验证的子集上，Claris识别出762个真实源中的707个（92.8%召回率，92.9%精确度），而最佳传统基线仅恢复349个源，精确度为35.3%，F1分数提高了53.0%。此外，Claris确认了167个真实漏洞，精确度为90.3%，优于基线（如FirmAgent: 47，OctopusTaint: 28）和最先进的LLMs（如Claude-Opus-4.7: 16，Codex-5.5: 19）。最后，Claris发现了132个先前未知的漏洞，其中38个已被分配CVE编号。"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "AI agents write the fastest GPU molecular dynamics engine",
+    "authors": "Gianni De Fabritiis, Stefan Doerr",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.15283v1",
+    "source": "arXiv",
+    "abstract": "AI coding agents can write a molecular dynamics (MD) engine that is faster than the fastest GPU code that we know of when their only constraint is to respect the physics: starting from the source of the 2009 ACEMD code, groups of up to 20 agents working in parallel wrote a GPU engine, acemd-engine, in about 49 hours of elapsed time, free to change any algorithm. A verifier that they could not modify accepted a version only if its energies and forces were at least as accurate as those of OpenMM with default settings, and if its dynamics held the temperature and conserved energy within fixed limits; twice the agents produced faster engines that passed only because the tests were too weak, and each time the remedy was a further physics test. On the tested solvated proteins at constant volume, acemd is 3.8 to 4.4 times faster than OpenMM on the same GPU and 1.22 to 1.32 times faster than OpenMM accelerated by NVIDIA's cuPotential library, within the force error of OpenMM's default particle-mesh Ewald, and relative binding free energies computed on it with the ACEMD~5 package agree with experiment as well as those of AToM-OpenMM on the CDK2 and p38 benchmarks, with an edge running 6.5 to 6.8 times faster. acemd-engine is open source under the MIT license, and anyone can direct their own agents at the GitHub repository to make it faster while still respecting the physics; the time of hand-written computational chemistry codes may be over.",
+    "title_zh": "AI agents编写了最快的GPU分子动力学引擎",
+    "abstract_zh": "AI编程代理能够编写一个分子动力学(MD)引擎，当它们唯一的约束是尊重物理规律时，这个引擎可以比我们所知的任何GPU代码更快：从2009年ACEMD代码源开始，最多20个代理并行工作，在约49个小时内编写了一个GPU引擎acemd-engine，可以自由更改任何算法。一个他们无法修改的验证器仅接受其能量和力至少与OpenMM默认设置一样准确，并且其动力学在固定范围内保持温度和能量守恒的版本；两倍的代理产生了更快的引擎，这些引擎仅通过测试是因为测试太弱，每次补救措施是增加更多的物理测试。在测试的恒定体积溶质蛋白上，acemd在同一GPU上比OpenMM快3.8至4.4倍，比OpenMM加速NVIDIA的cuPotential库快1.22至1.32倍，在OpenMM默认粒子网格Ewald的力误差范围内，使用ACEMD~5包在其上计算的相对结合自由能与实验结果一致，在CDK2和p38基准测试上与AToM-OpenMM相当，且运行速度快6.5至6.8倍。acemd-engine根据MIT许可证开源，任何人都可以引导自己的代理访问GitHub仓库，使其在尊重物理规律的同时变得更快；手写计算化学代码的时代可能已经结束。"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "ProbeFuse: Probing-Guided Fusion of Functional Modules from Code Pre-Trained Models for Classification Tasks",
+    "authors": "Yu Zhao, Lina Gong, Zhiqiu Huang, Jian Xie, Haoyu Gao, Christoph Treude",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.14450v1",
+    "source": "arXiv",
+    "abstract": "Recent exploratory studies have found that using only part layers can achieve performance comparable to the complete model and different layers of code PTMs capture distinct types of code knowledge, e.g., syntactic and structural information, which triggers our thinking: Is it possible to achieve comparable performance simply by retaining these layers containing the information and recombining them? Therefore, we first conduct a preliminary study to analyze the impact of fusing multiple functional modules from code PTMs on code classification tasks. The result shows that code PTMs can outperform their full model by retaining only lexical, syntactic, and structural modules and fusing functional modules from different code PTMs has the potential to combine the advantages of different PTMs, improving the performance while reducing hardware resource consumption during actual deployment. However, we also found that different module combinations lead to different performance. Therefore, a new challenge is how to find and fuse the most beneficial code modules from multiple code PTMs. In order to address this issue, we further propose ProbeFuse, a probingguided fusion framework of functional modules from code PTMs for classification tasks. ProbeFuse first uses probing technology to detect each layer of code PTMs and divide them into sets of lexical modules, syntactic modules, and structural modules. Then, ProbeFuse uses genetic algorithm (GA) to search and fuse a suitable number of complementary code functional modules from the candidate sets to form a new PTM and apply it to downstream classification tasks. We conduct experiments for effectiveness using six different code PTMs on two different SE classification tasks and the results show that ProbeFuse can achieve better performance than all the original full PTMs with higher efficiency and fewer hardware resources.",
+    "title_zh": "ProbeFuse：基于代码预训练模型的功能模块探测引导融合用于分类任务",
+    "abstract_zh": "最近的探索性研究发现，仅使用部分层即可实现与完整模型相当的性能，并且代码预训练模型(PTMs)的不同层捕获了不同类型的代码知识，例如语法和结构信息，这引发了我们的思考：是否可以通过仅保留包含这些信息的层并重新组合它们来实现 comparable 的性能？因此，我们首先进行了一项初步研究，分析了融合来自代码PTMs的多个功能模块对代码分类任务的影响。结果表明，代码PTMs仅保留词汇、语法和结构模块即可超越其完整模型的性能，并且融合来自不同代码PTMs的功能模块有可能结合不同PTMs的优势，在实际部署中提高性能同时减少硬件资源消耗。然而，我们也发现不同的模块组合会导致不同的性能。因此，一个新的挑战是如何从多个代码PTMs中找到并融合最有益的代码模块。为了解决这个问题，我们进一步提出了ProbeFuse，一个用于分类任务的代码PTMs功能模块的探测引导融合框架。ProbeFuse首先使用探测技术检测代码PTMs的每一层，并将它们划分为词汇模块集、语法模块集和结构模块集。然后，ProbeFuse使用遗传算法(GA)从候选集中搜索和融合合适数量的互补代码功能模块，形成一个新的PTM，并将其应用于下游分类任务。我们在两种不同的软件工程(SE)分类任务上使用六种不同的代码PTMs进行了有效性实验，结果表明，ProbeFuse能够以更高的效率和更少的硬件资源实现比所有原始完整PTMs更好的性能。"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System",
+    "authors": "Moshe Atlow, Benjamin Gruenbaum, Or Itzahary, Chemi Atlow, Assaf Natanzon",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.14604v1",
+    "source": "arXiv",
+    "abstract": "Coding agents built on large language models (LLMs) propose fixes for failing tests. Industrial reports count merged fixes. For an intermittent test, one pass after a fix is weak evidence. We present a system that diagnoses and repairs failing end-to-end tests in production continuous integration (CI). An LLM agent diagnoses each failure and states its confidence. A commercial coding agent checks each confident diagnosis and opens a pull request for review. A statistical rule confirms a merged fix once the test passes enough later runs without its original error. The system tried to repair 441 distinct failures, each one test failing with one error. Engineers merged 186 of its 280 pull requests, which addressed 220 distinct failures in the monitored pipeline. Of the merged pull requests, 76 changed product code. The rule confirmed 154 fixes, 18 failed again, and 48 still need more runs. For the fixes whose test ran at least 100 more times, the original error returned within these runs for 3.0%. The median share of runs that the test did not pass fell from 5.8% before the merge to 1.6% after. Diagnosis cost 3.30 USD per run, and repair 20.96 USD per merged pull request.",
+    "title_zh": "持续集成中故障测试的自动诊断与修复：一个生产系统",
+    "abstract_zh": "基于大型语言模型（LLM）的编码代理会为失败的测试提出修复方案。工业报告统计已合并的修复方案。对于间歇性测试，修复后的一次通过并不能提供充分的证据。我们提出了一种系统，用于诊断和修复生产环境持续集成（CI）中失败的端到端测试。LLM代理会诊断每次失败并说明其置信度。商业编码代理会检查每个有把握的诊断，并打开拉取请求以供审查。统计规则会在测试在后续运行中足够多次通过且未出现原始错误后，确认修复方案已合并。该系统尝试修复了441个不同的失败案例，每个案例都是一个测试因一个错误而失败。工程师合并了280个拉取请求中的186个，这些请求解决了监控管道中的220个不同失败。在已合并的拉取请求中，76个修改了产品代码。该规则确认了154个修复方案，18个再次失败，48个仍需更多运行。对于那些测试至少又运行了100次的修复方案，原始错误在这些运行中再次出现的比例为3.0%。测试未通过的运行比例中位数从合并前的5.8%下降到合并后的1.6%。诊断成本为每次运行3.30美元，修复成本为每个合并的拉取请求20.96美元。"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Budget-Conditioned Operator Scheduling for Language Model Program Search",
+    "authors": "Cai Li, wangbobo, tianhaide, zhouziqi, fansichi",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.14209v1",
+    "source": "arXiv",
+    "abstract": "A test-time program search policy must choose an operator while preserving enough budget to use any feedback it obtains. We present Budget-Conditioned Operator Scheduling (BCOS), a receding-horizon policy that fits paired operator transitions on development problems and applies the same terminal public-score objective at each node of a token- and request-constrained tree. Repair and mutation required larger prompt reservations than fresh sampling in a controlled development probe. A preliminary experiment confirmed that these reservations can terminate search even when candidate slots remain. We compare the planner with a one-step policy sharing its transition model and with LinUCB from identical valid, unlocked prefixes. In the original DeepSeek pooled comparison (75 complete paired problems), three-step BCOS passed 28, matched one-step passed 31, and LinUCB passed 29. The difference against matched one-step was -4.0 percentage points (95% CI [-13.3, +4.0]). Replacing 42 transport-affected blocks with their 75-second repeats changed that difference to -10.7 points in a fault-selected sensitivity analysis. In a separate Qwen4-35B-A3B pilot, two tight-budget draws from the same prefixes gave a task-clustered difference of -3.3 percentage points against the matched one-step policy (95% CI [-9.9, +3.3]). Neither generator study establishes a reliable hidden-test gain from three-step planning. A historical audit covered 76 public-score locks, of which 51 passed the official tests. Stopping at lock would save 43.4% of accounted tokens. An independent suffix oracle recovered four of the 25 locked failures, raising passes from 51 to 55 of 76.",
+    "title_zh": "预算条件下的语言模型程序搜索算子调度",
+    "abstract_zh": "测试时的程序搜索策略必须在保留足够预算以使用所获得的反馈的同时选择一个操作符。我们提出了预算条件化操作符调度（BCOS），这是一种前瞻性策略，它在开发问题上配对拟合操作符转换，并在受令牌和请求限制的树的每个节点上应用相同的终端公共分数目标。在受控的开发探测中，修复和变异比新鲜采样需要更大的提示预留。初步实验证实，即使候选槽位仍然存在，这些预留也可能终止搜索。我们将该规划器与共享其转换模型的单步策略以及来自相同有效、未锁定前缀的LinUCB进行比较。在原始的DeepSeek池化比较（75个完整配对问题）中，三步BCOS通过28个，单步匹配通过31个，LinUCB通过29个。与单步匹配相比的差异为-4.0个百分点（95% CI [-13.3, +4.0]）。在故障选择的敏感性分析中，将42个受传输影响的块替换为其75秒的重复，使该差异变为-10.7个百分点。在单独的Qwen4-35B-A3B试点中，从相同前缀中提取的两个紧预算任务与单步策略相比，任务聚类差异为-3.3个百分点（95% CI [-9.9, +3.3]）。这两项生成器研究均未确立三步规划在隐藏测试中的可靠增益。历史审计涵盖了76个公共分数锁定，其中51个通过了官方测试。在锁定时停止将节省43.4%的已计算令牌。一个独立的后缀预言机恢复了25个锁定失败中的4个，使通过数从51/76增加到55/76。"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Graph-grounded LLM Agent for Self-evolving Analog Testbench Generation",
+    "authors": "Jiayi Tu, Jindong Tu, Baofu Han, Meng Zhang, Guoqing Li, Zushuai Xie, Tinghuan Chen",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.14480v1",
+    "source": "arXiv",
+    "abstract": "Automated analog testbench generation remains a critical bottleneck in circuit verification, as existing approaches struggle to reconcile generation flexibility with verification completeness. We propose a graph-grounded large language model agent for self-evolving analog testbench generation. The framework constructs a hierarchical graph representation that integrates circuit structure and verification semantics, and formulates testbench generation as a finite-horizon Markov decision process to preserve verified progress during simulator-guided revisions. It further accumulates verification experience and transfers compatible decision priors across circuits, enabling continuous improvement without parameter updates. Experiments with six historical circuits and 32 distinct test circuits across three large language model backends demonstrate an average verified key performance indicator coverage of 76.42% within a budget of five model calls, outperforming the strongest independent baseline by 42.69 percentage points. With ten model calls, experience accumulation further increases coverage from 78.25% to 86.43%.",
+    "title_zh": "基于图的LLM代理用于自进化模拟测试台生成",
+    "abstract_zh": "自动化模拟测试台生成仍是电路验证中的一个关键瓶颈，因为现有方法难以在生成灵活性与验证完整性之间取得平衡。我们提出了一种基于图的大型语言模型代理，用于自进化模拟测试台生成。该框架构建了一个分层图表示，整合了电路结构和验证语义，并将测试台生成为有限时域马尔可夫决策过程，以在模拟器指导的修订过程中保留已验证的进展。它进一步积累验证经验，并在不同电路间转移兼容的决策先验，实现无需参数更新的持续改进。在六个历史电路和32个不同测试电路上的实验（使用三种大型语言模型后端）表明，在五次模型调用的预算内，平均验证关键性能指标覆盖率达到76.42%，比最强的独立基线高出42.69个百分点。在十次模型调用的情况下，经验积累进一步将覆盖率从78.25%提高到86.43%。"
+  },
+  {
+    "date": "2026-12-9",
+    "title": "Automating Software Cognitive Complexity Reduction through Integer Linear Programming_supp1-3760215.pdf",
+    "authors": "Ruben Saborido",
+    "publish": "N/A",
+    "url": "https://doi.org/10.1109/tse.2026.3760215/mm1",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "通过整数线性规划自动化降低软件认知复杂度_supp1-3760215.pdf",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-9",
+    "title": "Enhancing UML Model Structural Quality through Metric Analysis and Large Language Model Recommendations",
+    "authors": "Nataliia Komleva, Vira Liubchenko, Svitlana Zinovatna",
+    "publish": "2026 IEEE 7th KhPI Week on Advanced Technology (KhPIWeek)",
+    "url": "https://doi.org/10.1109/khpiweek61439.2026.11815521",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "通过度量分析和大型语言模型推荐增强UML模型结构质量",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-9",
+    "title": "A Relation-Aware Heterogeneous Graph Transformer for Code Vulnerability Detection",
+    "authors": "Shuqin Guo, Chengwan He, Zixiao Lu",
+    "publish": "2026 5th International Conference on Artificial Intelligence and Computer Information Technology (AICIT)",
+    "url": "https://doi.org/10.1109/aicit70755.2026.11812400",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "一种关系感知的异构图Transformer用于代码漏洞检测",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-9",
+    "title": "P4Check: Verification and Debugging for Stateful P4 Programs",
+    "authors": "Tommaso Pacciani, L. Thomas van Binsbergen, Chrysa Papagianni",
+    "publish": "Proceedings of the 8th European P4 Workshop",
+    "url": "https://doi.org/10.1145/3843192.3856163",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "P4Check：面向有状态P4程序的验证与调试",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-9",
+    "title": "Bidirectional Dual-Modal Synergy for Source Code Vulnerability Detection",
+    "authors": "Chuan Tian, Chengwan He",
+    "publish": "2026 5th International Conference on Artificial Intelligence and Computer Information Technology (AICIT)",
+    "url": "https://doi.org/10.1109/aicit70755.2026.11811854",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "双向双模协同用于源代码漏洞检测",
+    "abstract_zh": "None"
+  }
+]
