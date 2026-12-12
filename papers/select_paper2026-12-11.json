@@ -1,0 +1,46 @@
+[
+  {
+    "date": "2026-12-11",
+    "title": "TARV: A Task-Adaptive Refinement and Validation Framework for Code Generation",
+    "authors": "JiaLin Zhao, Tao Wang, Xunhui Zhang, Yang Zhang, Simeng Yao, Bixin Liu, Huaimin Wang",
+    "publish": "ACM Transactions on Software Engineering and Methodology",
+    "url": "https://doi.org/10.1145/3872746",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "TARV：一种面向代码生成的任务自适应求精与验证框架",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Lightweight Skill-Based LLM Workflows for Vulnerability Identification and Classification",
+    "authors": "Parnian Rashidi, Daniel Anoruo, Damodar Dhital, Lin Deng, Wei Yu",
+    "publish": "2026 IEEE/ACIS 24th International Conference on Software Engineering Research, Management and Applications (SERA)",
+    "url": "https://doi.org/10.1109/sera69989.2026.11831672",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于技能的轻量级LLM工作流程用于漏洞识别与分类",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "PhaseVuln: A Context-First Phase-Gated Workflow for LLM-Assisted Vulnerability Assessment",
+    "authors": "Le Minh Hieu, Kim Khuong Duy, Bui Duc Anh, Le Anh Tien",
+    "publish": "2026 3rd International Conference On Cryptography And Information Security (VCRIS)",
+    "url": "https://doi.org/10.1109/vcris72801.2026.11818185",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "PhaseVuln：一种面向上下文的阶段门控工作流程，用于LLM辅助的漏洞评估",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "New Era of Intelligent System Design and Co-Optimization by EDA AI Innovation",
+    "authors": "MJ Lai",
+    "publish": "2025 International VLSI Symposium on Technology, Systems and Applications (VLSI TSA)",
+    "url": "https://doi.org/10.1109/vlsitsa64674.2025.11047190",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "EDA AI创新引领智能系统设计与协同优化新时代",
+    "abstract_zh": "None"
+  }
+]
