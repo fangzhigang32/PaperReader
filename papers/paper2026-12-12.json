@@ -1,0 +1,1748 @@
+[
+  {
+    "date": "2026-12-12",
+    "title": "KTPTrack: Unified Multimodal Object Tracking via Kinematic Trajectory Perception",
+    "authors": "Yue Su, Lianjun Geng, Xiaoning Song",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863271",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Prompt as Score: Reading Relational Performance in AI-Generated Video through a Chinese Actor-Training Framework",
+    "authors": "Wei Liu, Feibi Liu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863389",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Benchmarking Multimodal Large Language Models for Expressed Emotion Perception across Heterogeneous Media",
+    "authors": "Baiyi Chen, Linhan Xu, Yixuan Gao, Huiyu Duan, Sijing Wu, Yunhao Li, Shishun Tian, Xiongkuo Min, Wei Chen, Bo Ai, Guangtao Zhai",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863359",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "PHYST: Physics-Guided Hybrid Spatiotemporal Transformer for Sparse Global CO2 Field Reconstruction",
+    "authors": "Haolin Yu, Liangyi Zhang, Yangche Wang, Wei Sun, JunXuan Yuan, Guanmeng Xian, Tianyi Pan, Tingting Zhang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863331",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Investigating Codec-Internal Latent Audio Watermarking for Neural Codec Robustness",
+    "authors": "Zi Hu, Houmin Sun, Linxi Li, Yechen Wang, Liwei Jin, Carsten Maple, Ming Li",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863365",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "RPMark: Distribution Preserving Latent Coding for Multibit Watermarking of Diffusion Images",
+    "authors": "Shenli Zhu, Zheng Qin",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863278",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "TMNE: Temporal Manifold and Normality Experts for Weakly Supervised Video Anomaly Detection",
+    "authors": "Xinyi Tu, Tao Zhu, Yuheng Cheng, Derong Liang, Qi Fu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863260",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Factorizing Generative Transport Across Scales: Recursive Heat Flow for Native-Pixel Generation",
+    "authors": "Jun Ma, Yanjun Qin, Ke Zhang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863265",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Decoupling Co-occurring Foreground and Background for Weakly Supervised Semantic Segmentation",
+    "authors": "Zeyang Liu, Zhenyu Li, Hengyang Wang, Boyue Song, Ge Zhu, Jinping Tang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863255",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "CC-Retinexformer: Illumination-Guided Color Consistency for Low-Light Image Enhancement",
+    "authors": "Juntao Xie, Jing Zhu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863259",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "FastVigor: Reliability-Aware Cache Replay with Controllable Trade-offs for Autoregressive Video Generation",
+    "authors": "Wenli Ren, Yuxuan Dong, Dehua Ma, Jethro Chow, Zheng Jia",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863218",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "GlobalizeEd: An Editable Multimodal Translation Pipeline for Cross-Lingual Academic Lectures",
+    "authors": "Hoang-Son Vo, Karina Kolmogortseva, Ngumimi Karen Iyortsuun, Hong-Duyen Vo, Soo-Hyung Kim",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863318",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "EgoLV: Latent Visual Foresight for Online Egocentric Full-Body Motion Forecasting",
+    "authors": "Boyuan Li, Wenhui Tan, Junpeng Yue, Jiangxing Wang, Ruihua Song",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863341",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "PCFFND: Progressive Collaborative Fusion with Domain-Aware Knowledge Decomposition for Multimodal Multi-Domain Fake News Detection",
+    "authors": "Guizhen Huang, Jiayin Wei, Ting Liang, Yumei Wu, Shun Liao",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863353",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Adapting to Scans without Scans: Post-hoc Hard Prompt Search for Pre-trained 3D Vision-Language Models",
+    "authors": "Yuta Moriwaki, Toshihiko Nishimura, Kazuhiko Murasaki, Ryuichi Tanida, Yukinobu Taniguchi, Go Irie",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863379",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Annotation Correspondence Determines Multimodal Benchmark Conclusions and Learned Predictors",
+    "authors": "Xin Wang, Huisheng Guo",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863299",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Quality-Guided Consolidation of Diffusion Candidates for One-Pass Infrared–Visible Image Fusion",
+    "authors": "Rui Gao, Hui Deng",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863242",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "YuHeng: Benchmarking Implicit Multimodal Safety in Chinese High-Context Communication",
+    "authors": "Xiaoxiao Ma, Xiankun Jiang, Quan Fang, Junjie Chen, Shengyu Yang, Mingxuan Cai, Siyuan Xue",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863206",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Progressive Residual Reflectance Unfolding Network for Low-Light Endoscopic Image Enhancement",
+    "authors": "Lifang He, Lei Dong, Guanghui Yue, Tao Liu, Jie Du, Shishun Tian, Tianfu Wang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863289",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "OSRS-Crack: Exploring Referring Segmentation of Curvilinear Structures through a Crack-Based Benchmark",
+    "authors": "Shenao Chen, Li Chen",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863294",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "ACSBench: Evaluating Robust Visual Understanding on Anti-Commonsense",
+    "authors": "Zhenkun Zhang, Shirong Zou, Yixuan Wang, Ziyang Yan, Guangchen Shi, Tong Lu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863244",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Chem2D-CLIP: Chemistry-Aware Vision–Language Pre-training for Zero- and Few-Shot Molecular Property Prediction",
+    "authors": "Yuxin Wen, Kai Huang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863295",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Detector-Coupled Label-Guided Foreground Enhancement for Cross-Dataset Infrared Small Target Detection",
+    "authors": "Pinyuan Zhao, Wenjun Zhou, Jiachen Dang, Bolin Xiao, Bo Peng",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863262",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Negotiating Creativity: A Digital Ethnography of Human-AI Collaboration in Chinese AI Art Communities",
+    "authors": "Yilin Wang, Liang Hong, Ting Zhu, Lingzhi Zeng",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863356",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "MoECodec: Image Compression for Joint Human and Machine Perception via Mixture-of-Experts",
+    "authors": "Jiancheng Zhao, Xiang Ji, Yifan Zhan, Zunian Wan, Yinqiang Zheng",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863304",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "AURA: Audio Guided Responsive Animation",
+    "authors": "Lownish Rai Sookha, Shreya Ghosh, Mudasir Ganaie, Abhinav Dhall",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863382",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Short-Timestep ANN-to-SNN Conversion via Information-Aware Temporal Reordering and Activity-Guided Adaptive Threshold Regulation",
+    "authors": "Yiyi Ma, Jiangrong Shen, Tingting Jiang, Yaxin Li, Wei Miao, Long Chen, Qi Xu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863367",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "DeStyle: Content-Faithful Stylization via Content-Style Decoupling",
+    "authors": "Bolin Chen, Liang Tao, Zhenguo Yang, Baoquan Zhao, Xudong Mao",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863309",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Observable Failure-Risk Ranking for Selective Two-View Coronary Centerline Reconstruction",
+    "authors": "Qiyuan Wang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863249",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Towards Fine-Grained Affective Computing: A Segment-Level EEG Benchmark and a Dynamic Localization Framework",
+    "authors": "Nan Wang, Wei Zhong, Shuang Ran, Shuzhan Hu, Long Ye",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863288",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "TempPupil: Risk-Matched Test-Time Adaptation for Pupil Tracking under Temporal Distribution Shifts",
+    "authors": "Yuqiao Li, Chuanming Wang, Huadong Ma, Liang Liu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863340",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "WARP: Query-Based Geometric Attacks on 3D Vision-Language-Action Models",
+    "authors": "Wanqiu Lei, Yuhui Sun, Yujie Han, Yifan Liao, Zhen Sun, Jinlin Wu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863373",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "VCTP-VSSNet: A View-Conditioned Temporal Pooling Network for Cerebrovascular DSA Sequence Segmentation",
+    "authors": "Jincheng Wang, Tao Wan, Dzung Van Dinh, Zengchang Qin",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863335",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "DGM-VAD: Weakly Supervised Video Anomaly Detection via Dynamic Gaussian Modeling",
+    "authors": "Yuheng Cheng, Tao Zhu, Xinyi Tu, Derong Liang, Qi Fu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863290",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Beyond Isolated Peaks: Point-Aligned RD/RA Context for mmWave Fall Detection",
+    "authors": "Zihan Feng, Ning Cao, Zhiyuan Ma, Jinhao Li, Zhongye Xia, Sen Song, Xinche Zhang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863248",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Height as a Veto: Physical-Evidence Calibration for Optical--Height--Text Open-Vocabulary Remote Sensing Segmentation",
+    "authors": "Bingyan Zhang, Shiyi Qiu, Weishuo Wang, Borui Xu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863313",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Localized Spectral Evidence Modeling for Generalizable AI-Generated Image Detection",
+    "authors": "Weiwei Liu, Yun Song, Ziqi Liu, Hewei Tong",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863270",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "A Retrieval System for Seventeenth-Century Spanish American Notary Records Using Cross-Modality Models",
+    "authors": "Chandrasekhar Syamala, Parshad Suthar, Hulayyil Alshammari, Viviana Grieco, Praveen Rao",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863401",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "SERA: Structured Event Modeling with Progressive Ranking Alignment for Weakly-Supervised Dense Video Captioning",
+    "authors": "Yi Pan, Yujia Zhang, Michael Kampffmeyer, Xiaoguang Zhao, Shiying Sun, Zhi Mao, Feihu Zhou",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863207",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "An Efficient Multimodal Agent System for Streaming Human-Video Interaction",
+    "authors": "Hang Zeng, Yixin Chen, Jun Peng, Can Gao",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863354",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "TieGuard-DPO: Mitigating Preference Overoptimization in Diffusion Models with Tie Feedback",
+    "authors": "Jiayi Li, Kian Ming Lim, Chin Poo Lee",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863223",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "SGS-4DGS: Sparse-View Stable 4D Gaussian Splatting with Structured Motion Grouping",
+    "authors": "Na Jiang, Tao Zhu, Runling Liu, Ronggang Wang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863296",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "AdaTrim: Adaptive Token Pruning and Restoration for Efficient Vision-Language Models",
+    "authors": "Tianyi Hang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863205",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Rethinking Slice Context and Frequency Adaptation in I-MedSAM for Sparse Coronary Artery Calcium Segmentation",
+    "authors": "Yuankai Wang, Zhongli Wu, Hanjia Duan, John Field, Gregory Lip, Timothy Fairbairn, Yalin Zheng",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863327",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Efficient Gaussian Splatting Sequence Compression with Standard Video Codecs",
+    "authors": "Qi Yang, Shuting Xia, Le Yang, Geert van der Auwera, Zhu Li",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863235",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Towards Context-Aware Listener Behavior Generation in Human Conversations",
+    "authors": "Lownish Rai Sookha",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863396",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Aligning Medical Vision Language Models at the Capability Boundary with Entropy Adaptive Rubric Grounding",
+    "authors": "Hongyu Bai, Jiaqi Zeng, Chunzheng Zhu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863369",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Task-Adaptive Region-Aware Mixture-of-Experts for EEG-based Emotion Recognition in VR",
+    "authors": "Ziyi Zeng, Wei Zhong, Shuzhan Hu, Long Ye, Qin Zhang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863258",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Multimodal Class-Conditioned Correlation Learning for Open-Vocabulary Remote Sensing Segmentation",
+    "authors": "Jinghui Cong, Jinchun Piao",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863268",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "ChASER: Favorite Character for Serendipitous Anime Retrieval",
+    "authors": "Junnosuke Makino, Ryosuke Yamanishi",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863398",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "GCRFS: Ordered-Prefix Feature Selection with Graph-Conditioned Redundancy Across Budgets",
+    "authors": "Yicheng Sun, Peng Wu, Liang Du",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863330",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Adaptive Temporal Accumulation Framework for Spiking Neural Networks with Temporal Attention Training",
+    "authors": "Xun Lu, Qi Xu, Jiangrong Shen",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863368",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Making Separation-First Multi-Stream Audio Watermarking Feasible via Joint Training",
+    "authors": "Houmin Sun, Zi Hu, Linxi Li, Yechen Wang, Liwei Jin, Carsten Maple, Ming Li",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863364",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "HestPalm: Heterogeneous Palmprint Generation with Structure-Preserving Multi-Style Transformation",
+    "authors": "Manni Chen, Yuge Yan, Mixue Jiang, Shuping Zhao",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863349",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Tunnel-Trace:Tampering Detection System for Tunnel Construction Image Credentials",
+    "authors": "Jie Zhang, Jin Ji, Fan Li, Chee Seng Chan, Sahrim Musab, Xinhong Hei, Lei Zhu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863399",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Patch-Level Differentiated Path Enhancement for Small-Organ-Aware Medical Image Segmentation",
+    "authors": "Li Yang, Xiaohao Xu, Wenxin Huang, Xian Zhong",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863366",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "LyricFace: Singing-Driven 3D Facial Animation with a Lyric-Aware Motion Prior and Region-Aware Modulation",
+    "authors": "Jinghui Kong, Lin Li, Wenjun Xie, Xiaoping Liu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863308",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Frontiers and Developments of Shape from Polarization: A Survey",
+    "authors": "Rui Liu, Yini Peng, Kecheng Yi, Jiayi Ma, Xin Tian",
+    "publish": "ACM Computing Surveys",
+    "url": "https://doi.org/10.1145/3874687",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Spoil Me If You Can: a Spoiler-Free Review Form",
+    "authors": "Takumi Maeda, Ryosuke Yamanisi",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863400",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "NAVIS: An Authenticity-Aware Narrative Visual Storytelling System for Singapore’s Cultural Heritage",
+    "authors": "Zi Xu Tan, Zi Qiang Robin Guo, Zhen Rong Chua, Xin Hong Shaun Liew, Jeffrey T. K. Valino Koh, Indriyati Atmosukarto, Bingjie Xu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863402",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Uncertainty-Guided Network for Infrared Small Target Detection",
+    "authors": "yan li, qing zhang, xiaowei chen, luyang tian, xinyi zhao",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863280",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Multimodal Integrity Prototype Learning for Referring Camouflaged Object Detection",
+    "authors": "Xinyi Zhao, Qing Zhang, Yali Dai",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863332",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Voice Cloning-Based Data Augmentation for Speaker Recognition",
+    "authors": "Zezhong Jin, Xiaoyu Wang, Ziyan Luo",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863362",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "ODE-STAR Continuous-Time RGB-Event Drone Trajectory Forecasting for Human-Centered Aerial Interactive Systems",
+    "authors": "Yang Liu, Linshuang Kang, Qinbo Zeng, Chun Yang, Cong Yu, Simin Li, Tao Cao",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863352",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "PAJudge: Towards Authenticity Detection in Artistic Paintings",
+    "authors": "Xinpeng Li, Ye Lu, Mingwei Jiang, Shiqi Jiang, Huayuan Ye, Xinyu Hou, Wei Li, Lanchi Xie, Changbo Wang, Chenhui Li",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863211",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "TargetRep: Anomaly-Assisted Metric Adaptation with Dual Memory Banks for Low-SNR Anomalous Sound Detection",
+    "authors": "Yifan Wang, Kuo Zheng, Wenjun Zhou, Jiachen Dang, Bo Peng",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863345",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "PhaseBreak: Proactive Temporal Protection against Unauthorized Image-to-Video Animation",
+    "authors": "Jiashu Zhang, Xuanyou Li, Qixin Zhang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863378",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "MoRe-BPNet: Modality-Aware Token Refinement and Hierarchical Temporal Aggregation for Contactless BloodPressure Estimation",
+    "authors": "Xiaogang Xu, Yu Chen, Guanlei Xu, Jie Sun, Yong Zhou",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863303",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "An Evidence-Informed Human–AI Workflow for Digital Preservation of Rural Lingnan Murals in Nanxiang Village",
+    "authors": "Tiantian Su, Jian Wu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863273",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Learning Temporal Stabilization for Double-Talk-Robust Delay Estimation in Acoustic Echo Cancellation",
+    "authors": "Lu Ma, Yongliang Wang, Zhewen Su",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863388",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Asymmetric Context and Spatial-Inductive Attention network for UAV Object Detection",
+    "authors": "Zihao Jing, Shaoqing Wang, Zhuangrui Zhu, Weiyan Tang, Fuzhen Sun",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863339",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Fine-Grained Dynamic Test-Time Adversarial Defense with Dual Anchors for CLIP Robustness",
+    "authors": "Yurui Wu, Cong Pan, Jie Qin",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863317",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Video Compressive Sensing Reconstruction via Keyframe Priors and Adjacent-Frame Propagation",
+    "authors": "Hang Ye, Shu Gao",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863250",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "RSCNet: Reliable SAM Supervision and Cascaded Segmentation for Weakly Supervised Camouflaged Object Detection",
+    "authors": "Xinyi Zhao, Qing Zhang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863227",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "ReConFuse: Reconstruction-Error Guided Semantic Fusion for AI-Generated Video Detection",
+    "authors": "Xiaojing Chen, Xinyu Lu, Changtao Miao, Cheng Li, Yunfeng Diao",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863208",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "LiftingHMR: Progressive Monocular Human Mesh Refinement with 2D Keypoints and Lifted Relative-Depth Cues",
+    "authors": "Haixuan Wang, Lai Kang, Tianrui Shen, Shanshan Wan, Chao Zuo",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863257",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "OR-BSCR: Omission-Risk-Aware Budget-Constrained Sparse-Context Routing for Tiny Object Detection in UAV Imagery",
+    "authors": "Mengmeng Li, Yanfang Wang, Huiyi Liu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863298",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "DDSP: A Lightweight Composition-Aware Plug-in for Tiny-Image Recognition and Degraded Multimodal Fusion",
+    "authors": "Pan Enze",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863277",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Towards Discriminative and Controllable Dictionary Learning: A Dual Orthogonal Framework for Biometric Recognition",
+    "authors": "Jianhang Zhou, Yi Li, Qi Lai, Annicet Razafindratovolahy, Jia Gu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863351",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "SOAR: From Object Descriptions to Open-Vocabulary Attribute Detection in Remote Sensing",
+    "authors": "Ruifan Yuan, Yangyang Liu, Tianyu Zang, Liancheng Xu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863251",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Smartwatch-Based Absolute Pointing on Displays: Compensating for Interference Caused by Wrist Rotation",
+    "authors": "Koki Sato, Yugo Mori, Mitsunori Matsushita",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863224",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Rule-Guided Weak Supervision for Entity-Aware Aviation Speech Recognition and Unified Text Restoration",
+    "authors": "Jiachen Sun, Zhixin Miao, Xiangbin Liu, Yang Yang, Kaiquan Cai, Quan Fang, Zhen Zhang, Wanqing Jin, Zimo Chen, DongGuang Jiang, Richao Yang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863328",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "LSRA: A Layer-Selective Representation Alignment Framework for Unlearning in MLLMs",
+    "authors": "Mengyao Wang, Haoyu Shi, Shuguo Hu, Juxin Lu, Huaiwen Zhang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863229",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "CARA: Capacity-Aware Rank Allocation via Task Affinity for Multi-Task PEFT",
+    "authors": "Yifei Wang, Bangjun Wang, Li Zhang, Juan Li, Zhen Yi",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863272",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Beyond Bit-Width: Quantization Granularity Shapes Generation Validity in 3-Bit Vision-Language Models",
+    "authors": "Yusen Wang, Rui Zhai, Zihong Qi, Ke Lu, Chenxi Bai",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863323",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Technological Aura: Visual Mediation and Distributed Authorship in AI-Generated Chinese Opera",
+    "authors": "Yiran Tian, Ze Gao",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863392",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "FPKIQA: Federated Prompt Learning with KAN-based Regression for Image Quality Assessment",
+    "authors": "Min Yu, Tianwei Zhou, Tianfu Wang, Guanghui Yue",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863358",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Beyond the Gaze: Exploring Visual Attention and Interpretation in Open-Ended Art Viewing",
+    "authors": "Sirui Ding, Ruiyuan Bai, Wenqian Wu, Zheng Wang, Yue Gu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863355",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Optimized Feature Coding for VLMs via PCA Reweighting",
+    "authors": "Yuran Zou, Yufeng Zhang, Junhui Hou, Chern-Hong Lim, Weiyao Lin",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863387",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Target-Aware Cascaded Representation Learning for Low-Light Image Understanding",
+    "authors": "Jingwen Xu, Yunan Li, Zhuoqi Ma, Dou Quan, Xiangzeng Liu, Qiguang Miao",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863256",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "CamWorldQA: Perceptual Quality Assessment of Camera-Controlled World Video Generation",
+    "authors": "Yunhe Li, Likun Wu, Sijing Wu, Xinyu Tian, Huiyu Duan, Yixuan Gao, Yunhao Li, Guangtao Zhai",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863316",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "MPLFood: A Benchmark for Cross-Plate Consistency in Japanese Food-Mass and Nutrition Estimation",
+    "authors": "Naoki Urushihara, Rikio Takao, Noriko Okabe, Yoshinari Tanaka, Katsufumi Inoue",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863310",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "LumiDet: Adaptive Illumination Recalibration and Frequency-Aware Feature Fusion for Low-Light Object Detection",
+    "authors": "Yusen Wang, Rui Zhai, Zihong Qi, Ke Lu, Chenxi Bai",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863325",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "MambaGate-SR: Low-Dimensional State-Space Control for Compact Image Super-Resolution",
+    "authors": "Xuan Zhang, Rui Ding, Tingyi Zhang, Hui Deng, Jing Hu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863214",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Object-Centric Dynamic Gaussian Relighting with Stable Canonical Materials and Joint Spatiotemporal Visibility",
+    "authors": "Zhikai Zou, Zhulun Yang, Qiong Liu, Wei Li, Chunjen Huang, You Yang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863292",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "RA-GS: Rank-Aware Sparse-View 3D Gaussian Splatting with Relative Depth Supervision",
+    "authors": "Sen Nai, Da Yang, Rui Gao, Zhenglong Cui, Ruixuan Cong, Hao Sheng",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863344",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Look While You Speak: A Gaze-Aware Motion Representation for Co-Speech Video Generation",
+    "authors": "Zeyu Zuo, Yinglin Zheng, Mingyi Xu, Jian Lin, Puyao Zhao, Shuangyou Wen, Ming Zeng",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863226",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Inference-Stable Routing for Robust Class-Incremental Palmprint Recognition Under Cross-Session Shift",
+    "authors": "Youcheng Li, Jinlong Li, Jianian Hu, Shuyi Li, Lifang Wu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863348",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Fandom Conversations Without Spoilers: Designing Beyond Showing or Hiding",
+    "authors": "Takumi Maeda, Ryosuke Yamanishi",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863395",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "PLKMamba-UNet: Sparse Large Kernels and Compressed Bidirectional Mamba for Efficient 3D Medical Image Segmentation",
+    "authors": "Shixuan Bao, Han Yin, Yun Gu, Wencai Wang, Lei Dai",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863305",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "TriRGM: Joint Gaussian–Mesh–Rig Optimization for Topologically Consistent Modeling of Articulated Objects",
+    "authors": "Jiaxu Wang, Yi Gu, Ziyi Zhang, Yicheng Jiang, Junhao He, Renjing Xy",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863337",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Federated Sample Unlearning without Collaboration from Other Clients",
+    "authors": "Mengyao Wang, Juxin Lu, Huaiwen Zhang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863232",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "MHFNet: Mamba-driven Hierarchical Fusion Network for High-Resolution Image Restoration",
+    "authors": "Rui Pang, Aixin Chong, Mingyu Fan, Guanyu Meng",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863253",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Artificial Nostalgia",
+    "authors": "Addy Feuerstein",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863397",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "D-STAR Plus: Improving Diffusion-Based Image Inpainting by Estimating the Risk of Stamp Artifact Generation",
+    "authors": "Shota Komori, Takahiro Hayashi",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863383",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Tchebichef Moment-based Attention Network for Deepfake Video Detection",
+    "authors": "Sneha Ilame, Ahlad Kumar",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863384",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "TRACE: Dynamic Reference-Aware Trust Routing for Test-Time Adversarial Defense of Vision-Language Models",
+    "authors": "Hanzhang Lu, Yiheng Duan, Liyang Zhang, Yonghao Yi, Yang Chen, Hui Lu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863374",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "SafeBind-Bench: Evaluating Target-Conditioned Safety in Multi-Image Vision-Language Models",
+    "authors": "Ruiyang Tang, Gongli Xi",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863372",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "TARC-Fusion: Trust-Aware Representation Coordination for Reliable Infrared–Visible Perception in Open Environments",
+    "authors": "Guolin Cai, Renguang Chen, Yubin Chen, Xuechao Yang, Wencheng Yang, Jianhang Zhou, Xu Yang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863376",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "DSE-4DGS: Cross-Verified Depth for Structure Editing in Sparse-Camera 4D Gaussian Splatting",
+    "authors": "Zelong Zhang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863306",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Facial Primitive-guided Representation Learning for Dynamic Facial Expression Recognition",
+    "authors": "Zongyi Yang, Lei Meng, Chunbo Li, Yachong Zhang, Xiang Li, Zhuang Qi, Feng Zhang, Xiangxu Meng",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863276",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "GeoA²: Geometry-Aware Alignment for Open-Vocabulary 3D Semantic Segmentation",
+    "authors": "Jingmeng Zhou, Wenxiang Shi, Hanshi Wang, Fudong Ge, Chunyu Sun, Zhongzhu Pu, Xinyu Ning, Weiming Hu, Jin Gao",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863217",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Semantic-Critical Regions for Video-to-Audio Generation",
+    "authors": "Yun Fang, Wei Guo, Zhuonan Liang, Heng Wang, Weidong Cai",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863219",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "DAP-MR: Degradation-Aware Prompt–Magnitude Routing for Real-World Ultrasound Super-Resolution",
+    "authors": "Ngoc-Hoang-Lam Le, Thi-An Le, Dinh-Hung Le, Manh-Hung Nguyen, Kai-Lung Hua, Ching-Chun Huang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863321",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "PLUGS: Plug-and-Play SfM-LiDAR Alignment for High-Fidelity 3D Gaussian Splatting",
+    "authors": "Minhao Lin, Peng Zhou, Cunqi Wu, Jie Qin",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863322",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Layout Before Detail: Training-Free Text-to-Image Layout Control with Multimodal Diffusion Transformers",
+    "authors": "Haipeng Du, Jie Zhang, Chee Seng Chan, Zhiwen Wang, Xumao Shi",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863237",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "GLA-HOI: Geometric Local Awareness for Zero-Shot Human-Object Interaction Detection",
+    "authors": "Yi Ding, Hongru Ge, Jingru Guan, Chaofan Chen, Jinglan Tian",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863293",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "ReFoRM: Rotation-invariant Enhanced Foot-driven Reconstruction of Motion",
+    "authors": "Qijun Ying, Quan Wan, Ziyu Wu, Boyan Liu, Xiaohui Cai",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863247",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "DINOCLIP: Redesigning the Few-Shot Branch for CLIP-Based Anomaly Detection",
+    "authors": "Weilong Han, Shuangquan Liu, Xiuyue Chen",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863246",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "A Semantic Prior-Guided Cross-Modal Fusion Model for Multimodal Knee MRI Classification",
+    "authors": "Lihong Zhang, Boda Liu, Xu Qiao, Zhe Li, Xian-Hua Han, Jian Wang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863302",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Characters as Queries: Toward Cross-Title Exploration of Anime",
+    "authors": "Junnosuke Makino, Ryosuke Yamanishi",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863393",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "authors": "N/A",
+    "publish": "N/A",
+    "url": "https://doi.org/10.1145/3862739",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "AnchorEdit: Semantic-Aware Anchoring for Training-Free Video Editing",
+    "authors": "Aoqi Fu, Li Chen, Kai Zhu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863264",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "From Discovery to Defense and Attack: Understanding the Commonality of Adversarial Examples",
+    "authors": "Hongtai Lv, Ruiwen He, Xinyan Zhou, Yushi Cheng, Xiaoyu Ji, Wenyuan Xu",
+    "publish": "ACM Transactions on Sensor Networks",
+    "url": "https://doi.org/10.1145/3862902",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Decoupling Temporal and Spatial Modeling for Crop-Type Segmentation from Satellite Image Time Series",
+    "authors": "Jiafang Bian, Zhijun Li, Yahong Li, Lijuan Duan",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863314",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "MGQ: Order-Robust Multi-Granularity Query Modeling for Long-Query Text-to-Video Retrieval",
+    "authors": "Yinyan Zhang, Chen Zheng, Zhicheng Lin, Jiankang Sun, Mengdie Yan, Xinyue Yang, Ke Gao",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863346",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "YOLO-LCSPose: Lightweight Collaborative Structure-aware Pose Estimation Network",
+    "authors": "Jimin Li, Jianghao Lin, Dong Zhou, Yongmei Zhou, Aimin Yang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863287",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "CLEAR: Evidence-Matched Routing for Multimodal Post-Action GUI Verification",
+    "authors": "Yusen Wang, Rui Zhai, Zihong Qi, Ke Lu, Chenxi Bai",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863324",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Confidence-Aware Directed Patch-Pair Alignment for Fine-Grained Image-Text Retrieval",
+    "authors": "Jian Sun, Lunbo Li, Haoyue Chong",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863307",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Before the First Token: Predicting Input Risk and Unsafe Responses from Multimodal Hidden States",
+    "authors": "Lin Kong, Siyu Liu, Xiangyu Li, Yang Chen, Zihao Huang, Tiesunlong Shen",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863377",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Burmese Named Entity Recognition: Annotated Corpus and Multilingual Transformer Benchmark",
+    "authors": "Myo Thida, Nu Wai Thet, Khine Zar Thwe, Thein Kyaw Lwin",
+    "publish": "ACM Transactions on Asian and Low-Resource Language Information Processing",
+    "url": "https://doi.org/10.1145/3874836",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Instance-Adaptive Prediction Adjustment for Image Recognition under Label Shift in the Wild",
+    "authors": "Bowen Tan, Tie Liu, Peng Chen, Yue Yang, Qijun Zhao",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863274",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Stabler Adversarial Attack for Palm-Vein Images",
+    "authors": "Jiafeng Yuan, Jiacheng Yang, Qinghua Zhu, Peipei Kang, Xiaomin Hu, Lunke Fei",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863347",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "PUC: Posterior Uncertainty Calibration for Training-Free Diffusion Guidance",
+    "authors": "Khoan Duc Le, Ngoc Kim Tran, Nhat Minh Le, An Thanh Tran, Toan Viet Nguyen, An Khanh Lay, Son Thai Tran, Hoang Minh Pham",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863326",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Real or Not: Detecting Pedestrians in Street Scenes",
+    "authors": "John Caporale, Vatsa Patel, Tam V. Nguyen",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863386",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "LASTFormer: A Lag-Aware Slot-Time Transformer for Traffic Flow Forecasting",
+    "authors": "Minyu Li, Jiayin Wei",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863370",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Beyond Temporal Proximity: Multimodal Content-Aware Boundary Evaluation for Long-Video Chaptering",
+    "authors": "YuXiang Wang, ZhiPing Xu, JingHan Tang, WeiXuan Zhong, Yan Liu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863319",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Less is More: Ambiguity-Aware Dynamic Watermarking for Large Language Models",
+    "authors": "Yutong Wu, Li Zheng, Wenyue Li, Hewang Nie, Pingyi Hu, Jianwei Li, Zili Li, Xiaojing Ma, Songfeng Lu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863375",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "HA-MVGC: Harmonized Attention-Driven Multi-View Graph Clustering for Remote Sensing Data",
+    "authors": "Jiabao Qian, Jiyuan Liu, Ruiqi Wang, Rao Dai, Xin Li, Xuebin Mo, Rusheng Ju",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863297",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "MBR-GS: Material-Boundary-Aware Gaussian Inverse Rendering with Reliable Prior Initialization",
+    "authors": "Sanyuan Liu, Zhiqiang Liu, Chuanqian Tang, Qihan Xiong, Qiming Zhao",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863222",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "QDP: Mitigating Spatial Hallucinations in Video LLMs via Quality-Diversity Sampling and Depth-guided Position-ID Modulation",
+    "authors": "Heng Su, Ling Lin, Congcong Zhu, Zijun Ding, Jingrun Chen",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863312",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Source-Referenced Diffusion Inpainting with Contextual LLM Guidance for Sound Event Classification",
+    "authors": "Biao Liu, Wei Xie",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863269",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Dual Prior-Guided Cross-Modal Network for Infrared-Visible Image Fusion",
+    "authors": "Yufei Sun, Yanhua Yang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863261",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Selective Anchor Factorization for Incomplete Multi-View Clustering",
+    "authors": "Yangyang Wen, Peng Wu, Liang Du",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863343",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Modeling Local Ambiguity and Global Structure for Robust Vertebral Landmark Localization",
+    "authors": "Zhiqiang Li, Ling Lin, Congcong Zhu, Jingrun Chen, Lang Qian",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863210",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "When Moderate Grain Helps: An Inverted-U in Subjective Preference for Structure-Aligned Noise",
+    "authors": "Enze Pan",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863394",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Pseudo Label Refining for Semi-supervised Automatic Speech Recognition",
+    "authors": "Zezhong Jin, Xiaoyu Wang, Ziyan Luo",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863361",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Diffusive Alignment of Heterogeneous Features for Visual Classification",
+    "authors": "Zixuan Li, Lei Meng, Wei Wu, Xiaoshuo Yan, Feng Zhang, Xiangxu Meng",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863225",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Balancing Performance and Diversity in GRPO Autoregressive Text-to-Image Post-Training",
+    "authors": "YuanHao Chiang, Hongbo Duan, Chunru Yang, Yi Liu, Jiahua Pei, Xueqian Wang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863240",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "A Graph Convolutional Network Guided by Limb-Level Motion Priors for Skeleton-Based Action Recognition",
+    "authors": "Feng Jining, Xia Mengbo, Zhang Zili, Jing Tao, Wen Wenzhe",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863230",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Ref-TDG: Tensorized Dual Gaussian Splatting for Reflective Inverse Rendering",
+    "authors": "yuhan li, kunkun hao, shoucheng yan, lize zhang, ke ma, huibin li",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863215",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "SafeRank-ReID: Candidate-Conditioned Re-Ranking under Identity Conflicts for Multimodal Person Re-Identification",
+    "authors": "Yizhi Wang, Zixuan Li, Zhuwen Chen, Feiwei Qin",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863281",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "RPP: Text-Centric Background Generation via Random Prompts Perturbation",
+    "authors": "Zhehui Zhu, Penghao Li, Shaomeng Wang, He Wang, Longquan Dai",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863216",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "From Laplacian Projection Measurement to Priors-Constrained Compressed Sensing Reconstruction",
+    "authors": "Lijun Zhao, Yurong Yan, Jinjing Zhang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863334",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "SpecPhys-MoE: Robust Monocular Depth Estimation via HVI-FFT Integration and Scene-Prior-Guided Experts",
+    "authors": "Shaolin Zhang, Jiacen Liu, Jingyang Shan, Wujin Jiang, Xiaolin Qin",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863239",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "TricueTalk: Triple-Condition Decoupling and Gated Interaction for Conversational 3D Avatar Generation",
+    "authors": "Junqi Huang, Xinmu Wang, Xiang Gao, Yazheng Chen, Yuanpeng Liu, Donglian Liu, Wei Chen, Xianfeng Gu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863228",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Open-Vocabulary Remote Sensing Image Segmentation With Low-frequency Noise Enhancement",
+    "authors": "Xin Niu, Ting Liu, Yingying Wu, Bing Su",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863320",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "AIR-GUI: Mitigating UI Anomalies in Vision-Based GUI Agents through Interception and Sandbox Recovery",
+    "authors": "Yifan Jiao, Zeyu Yang, Bing-Kun Bao",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863283",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "SmolVLA-X: Robust Long-Horizon Action Chunking with Manifold-Anchored Prediction",
+    "authors": "Jie Ding, Yuquan Yang, Xiaohua Xu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863342",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Continuous Diffusion-based Raw Noise Augmentation for Image Denoising",
+    "authors": "Hao Wang, Fu-Jen Tsai, Yi-An Chen, Hsuan-Yu Shih, Hong-Yu Chen, Ting-Yu Liu, Chia-Wen Lin",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863241",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "EAGLE: Evidence-Adaptive Routing for AI-Generated Image Detection under Test-Time Shifts",
+    "authors": "Zhaoyi Li, Dongxiao Li, Zixuan Hu, Lingyu Duan",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863291",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "ViewSafe: Benchmarking Viewpoint-Robust Safety Reasoning in Multimodal Models",
+    "authors": "Zechen Li, Qianshan Wei, Qixin Zhang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863371",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "When, Where, and How: Volleyball Rally Representation Learning Considering Contact Information",
+    "authors": "Yu-Hsuan Shen, Wei-Ta Chu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863213",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "DualMark: A Dual-Stage Watermarking Framework for Robust Invisible Watermarking Against Diffusion-Based Image Editing",
+    "authors": "Yan Gong, Cong Luo",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863300",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Improving Feature-Norm Separation for OOD Detection by Universal Adversarial Training and Channel Calibration",
+    "authors": "Atik Garg, Yu-Shuen Wang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863236",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "GaitPart++: Refining Part-Based Feature Learning for Gait Recognition",
+    "authors": "Yunzhou Zhu, Zenan Lin, Zhijun Ma, Weijie Sun, Kun Liu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863350",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "RAVEN: Reinforcement Learning for Adaptive Video Encoding in Mobile Cloud Gaming",
+    "authors": "Ahmad Alhilal, Yuk Hang Tsui, Ze Wu, Benjamin Finley, Tristan Braud, Ahmed M. Abdelmoniem, Matti Siekkinen, Pan Hui",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863282",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "MIKF-Track: Multi-Innovation Kalman Enhanced Transformer for Anti-UAV Infrared Tracking",
+    "authors": "Chenqi Ding, Pengcheng Zhao, Pinle Qin, Rui Chai, Lei Li, Fengbin Yang, Guangtong Lu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863220",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "PhishGauge: Phishing Website Detection with Synthetic Data Augmentation",
+    "authors": "Jieping Zeng, Ju Shen, Zhongmei Yao, Tam V. Nguyen",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863385",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Decoupling Visual Cognition: A Hierarchical Just Noticeable Difference Model for Screen Content Images",
+    "authors": "Zhiqing Guan, Haomiao Yuan, Wuyuan Xie, Miaohui Wang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863285",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Erratum: Privacy-Preserving Mechanisms for Coordinating Airspace Usage in Advanced Air Mobility",
+    "authors": "Chinmay Maheshwari, Maria G. Mendoza, Victoria Tuck, Pan-Yang Su, Victor L. Qin, Sanjit Seshia, Hamsa Balakrishnan, Shankar Sastry",
+    "publish": "ACM Journal on Autonomous Transportation Systems",
+    "url": "https://doi.org/10.1145/3844358",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "EDCR: Evidential Data Correction and Refinement for Robust Cross-Modal Retrieval",
+    "authors": "Shan Liu, Yang Cao",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863263",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "From Stitching to Synthesizing: ReGRL and RadAlign-Judge for Coherent Radiology Report Generation and Evaluation",
+    "authors": "Changyu Zeng, Zimu Wang, Yifan Wang, Lu Qian, Zhengni Yang, Fuyu Xing, Jinfeng Wang, Sifan Song, Zhengyong Jiang, Wei Wang, Yutao Yue, Jionglong Su",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863266",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Why Better Rewards May Not Mean Better Edits: A Study of Long-Horizon Video Editing Agents",
+    "authors": "Lecheng Yan, Jianze Lin, Yichong Zhang, Ben Pan, Wenxi Li, Chenyang Lyu, Liting Zhou, Cathal Gurrin",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863381",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "RPC-GS: Rate-Precision-Capacity Optimization for Efficient 3D Gaussian Splatting Compression",
+    "authors": "Zexu Huang, Min Xu, Stuart Perry",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863252",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "MERCURY: Metaphor Evidence Reasoning with Cross-View Consistency and Equivariance-Constrained Calibration",
+    "authors": "Xiaojian Lou, Qimeng Yang, Hui Song",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863243",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "STARGeo: Enhancing Cross-View Retrieval with Semantic-Anchored Language Guidance",
+    "authors": "Zhenyu Liu, Xiaoqiang Xu, Di Hu, Xia Yuan, Chunxia Zhao",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863212",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Visibility-aware Fine-grained Refinement for Lightweight Multi-Person Pose Estimation",
+    "authors": "Yanlong Chen, Lijun Zhang, Banglin Ye, Yan Zhang, Chengjun Chen, Yu Shi, Zhenghao Li",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863238",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "SADD: Semantic Ambiguity-Driven Debiasing for Scene Graph Generation",
+    "authors": "Xuezhi Tong, Rui Wang, Xiaochun Cao",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863233",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "MGD-HOI: Multi-Granularity Disambiguation for Zero-Shot HOI Detection",
+    "authors": "Yanchao Zhang, Xiaowei Zhang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863286",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "MS-OVLM: A Multispectral Vision-Language Model for Rotated Object Detection",
+    "authors": "Mingxing Li, Jinli Zhang, Yongzhe Zhang, Zongli Jiang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863315",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "UniPoRA: A Unified Prompt–LoRA Framework with Shared-Aware Prompt Pruning for Parameter-Efficient Multi-Task Learning",
+    "authors": "Yifei Wang, Bangjun Wang, Li Zhang, Juan Li, Zhen Yi",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863221",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "OMRF-Rehab: Ordinal Minimal Repair Fields for Multimodal Rehabilitation Assessment",
+    "authors": "Runan Jiang, Zhixin Ming",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863279",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "BCFI: Balanced Confounder Feature Integration for Robust Chest X-Ray Classification Against Clinical Shortcuts",
+    "authors": "Tianyu Chai, Pengcheng Tan, Xiaofeng Qin, Dehui Du",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863333",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Toward Semantically Guided ROI Video Coding and Its Impact on Video Quality",
+    "authors": "Pierre Lebreton, Jingwen Zhu, Clément Lecellier, Yixu Chen, Hai Wei, Yongjun Wu, Sriram Sethuraman, Patrick Le callet",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863357",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "SpectralBind: Learning Cross-Spectral Relation Tokens for EEG-to-Image Retrieval",
+    "authors": "Zilong Wang, Weina Zhu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863338",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "MAKCL: Memory-Aided Kernel Contrastive Learning for Partially View-Aligned Clustering",
+    "authors": "Jie Wang, Zhihuan Lin, Jianlong Xu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863311",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Selection, Measurement, Trust: A Stage-Wise Framework for Query-Conditioned Multi-Lesion Measurement",
+    "authors": "Nijia Han, Zimu Wang, Yu Zhang, Wei Wang, Jia Meng, John Moraros, Shuihua Wang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863329",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "TriM-Net: Learning Intra-Verb Concepts from Multi-Scale Relation Features for Human-Object Interaction Detection",
+    "authors": "Qingtian Zeng, Aihang Jiang, Yaxing Duan, Minghao Zou, Hua Duan, Zhenkai Zhao, Wei Zhou",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863336",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "MEMFND: MLLM Enhancements for Early Multimodal Fake News Detection",
+    "authors": "Pin Xu, Fangfang Yuan, Cong Cao, Cheng Hu, Diandian Guo, Yu Liu, Yanbing Liu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863234",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Measuring the Likelihood Contrast in Vision Language Models for Enhancing Fine-Grained Action Difference Recognition",
+    "authors": "Chihaya Matsuhira, Yuichi Nakatani, Tetsuo Inoshita",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863245",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "QWUF: Query-Aware Multimodal Fusion for Video Retrieval",
+    "authors": "Yutong Dai, Xuezhen Tu, Chaoyue Niu, Haoyuan Li, Hao Cheng, Hao Jiang, Chengfei Lv, Shengzhong Liu, Fan Wu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863254",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Target-Grounded Code-Switch Brittleness in Multimodal Conversational Recommendation",
+    "authors": "Jiaxu Zhao, Yonghe Lu",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863275",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "VSAFNet: Visual-Guided Fusion of Graph, SMILES, and Multi-View 3D Conformer Renderings for Molecular Property Prediction",
+    "authors": "Yuxin Wen, Kai Huang",
+    "publish": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
+    "url": "https://doi.org/10.1145/3862739.3863284",
+    "source": "ACM",
+    "abstract": "None"
+  }
+]
