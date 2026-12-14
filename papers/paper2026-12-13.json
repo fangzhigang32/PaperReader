@@ -1,0 +1,101 @@
+[
+  {
+    "date": "2026-12-14",
+    "title": "Equation-Based Modeling and Information Completeness",
+    "authors": "Dirk Zimmer, Raphael Gebhart",
+    "publish": "Proceedings of the 10th International Workshop on Equation-based Object-Oriented Modeling Languages and Tools",
+    "url": "https://doi.org/10.1145/3849714.3849717",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Exploration of Aircraft Engine Concepts with OpenModelica",
+    "authors": "Sung Wook Paek, Christina Nguyen, Asma Patel, Johannes Norheim, Olivier de Weck",
+    "publish": "Proceedings of the 10th International Workshop on Equation-based Object-Oriented Modeling Languages and Tools",
+    "url": "https://doi.org/10.1145/3849714.3849724",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "On the Implementation of Newton Iterations for Fully and Diagonally Implicit Runge-Kutta Methods",
+    "authors": "Linus Langenkamp, Bernhard Bachmann",
+    "publish": "Proceedings of the 10th International Workshop on Equation-based Object-Oriented Modeling Languages and Tools",
+    "url": "https://doi.org/10.1145/3849714.3849719",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Agentic-Modelica: Self-Modifying Equation-Based Models",
+    "authors": "John Tinnerholm",
+    "publish": "Proceedings of the 10th International Workshop on Equation-based Object-Oriented Modeling Languages and Tools",
+    "url": "https://doi.org/10.1145/3849714.3849720",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Bridging the Gap Between Equation-Based Modeling Languages: From Modelica to Julia Modeling Toolkit via Base Modelica",
+    "authors": "Francesco Casella, Jadon Clugston, Andreas Heuermann, Per Östlund, Adrian Pop, Chris Rackauckas, Aayush Sabharwal",
+    "publish": "Proceedings of the 10th International Workshop on Equation-based Object-Oriented Modeling Languages and Tools",
+    "url": "https://doi.org/10.1145/3849714.3849721",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Accuracy and Termination Tolerances for the Minkowski Portal Refinement Algorithm with Variable-Step Solvers",
+    "authors": "Andrea Neumayr",
+    "publish": "Proceedings of the 10th International Workshop on Equation-based Object-Oriented Modeling Languages and Tools",
+    "url": "https://doi.org/10.1145/3849714.3849715",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Towards a Cross-Domain Methodology for AI-Assisted Concept Synthesis and Evaluation of High-Voltage Battery Systems",
+    "authors": "Niklas Waldmann, Wilhelm Tegethoff, Andreas Varchmin, Thomas M. Koller, Thomas Vietor",
+    "publish": "Proceedings of the 10th International Workshop on Equation-based Object-Oriented Modeling Languages and Tools",
+    "url": "https://doi.org/10.1145/3849714.3849716",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Proceedings of the 10th International Workshop on Equation-based Object-Oriented Modeling Languages and Tools",
+    "authors": "N/A",
+    "publish": "N/A",
+    "url": "https://doi.org/10.1145/3849714",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Solving Cyclic Alias Sets Using the Bareiss Algorithm",
+    "authors": "Chrissula Bermperi, Karim Abdelhak, Bernhard Bachmann",
+    "publish": "Proceedings of the 10th International Workshop on Equation-based Object-Oriented Modeling Languages and Tools",
+    "url": "https://doi.org/10.1145/3849714.3849723",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Structural Pruning of the Initial Problem for Differential Algebraic Equation Systems",
+    "authors": "Philip Hannebohm, Karim Abdelhak, Bernhard Bachmann",
+    "publish": "Proceedings of the 10th International Workshop on Equation-based Object-Oriented Modeling Languages and Tools",
+    "url": "https://doi.org/10.1145/3849714.3849722",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Bidirectional Jacobian Evaluation using Symbolic Adjoint Differentiation",
+    "authors": "Felix Brandt, Philip Hannebohm, Bernhard Bachmann",
+    "publish": "Proceedings of the 10th International Workshop on Equation-based Object-Oriented Modeling Languages and Tools",
+    "url": "https://doi.org/10.1145/3849714.3849718",
+    "source": "ACM",
+    "abstract": "None"
+  }
+]

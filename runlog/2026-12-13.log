@@ -1,0 +1,32 @@
+[2026-12-14 09:51:25] 开始执行论文搜索任务
+搜索关键词: code
+搜索日期范围: 2026-12-13
+正在获取论文...
+[ACM] 2026-12-14 | Equation-Based Modeling and Information Completeness
+[ACM] 2026-12-14 | Exploration of Aircraft Engine Concepts with OpenModelica
+[ACM] 2026-12-14 | On the Implementation of Newton Iterations for Fully and Diagonally Implicit Runge-Kutta Methods
+[ACM] 2026-12-14 | Agentic-Modelica: Self-Modifying Equation-Based Models
+[ACM] 2026-12-14 | Bridging the Gap Between Equation-Based Modeling Languages: From Modelica to Julia Modeling Toolkit via Base Modelica
+[ACM] 2026-12-14 | Accuracy and Termination Tolerances for the Minkowski Portal Refinement Algorithm with Variable-Step Solvers
+[ACM] 2026-12-14 | Towards a Cross-Domain Methodology for AI-Assisted Concept Synthesis and Evaluation of High-Voltage Battery Systems
+[ACM] 2026-12-14 | Proceedings of the 10th International Workshop on Equation-based Object-Oriented Modeling Languages and Tools
+[ACM] 2026-12-14 | Solving Cyclic Alias Sets Using the Bareiss Algorithm
+[ACM] 2026-12-14 | Structural Pruning of the Initial Problem for Differential Algebraic Equation Systems
+[ACM] 2026-12-14 | Bidirectional Jacobian Evaluation using Symbolic Adjoint Differentiation
+共写入 11 条记录，保存到 papers/paper2026-12-13.json。
+论文获取成功，文件路径: papers/paper2026-12-13.json
+正在筛选、翻译并发送邮件...
+[NO] 1/11 | Equation-Based Modeling and Information Completeness
+[NO] 2/11 | Exploration of Aircraft Engine Concepts with OpenModelica
+[NO] 3/11 | On the Implementation of Newton Iterations for Fully and Diagonally Implicit Runge-Kutta Methods
+[NO] 4/11 | Agentic-Modelica: Self-Modifying Equation-Based Models
+[NO] 5/11 | Bridging the Gap Between Equation-Based Modeling Languages: From Modelica to Julia Modeling Toolkit via Base Modelica
+[NO] 6/11 | Accuracy and Termination Tolerances for the Minkowski Portal Refinement Algorithm with Variable-Step Solvers
+[NO] 7/11 | Towards a Cross-Domain Methodology for AI-Assisted Concept Synthesis and Evaluation of High-Voltage Battery Systems
+[NO] 8/11 | Proceedings of the 10th International Workshop on Equation-based Object-Oriented Modeling Languages and Tools
+[NO] 9/11 | Solving Cyclic Alias Sets Using the Bareiss Algorithm
+[NO] 10/11 | Structural Pruning of the Initial Problem for Differential Algebraic Equation Systems
+[NO] 11/11 | Bidirectional Jacobian Evaluation using Symbolic Adjoint Differentiation
+筛选完成：共 11 篇；Yes = 0 篇；已保存到 papers/select_paper2026-12-13.json。
+邮件发送成功！
+[2026-12-14 09:52:30] 任务执行成功！
