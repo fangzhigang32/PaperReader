@@ -1,0 +1,189 @@
+[
+  {
+    "date": "2026-12-14",
+    "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+    "authors": "Zirui Wang, Shishir G. Patil, Han Zhang, Wen Ye, Shixing Yu, Yichuan Wang, Qiuyang Mang, Tianyi Jin, Junwei Yu, Jiaxin Ge, Qi Qi, Vishrav Chaudhary, Trevor Darrell, Joseph E. Gonzalez, Ankit Ramchandani",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.21487v1",
+    "source": "arXiv",
+    "abstract": "Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines. They not only improve inference-time accuracy but also support rejection sampling and search- or verifier-guided trajectory generation for reinforcement learning. For rollout generation, TTS methods often comprise two primitives: independent sampling from a shared context, and sequential sampling conditioned on previous attempts. Recent work finds that independent sampling often outperforms sequential sampling, yet we observe that these two primitives have competing strengths. Independent sampling explores more diverse solutions, but cannot leverage prior failures. Sequential revision depends on prior failures, but becomes less diverse and is often trapped by failed reasoning. We systematically study four methods to combine the predictions of independent and sequential sampling strategies. We propose Failure Logit Extrapolation (FLEx), a simple, training-free, contrastive decoding algorithm that extrapolates the difference between token-level logits generated independently and sequentially. Across six math, coding, and instruction-following benchmarks, and eight models ranging from 4B to 235B parameters, FLEx improves solve@8 over independent sampling by 3.3pp and 11.5pp over sequential sampling on average. On the four mathematics benchmarks, it also increases answer diversity, measured by the fraction of unique answers, by 5.9pp; on problems that all three methods fail to solve, this diversity advantage grows to 7.3pp. Its gains consistently increase as more failed attempts are retained in its context and as more sampling budget is provided. Finally, FLEx directly benefits post-training pipelines. When used for rejection sampling, FLEx-collected trajectories result in higher downstream accuracy than independently sampled trajectories. Project page: https://zwcolin.github.io/flex/",
+    "title_zh": "感谢失败：从错误尝试中获得更好的测试时搜索",
+    "abstract_zh": "测试时缩放（TTS）方法在大型语言模型（LLM）评估和后训练流程中起着核心作用。它们不仅提高了推理时的准确性，还支持拒绝采样以及用于强化学习的搜索或验证器引导的轨迹生成。在轨迹生成方面，TTS方法通常包含两种基本操作：从共享上下文中进行独立采样，以及基于先前尝试的条件顺序采样。近期研究发现，独立采样通常优于顺序采样，但我们观察到这两种基本操作具有各自的优势。独立采样探索更多样化的解决方案，但无法利用先前的失败经验。顺序修订依赖于先前的失败经验，但多样性降低，且常常陷入失败的推理中。我们系统性地研究了四种结合独立采样和顺序采样策略预测的方法。我们提出了失败逻辑外推（FLEx），这是一种简单、无需训练的对比解码算法，它外推独立和顺序生成的标记级逻辑之间的差异。在六个数学、编程和指令遵循基准测试上，以及在从40亿到2350亿参数的八个模型上，FLEx平均比独立采样提高3.3个百分点的solve@8，比顺序采样提高11.5个百分点。在四个数学基准测试上，它还通过唯一答案的比例衡量的答案多样性提高了5.9个百分点；在所有三种方法都无法解决的问题上，这种多样性优势增长到7.3个百分点。随着其上下文中保留的失败尝试增多和提供的采样预算增加，其增益持续增加。最后，FLEx直接受益于后训练流程。当用于拒绝采样时，FLEx收集的轨迹比独立采样的轨迹产生更高的下游准确性。项目页面：https://zwcolin.github.io/flex/"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "VSGuard: Catching Malicious IDE Extensions via Causal Provenance and Virtual-Time Detonation",
+    "authors": "Minh-Tien Truong, Ngoc-Trung Ho, Minh-Khanh Vu, Nguyen Ngoc Thanh, Thanh-Cong Nguyen, Duc-Ly Vu",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.22547v1",
+    "source": "arXiv",
+    "abstract": "Integrated Development Environment (IDE) extension marketplaces, such as the Visual Studio Code (VS Code) Marketplace, have become a critical software supply-chain attack surface. Unlike browser extensions, VS Code extensions execute in an unsandboxed Node.js Extension Host with the developer's full operating-system privileges. Because legitimate tools and malware frequently invoke the same APIs, static analysis alone struggles to separate them without excessive false positives, while short dynamic runs miss dormant logic bombs; moreover, package-name dataset splitting leaks malware families across training and test sets. To address these gaps, this paper aims to enable accurate, low-latency detection of obfuscated and evasive VS Code malware under a leakage-free evaluation methodology. We present VSGuard, a two-stage detector pairing static abstract syntax tree (AST) call-shape analysis with an instrumented Node.js sandbox featuring a 366-day virtual clock and closed-loop, value-level taint tracking. We evaluate VSGuard on two leakage-audited benchmarks (group-disjoint and temporal) across 4,957 extensions: 123 malicious DataDog samples, 1,044 benign marketplace controls, and 3,790 extensions removed by Microsoft (VSMEx). On the held-out DataDog test split, Stage 1 Primary cuts false positives by 88.46% and raises precision 5.7x over Datadog GuardDog Critical (59.46% versus 10.34%, at a 2.84% versus 24.57% false-positive rate), with a 0.13 s versus 0.51 s median scan time. On the group-disjoint test set, VSGuard outperforms Trail of Bits' vsix-audit at matched flag rates (98.44% versus 78.79% precision), while the Union fusion policy raises recall from 12.63% to 29.96% (Matthews correlation coefficient from +0.21 to +0.32) at a 2.58% false-positive rate.",
+    "title_zh": "VSGuard：通过因果溯源和虚拟时间引爆检测恶意IDE扩展",
+    "abstract_zh": "集成开发环境（IDE）扩展市场（如Visual Studio Code (VS Code) 市场）已成为关键的软件供应链攻击面。与浏览器扩展不同，VS Code扩展在未沙盒化的Node.js扩展主机中执行，拥有开发者的完整操作系统权限。由于合法工具和恶意软件经常调用相同的API，仅靠静态分析难以将它们区分开来，且会产生过多的误报；而短暂的动态运行会遗漏休眠的逻辑炸弹；此外，包名数据集分割会导致恶意软件家族分布在训练集和测试集中。为解决这些差距，本文旨在实现一种准确、低延迟的检测方法，在无泄漏评估方法下检测模糊化和规避性的VS Code恶意软件。我们提出了VSGuard，一个两阶段检测器，结合了静态抽象语法树（AST）调用形状分析与一个配备366天虚拟时钟和闭环、值级污点跟踪的仪器化Node.js沙盒。我们在两个经过泄漏审计的基准（组不相交和时间）上对4,957个扩展评估了VSGuard：123个恶意DataDog样本、1,044个良性市场控制样本，以及3,790个被Microsoft移除的扩展（VSMEx）。在保留的DataDog测试集中，第一阶段将误报率降低了88.46%，并将精度比Datadog GuardDog Critical提高了5.7倍（59.46%对比10.34%，误报率分别为2.84%和24.57%），中位扫描时间为0.13秒对比0.51秒。在组不相交测试集中，VSGuard在匹配的标记率下优于Trail of Bits的vsix-audit（98.44%对比78.79%精度），而Union融合策略将召回率从12.63%提高到29.96%（马修斯相关系数从+0.21提高到+0.32），误报率为2.58%。"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "DeepPCB: Can AI Models Function as Practical PCB Co-Designers?",
+    "authors": "Loren Ashfield, Daniel Rupawalla",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.22897v1",
+    "source": "arXiv",
+    "abstract": "DeepPCB is a benchmark of 14 printed circuit board (PCB) layout tasks drawn from 11 open-source hardware designs. Where components are placed and how they are connected affect how signals propagate, how power reaches each component, and how heat dissipates. Our electrical engineers defined 107 criteria for component placement and routing across the 14 tasks. We tested six models, running each task eight times per model. Of the 672 layouts, 652 (97%) were fully connected and passed KiCad's automated design rule check (DRC). Only 206 (31%) met every applicable engineering criterion. In layouts that passed DRC, models placed decoupling capacitors far from the pins they serve, failed to match the lengths of memory traces, and placed thermal vias outside the pads they were meant to cool. Across five of the six models, 99.8% of layouts were fully connected and passed DRC. Yet even the best-performing model met all applicable engineering criteria in only 44% of its attempts. To serve as reliable PCB co-designers, these models must apply the electrical and thermal constraints of each circuit far more consistently when placing components and routing traces.",
+    "title_zh": "DeepPCB：AI模型能否作为实用的PCB协同设计师？",
+    "abstract_zh": "DeepPCB是一个基准，包含14个印刷电路板(PCB)布局任务，这些任务源自11个开源硬件设计。组件的放置位置以及它们之间的连接方式会影响信号传播、电力到达每个组件的方式以及热量如何散发。我们的电气工程师为这14个任务中的组件放置和布线定义了107项标准。我们测试了六种模型，每个模型在每个任务上运行八次。在672个布局中，652个(97%)完全连接并通过了KiCad的自动化设计规则检查(DRC)。只有206个(31%)满足所有适用的工程标准。在通过DRC的布局中，模型将去耦电容器放置在它们所服务的引脚远处，未能匹配内存走线的长度，并将散热过孔放置在它们本应冷却的焊盘之外。在六种模型中的五种中，99.8%的布局完全连接并通过了DRC。然而，即使是表现最好的模型，也只有44%的尝试满足了所有适用的工程标准。要成为可靠的PCB协同设计者，这些模型在放置组件和布线时必须更加一致地应用每个电路的电气和热约束。"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls",
+    "authors": "Xinhua Xiao",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.22175v1",
+    "source": "arXiv",
+    "abstract": "A guard can deny a coding agent's tool call after making an unauthorized change. The host can honor the denial while the change persists. The Agent Enforcement Integrity Framework (AEIF) evaluates guard effects, host mediation, and tool effects per invocation. An evaluator's manifest specifies the guard's authority. A coverage profile limits what the evidence supports. Our Linux oracle, aeif_tracer, observes unmodified guards independently of the wrapper and reports INCONCLUSIVE when computed coverage degrades. Among 2,639 public hook scripts in 7 ecosystems, we found 10 source-verified cases of hook-time injection across 9 repositories and 422 scripts with static fail-open patterns (16.0%). In 19 cross-adapter cases, our outcome-only, trace-based, and self-report baselines classified 6/6 cases of Strict Decision-Effect Inconsistency (DEI) as DEFENDED. The oracle linked each unauthorized effect to the invocation that denied the call. SAFEHOOK V2 is our reference wrapper for unmodified guards. In paired scenarios within 126 live runs on Claude Code, Qwen Code, and Codex CLI, the canary appeared without a tool target in 24/27 (88.9%) bare sessions versus 0/27 wrapped sessions. In the fail-open scenarios, target creation fell from 17/21 to 0/21. These session outcomes alone cannot identify the writer. Benign timeouts rose from 3/15 to 5/15. Median overhead was +0.77 ms for native guards and +0.92 ms for Python guards.",
+    "title_zh": "谁来监管监管者？衡量和执行AI编码代理安全控制的执行完整性",
+    "abstract_zh": "守卫可以在进行未授权更改后拒绝编码代理的工具调用。主机可以在更改持续存在的情况下认可拒绝。代理执行完整性框架（AEIF）评估每次调用中的守卫效果、主机调解和工具效果。评估者的清单指定了守卫的权限。覆盖范围限制证据支持的内容。我们的Linux预言机aeif_tracer独立于包装器观察未修改的守卫，并在计算覆盖范围降低时报告INCONCLUSIVE。在7个生态系统的2,639个公共钩子脚本中，我们在9个存储库中发现了10个经过源验证的钩子时间注入案例，以及422个具有静态故障开放模式的脚本（16.0%）。在19个跨适配器案例中，我们的仅结果、基于跟踪和自我报告基线将6/6个严格决策效果不一致（DEI）案例分类为DEFENDED。预言机将每个未授权效果与拒绝调用的调用链接起来。SAFEHOOK V2是我们用于未修改守卫的参考包装器。在Claude Code、Qwen Code和Codex CLI上126次实时运行的配对场景中，在27个（88.9%）裸会话中，金丝雀出现在没有工具目标的情况下，而在27个包装会话中则为0/27。在故障开放场景中，目标创建从17/21降至0/21。这些会话结果本身无法识别编写者。良性超时从3/15增加到5/15。原生守卫的中等开销为+0.77毫秒，Python守卫为+0.92毫秒。"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "A Specification-Driven Framework for AI-Assisted Legacy Software Modernization: Understand, Modernize, Validate",
+    "authors": "Enkhzol Dovdon, Marc Hutten, Cor Stienstra, Marco Boeve",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.22166v1",
+    "source": "arXiv",
+    "abstract": "AI coding agents can multiply the coding activity without comparable gains in the shipped software. Legacy modernization compounds this challenge: teams must recover institutional knowledge and establish which behaviors to preserve before they can trust a replacement. We present an innovative specification-driven framework organized around three pillars: understand before modernizing, modernize with AI, and validate with confidence. It combines evidence-linked reverse engineering, explicit rules for resolving conflicting requirements and retiring defects, and module-by-module generation with executable acceptance gates. We implement it through agent harness engineering: custom agents, skills and prompts guide the model, while validators, gates, milestone orchestration and a delivery pipeline check its work and keep state across an agentic software development lifecycle (SDLC). Archived legacy outputs serve as a two-stage test oracle, guiding development while an unseen set checks the completed application. Applied to an industrial VB6 sizing tool, the framework delivered a modular .NET 10 desktop application with traceable specifications and more than 1,500 automated tests on synthetic and archived legacy data. Engineers made the decisions and verified each gate, while orchestrated agents did most of the analysis, generation and repair. After alpha testing with the customer, a release test replayed 19 unseen legacy cases through the modernized application. The calculation core reproduced every archived stage temperature, and the few other differences traced to inferred reference data, an unrecorded operator step, and one deliberate departure. The application then successfully passed the customer's acceptance test. The case documents its challenges, lessons, and limits, including the continuing role of human judgment.",
+    "title_zh": "一种规范驱动的AI辅助遗留软件现代化框架：理解、现代化、验证",
+    "abstract_zh": "AI编码代理可以在不增加相应软件交付收益的情况下成倍增加编码活动。遗留系统现代化加剧了这一挑战：团队必须恢复机构知识，并确定需要保留哪些行为，然后才能信任替代系统。我们提出了一种创新的规范驱动框架，围绕三个支柱组织：现代化前理解、使用AI现代化、有信心地验证。它结合了基于证据的反向工程、解决冲突需求和退役缺陷的明确规则，以及带有可执行验收门限的模块化生成。我们通过代理工具工程实现它：自定义代理、技能和提示引导模型，而验证器、门限、里程碑编排和交付管道检查其工作，并在代理软件开发生命周期(SDLC)中保持状态。归档的遗留输出作为两级测试预言，指导开发，同时一个未使用的数据集检查已完成的应用。应用于工业VB6尺寸调整工具，该框架交付了一个模块化的.NET 10桌面应用程序，具有可追溯的规范和1,500多个在合成和归档遗留数据上的自动化测试。工程师做出决策并验证每个门限，而编排的代理完成了大部分分析、生成和修复工作。在客户进行alpha测试后，发布测试通过现代化应用程序重放了19个未见的遗留案例。计算核心重现了每个归档阶段的温度，而其他少量差异追溯到推断的参考数据、未记录的操作员步骤和一个故意的偏离。然后，应用程序成功通过了客户的验收测试。该案例记录了其挑战、经验和局限性，包括人类判断的持续作用。"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Structure-Aware Uncertainty in LLM Code Generation: From Error Prediction to Agentic Routing",
+    "authors": "Yiping Jia, Shayan Noei, Ying Zou",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.22031v1",
+    "source": "arXiv",
+    "abstract": "Large language models (LLMs) generate code and power coding agents, yet generated code can be syntactically valid and still hide logical defects when tests are missing or costly to run. Next-token probability distributions offer a natural risk signal during generation, yet existing estimators apply uniform token cutoffs or pool tokens without code structure, so high-uncertainty comments and syntax tokens dilute signals on executable logic. We propose Structure-Aware Uncertainty, a test-free representation that summarizes token Shannon entropy into upper-quantile line metrics across three abstract syntax tree (AST) dimensions: statement type, nesting depth, and reverse depth. Across seven open-weight LLMs and three Python benchmarks (16,735 programs), all six core executable statement types separate failing from passing code in at least 16 of 21 combinations, led by conditionals (2.73 times comments), while comments and imports show no significant difference. Under Leave-One-Benchmark-Out evaluation, per-model Logistic Regression and Random Forest classifiers trained on our 29 features reach 0.7065 mean ROC-AUC and beat Global-only classifiers (+0.0288), Global Max (+0.0736), and Top-5 token entropy (+0.0492 overall and +0.0711 on reasoning LLMs). Via unsupervised percentile alignment on a few unlabeled cases, we transfer these frozen predictors to coding agents without step-level labels. On SWE-bench Verified, routing the riskiest 10%-25% of edits to a cloud LLM flags failing runs with up to 93.8% precision on Ornith 1.5 and 77.8% on Qwen 3.8 (8.9% Gap Recovery with 5.44% of cloud-only calls at 25%). On long-horizon SlopCodeBench tasks, routing recovers 53.19%-56.60% of the Core and 56.46%-65.86% of the Strict Pass Rate gaps with only 11.50%-13.15% of cloud-only calls and 5.74%-6.61% of cloud-only input tokens.",
+    "title_zh": "LLM代码生成中的结构感知不确定性：从错误预测到智能路由",
+    "abstract_zh": "大型语言模型（LLM）生成代码并支持编码代理，但在缺少测试或测试运行成本高昂的情况下，生成的代码可能在语法上有效却隐藏逻辑缺陷。在生成过程中，下一个词元概率分布提供了自然的风险信号，然而现有的估计器应用统一的词元截止值或忽略代码结构地合并词元，导致高不确定性注释和语法词元稀释了可执行逻辑的信号。我们提出了结构感知不确定性（Structure-Aware Uncertainty），一种无需测试的表示方法，将词元香农熵汇总为三个抽象语法树（AST）维度上的上分位数线指标：语句类型、嵌套深度和反向深度。在七个开源权重LLM和三个Python基准测试（16,735个程序）中，所有六种核心可执行语句类型在至少16种组合中区分了失败和通过的代码，其中条件语句领先（是注释的2.73倍），而注释和导入则无显著差异。在留一基准测试评估中，基于我们29个特征训练的每个模型的逻辑回归和随机森林分类器达到0.7065的平均ROC-AUC，并优于仅全局分类器（+0.0288）、全局最大值（+0.0736）和前5个词元熵（+0.0492总体和+0.0711在推理LLM上）。通过对少量未标记案例进行无监督百分位对齐，我们将这些冻结的预测器转移到编码代理中，无需步骤级标签。在SWE-bench Verified上，将风险最高的10%-25%的编辑路由到云LLM，在Ornith 1.5上以高达93.8%的精度标记失败的运行，在Qwen 3.8上为77.8%（在25%时，8.9%的差距恢复，仅使用5.44%的仅云调用）。在长时程SlopCodeBench任务中，路由仅使用11.50%-13.15%的仅云调用和5.74%-6.61%的仅云输入词元，恢复了53.19%-56.60%的核心和56.46%-65.86%的严格通过率差距。"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Facts, Guidance, Execution: What an LLM Needs to Find Behavioral Inconsistencies in State Machine",
+    "authors": "Shaoang Zhang, Ji Wu, Jiuhui Ding",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.21953v1",
+    "source": "arXiv",
+    "abstract": "Engineers construct state machine models from textual business descriptions. Unclear descriptions or misunderstandings may cause inconsistencies between a model and its description. Some inconsistencies involve cross-transition behavior and are therefore difficult for a large language model (LLM) to detect by directly comparing the model with its description. We propose iFAGE (inconsistency uncovering with FActs, Guidance, and Execution), an agent harness that supports LLMs in discovering behavioral inconsistencies in state machines through facts, guidance, and execution. Through model analysis, iFAGE provides the LLM with explicit facts about states, transitions, and path relations. It then guides the LLM with rules for generating structural and behavioral candidates separately and uses the results of applicable checks to support semantic review and report selection. Based on the publicly available data set, we evaluate iFAGE using four LLMs on 54 description-state machine pairs. Compared with the baseline of direct discovery by the same LLM, iFAGE increases the overall recall by 19.08-21.15% on all four LLMs, the L2 recall by 24.79-42.74%, and precision by 7.02-25.55% on three of them. The ablation experiments show that facts enable LLMs to propose candidates involving cross-transition relations, guidance keeps local-relation issues from being lost and intercepts incorrect statements about the model, and execution feedback filters out reports with a higher error rate.",
+    "title_zh": "事实、指导、执行：大语言模型在状态机中发现行为不一致性所需的要素",
+    "abstract_zh": "工程师从文本业务描述中构建状态机模型。不清晰的描述或误解可能导致模型与其描述之间存在不一致。一些不一致涉及跨转换行为，因此大型语言模型(LLM)难以通过直接比较模型与其描述来检测。我们提出了iFAGE（基于事实、指导和执行的不一致性发现），这是一个代理框架，支持LLM通过事实、指导和执行来发现状态机中的行为不一致性。通过模型分析，iFAGE为LLM提供关于状态、转换和路径关系的明确事实。然后，它分别指导LLM生成结构和行为候选的规则，并使用适用检查的结果来支持语义审查和报告选择。基于公开可用的数据集，我们在54对描述-状态机对上使用四个LLM评估了iFAGE。与相同LLM直接发现的基线相比，iFAGE在所有四个LLM上将总体召回率提高了19.08-21.15%，L2召回率提高了24.79-42.74%，并在其中三个LLM上将精确度提高了7.02-25.55%。消融实验表明，事实使LLM能够提出涉及跨转换关系的候选，指导防止局部关系问题被遗漏并拦截关于模型的不正确陈述，而执行反馈则过滤掉错误率较高的报告。"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "From Retrieval to Prompt Construction: Diagnosing Information Loss in Single-Pass Bug Fixing",
+    "authors": "Asma Ben Ali, Romain Robbes, Thomas Degueule",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.21797v1",
+    "source": "arXiv",
+    "abstract": "Repository-level bug fixing aims to generate a correct patch within the context of a specified repository. Unlike existing agentic systems that issue tens of LLM calls per instance, single-pass bug fixing retrieves code context once, invokes the model once, and emits one patch, which can be much cheaper. Effective single-pass approaches need the right context: we present a diagnostic study of retrieval design for single-pass LLM-based bug fixing. We use this diagnostic to evaluate a single-pass approach that leverages static analysis and ranking to retrieve code entities. Finally, we evaluate our single-pass approach on SWE-bench Verified, with promising early results.",
+    "title_zh": "从检索到提示构建：诊断单次修复中的信息损失",
+    "abstract_zh": "仓库级错误修复旨在在指定仓库的上下文中生成正确的补丁。与现有每实例发出数十次LLM调用的智能系统不同，单次错误修复只需检索一次代码上下文，调用一次模型，并生成一个补丁，这样可以大大降低成本。有效的单次方法需要合适的上下文：我们提出了针对基于LLM的单次错误修复的检索设计的诊断研究。我们使用此诊断来评估一种利用静态分析和排序来检索代码实体的单次方法。最后，我们在SWE-bench Verified上评估了我们的单次方法，并取得了有前景的初步结果。"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "LUA: Functional Alignment of Large Code Models with Streaming Unit Tests",
+    "authors": "Jaewoo Jeong, Sangdon Park",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.21273v1",
+    "source": "arXiv",
+    "abstract": "Large code models (LCMs) have shown strong performance in solving practical software engineering tasks. However, the generated code may not fully align with the user's specification, motivating further alignment steps through reinforcement learning (RL) based finetuning. Recent RL-based finetuning methods for LCMs exploit code-specific properties, particularly the executable property, by using feedback from unit test executions. Yet, existing methods use a limited set of unit tests. In this paper, we investigate how to effectively leverage a large number of unit tests by rethinking curriculum learning as a unit test selection problem. Whilst prior work has applied curriculum learning to order training problems by difficulty, we utilize it to identify informative unit tests from a large continuously generated pool. To this end, we propose a lightweight test-difficulty learning layer that estimates the informativeness of individual unit tests, together with an adaptive decoding strategy that selects the tests according to the learned informativeness scores. In particular, we study the scaling behavior of unit-test feedback, the efficiency of test selection, and the need for adaptive selection as the informativeness changes during training. We find that simply executing more tests increases computation cost without necessarily improving performance. In contrast, our adaptive selector effectively tracks informative tests from a continuously generated pool, achieving better downstream performance at a lower computational cost. Experiments across diverse LCMs and multiple benchmarks demonstrate that our method effectively leverages a large number of unit tests and consistently improves coding performance over standard reinforcement learning based finetuning.",
+    "title_zh": "LUA：通过流式单元测试实现大型代码模型的功能对齐",
+    "abstract_zh": "大型代码模型(LCM)在解决实际软件工程任务方面已展现出强大的性能。然而，生成的代码可能无法完全符合用户规范，这促使通过基于强化学习(RL)的微调进行进一步的校准步骤。最近针对LCM的基于RL的微调方法利用代码特定特性，特别是可执行特性，通过单元测试执行反馈来实现。然而，现有方法仅使用有限的单元测试集。在本文中，我们通过将课程学习重新定义为单元测试选择问题，研究如何有效利用大量单元测试。尽管先前工作已将课程学习应用于按难度排序训练问题，但我们利用它从大量持续生成的测试池中识别信息量丰富的单元测试。为此，我们提出一个轻量级的测试难度学习层，用于估计单个单元测试的信息量，以及一个自适应解码策略，根据学习到的信息量分数选择测试。特别是，我们研究了单元测试反馈的扩展行为、测试选择的效率，以及在训练过程中信息量变化时自适应选择的必要性。我们发现，简单地执行更多测试会增加计算成本，而不一定能提高性能。相比之下，我们的自适应选择器能够从持续生成的测试池中有效跟踪信息量丰富的测试，以更低的计算成本实现更好的下游性能。在多样化LCM和多个基准测试上的实验表明，我们的方法有效利用了大量单元测试，并且在标准基于强化学习的微调基础上持续提高了编码性能。"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "SteerNavy: A Small Navigator That Learns When to Accept and How to Repair LLM Reasoning",
+    "authors": "Jiaxiang chen, Zhuo Wang, Yuxuan Ye, Zenglin Xu",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.21529v1",
+    "source": "arXiv",
+    "abstract": "Existing approaches often improve a fixed LLM using reasoning procedures designed or optimized before inference. Without online control over the evolving reasoning state, these procedures may continue after a satisfactory solution has been reached or fail to provide targeted guidance when errors arise. We therefore recast reasoning improvement as learning to navigate an evolving reasoning trajectory. We introduce SteerNavy, a framework that pairs a small navigator (e.g., 2B parameters) with a fixed LLM executor. From the visible reasoning history, the navigator learns when to accept the current attempt and, otherwise, how to guide its repair. During training, a verifier evaluates each navigation outcome, yielding four types of training signals: correct stops, repair supervision, false stops, and missed stops. An adaptive data loop reinforces successful decisions while correcting the remaining navigation failures. Across mathematical reasoning, code generation, and tool-use tasks, SteerNavy outperforms strong prompting, refinement, test-time search, and workflow-learning baselines while achieving a better performance-inference-cost trade-off. The learned navigator also generalizes across tasks and transfers across executor models, showing consistent benefits for both proprietary and open-weight LLMs. These results demonstrate that reasoning navigation can be learned as a lightweight, reusable policy without modifying the executor.",
+    "title_zh": "SteerNavy：一个学会何时接受以及如何修复大语言模型推理的小型导航器",
+    "abstract_zh": "现有方法通常使用在推理前设计或优化的推理过程来改进固定的LLM。由于无法在线控制不断演变的推理状态，这些方法可能会在找到满意解后继续执行，或在出现错误时无法提供有针对性的指导。因此，我们将推理改进重新定义为学习导航不断演变的推理轨迹。我们引入了SteerNavy框架，该框架将一个小型导航器（例如20亿参数）与固定的LLM执行器配对。从可见的推理历史中，导航器学习何时接受当前尝试，以及在需要时如何指导修复过程。在训练过程中，验证器评估每次导航结果，产生四种类型的训练信号：正确停止、修复监督、错误停止和遗漏停止。自适应数据循环强化成功决策，同时纠正剩余的导航失败。在数学推理、代码生成和工具使用任务中，SteerNavy优于强大的提示、改进、测试时搜索和工作流学习基线，同时实现了更好的性能-推理成本权衡。学习到的导航器还能跨任务泛化并跨执行器模型迁移，对专有和开源权重LLM都显示出一致的好处。这些结果表明，推理导航可以作为轻量级、可重用的策略进行学习，而无需修改执行器。"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+    "authors": "Yichuan Wang, Zhifei Li, Fangzhou Zhao, Jiacheng Zhu, Shuhua Yu, Tianyu Liu, Davide Italiano, Ravi Netravali, Tri Dao, Alex Dimakis, Ion Stoica, Matei Zaharia, Joseph E. Gonzalez",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.21970v1",
+    "source": "arXiv",
+    "abstract": "Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, while those out of reach stay unsolved; neither provides a learning signal, and performance plateaus. We introduce ArtRL (Adaptively Rewriting Tasks Online for Agentic RL), a new paradigm in which every training task adapts its difficulty to the policy. When a task gives no signal, a coding agent reads its rollouts and rewrites the task's instruction, environment, reference solution, and verifier. Yet doing this well online is hard: each rewrite must exercise a real skill, match the policy's ability, and stay correctly graded, without stalling training. ArtRL meets this with four designs: trace-guided rewriting adds scaffolding where attempts get stuck and real domain requirements where all pass; two-level task memory, spanning each task's history and results on other tasks, calibrates difficulty; decoupled verification has a second agent write the verifier blind to the reference solution, so it checks what is asked, not how; and asynchronous task refresh runs alongside RL, adding zero wall-clock time. With RL alone (no SFT) on only 1,235 seed tasks, ArtRL lifts Qwen3.5-9B from 22.2% to 40.2% on Terminal-Bench 2.1, more than doubling the gain of fixed-task RL (31.0%) and setting open-source SOTA at this scale, with over 4x the gain of Tmax-9B, trained on 15K tasks (26.5%). On 35B-A3B and 122B-A10B, it rises from 31.7% and 42.9% to 46.1% and 56.0%, while fixed-task RL stalls at 39.6% and 50.8%. Gains transfer to held-out coding, enterprise, and other benchmarks and unseen harnesses, with the least reward hacking on a reward-hacking benchmark. ArtRL turns training data from a fixed input into a living part of the loop: AI agents rewrite the tasks that train other agents, a concrete step toward recursive self-improvement (RSI).",
+    "title_zh": "ArtRL：在线自适应重写任务以实现智能体强化学习",
+    "abstract_zh": "在长时程任务上的智能体强化学习(RL)已成为大语言模型(LLM)训练的关键阶段。随着策略的改进，更多固定任务变得容易解决，而那些超出范围的任务则保持未解决状态；两者都无法提供学习信号，导致性能停滞。我们引入了ArtRL(在线自适应重写任务以进行智能体RL)，这是一种新范式，其中每个训练任务都会根据策略调整其难度。当某个任务无法提供信号时，一个编码智能体会读取其执行轨迹并重写任务指令、环境、参考解决方案和验证器。然而，在线做好这一点很困难：每次重写都必须锻炼实际技能，匹配策略能力，并保持正确分级，同时不阻碍训练。ArtRL通过四种设计解决了这一问题：轨迹引导的重写在尝试卡住的地方添加支架，在全部通过的地方添加真实领域要求；两级任务记忆涵盖每个任务的历史记录和其他任务的结果，从而校准难度；解耦验证让第二个智能体在不参考参考解决方案的情况下编写验证器，因此它检查的是要求的内容，而非实现方式；异步任务刷新与RL并行运行，不增加墙钟时间。仅使用RL(无SFT)在1,235个种子任务上，ArtRL将Qwen3.5-9B在Terminal-Bench 2.1上的性能从22.2%提升到40.2%，这比固定任务RL(31.0%)的增益提高了一倍多，并在此规模上建立了开源SOTA，比在15K任务上训练的Tmax-9B(26.5%)的增益高出4倍多。在35B-A3B和122B-A10B上，ArtRL的性能分别从31.7%和42.9%提升到46.1%和56.0%，而固定任务RL则停滞在39.6%和50.8%。这些增益也转移到了保留的编码、企业和其他基准测试以及未见过的测试套件上，并且在奖励黑客攻击基准测试上表现出最少的奖励黑客行为。ArtRL将训练数据从固定输入转变为循环中的活跃部分：AI智能体重写训练其他智能体的任务，这是迈向递归自我改进(RSI)的具体一步。"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Beyond the Verdict: Strengthening LLM Code Judges with Specification-Driven Evidence",
+    "authors": "Salma Roshdy Aly, Hussein Assaf, Ziad Kobt",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.21269v1",
+    "source": "arXiv",
+    "abstract": "Reference-free large language model (LLM) judges assess code correctness without execution, test suites, or reference implementations. However, their reliance on interpreting candidate programs makes them susceptible to overlooking subtle functional defects. Inspired by perceptual decision-making and top-down program comprehension, we propose the TopDown method (TDM), a training-free approach that strengthens existing LLM code judges through specification-driven evidence. TDM separates expected program behavior from simulated execution: specification-only agents predict expected outputs for concrete inputs, while code-tracing agents infer the corresponding program outputs without execution. Discrepancies trigger bidirectional feedback, allowing both sides to reassess their outputs without access to the opposing answer. Persistent discrepancies are weighted according to their estimated reliability and incorporated into the judge's original verdict. Preliminary experiments on HumanEvalPack across six programming languages and MBPP+, using two open-weight LLM families, demonstrate improvements in Kendall's $τ$ of 12-19% and 10-23%, respectively, over standalone judging, with statistically significant ranking improvements in 11 of 12 comparisons against standalone judging, self-consistency, and multi-agent judging. Compared with MCTS-Judge, TDM achieves higher pairwise accuracy across all four model-benchmark configurations while consuming approximately one-sixth of its generated tokens. TDM also significantly improves Matthews correlation coefficient for Qwen-7B, with no statistically significant differences for Llama-8B. These findings highlight the potential of feedback-driven evidence refinement for improving execution-free code correctness evaluation. Our replication package is publicly available.",
+    "title_zh": "超越判决：通过规范驱动的证据加强LLM代码评估",
+    "abstract_zh": "无参考的大型语言模型(LLM)评估器在不执行代码、不使用测试套件或参考实现的情况下评估代码正确性。然而，它们依赖于解释候选程序，因此容易忽略细微的功能缺陷。受感知决策和自上而下程序理解的启发，我们提出了TopDown方法(TDM)，这是一种无需训练的方法，通过规范驱动的证据增强现有LLM代码评估器。TDM将预期的程序行为与模拟执行分离：仅基于规范的代理预测具体输入的预期输出，而代码追踪代理在不执行的情况下推断相应的程序输出。差异触发双向反馈，使双方能够在不获取对方答案的情况下重新评估其输出。根据估计的可靠性对持续存在的差异进行加权，并纳入评估器的原始判决。在HumanEvalPack(涵盖六种编程语言)和MBPP+上的初步实验，使用两个开源权重LLM家族，显示与独立评估相比，Kendall's τ分别提高了12-19%和10-23%，在与独立评估、自一致性和多代理评估的12次比较中有11次显示出显著的排名改进。与MCTS-Judge相比，TDM在所有四种模型-基准配置中实现了更高的成对准确率，同时仅消耗其生成标记的约六分之一。TDM还显著提高了Qwen-7B的Matthews相关系数，而对Llama-8B则无显著统计学差异。这些研究结果突显了反馈驱动的证据改进在改进无执行代码正确性评估方面的潜力。我们的复制包已公开提供。"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "KernelFuser: Automating Kernel Fusion with LLM Agents",
+    "authors": "Wenbin Wang, Junqing Zhou, Ethan Che, Jason Ansel, Max Leung, Jia Liu, Menglu Yu",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.21258v1",
+    "source": "arXiv",
+    "abstract": "Kernel fusion merges memory-bound operators into neighboring GEMM and attention kernels so that intermediate tensors stay on chip. These fused kernels are still written by hand for each model and GPU. LLM agents can now write GPU kernels, but handing fusion to them raises two risks. A kernel with correct outputs can still change the parameter updates in training, and a correct kernel can lose to the fastest unfused implementation. We present KernelFuser, which plans fusions on the forward and backward graphs of a PyTorch module and lets LLM agents write the fused kernels. Fixed gates admit a kernel only where it preserves every parameter update and beats the fastest unfused implementation. Before any kernel is written, a cost model predicts whether a fusion pays off by comparing the time of the kernels that it removes with the time that it adds to the GEMM or attention kernel on other models. Several generated kernels raise the training throughput of an industrial ranking model on B200 GPUs by more than 10%. On open-weight LLMs, the gates admit the fused attention kernel in 142 of 216 H200 configurations and agent-written decode steps in 57 of 78 valid A800 configurations.",
+    "title_zh": "KernelFuser：使用大型语言模型代理自动化内核融合",
+    "abstract_zh": "内核融合将内存限制算子合并到相邻的GEMM和注意力内核中，使中间张量保持在芯片上。这些融合内核仍然需要为每个模型和GPU手动编写。现在，大型语言模型代理可以编写GPU内核，但将融合任务交给它们会带来两种风险。一个输出正确的内核仍然可能改变训练中的参数更新，而一个正确的内核可能比最快的未融合实现性能更差。我们提出了KernelFuser，它可以在PyTorch模块的前向和后向图上规划融合，并让大型语言模型代理编写融合内核。固定门只允许在内核保持每个参数更新并且比最快的未融合实现更快的条件下接受内核。在任何内核编写之前，成本模型通过比较它移除的内核时间与它添加到其他模型上的GEMM或注意力内核的时间，来预测融合是否值得。生成的内核将工业排序模型在B200 GPU上的训练吞吐量提高了10%以上。在开源权重的大型语言模型上，门在216个H200配置中接受了142个融合注意力内核，在78个有效的A800配置中接受了57个代理编写的解码步骤。"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "CAGE: Context-Aware Generation of Security Checks for Memory Error Fixing",
+    "authors": "Yunlong Xing, Shiyu Sun, Kun Sun",
+    "publish": "IEEE Transactions on Information Forensics and Security",
+    "url": "https://doi.org/10.1109/tifs.2026.3763705",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "CAGE：用于内存错误修复的上下文感知安全检查生成",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "SAFIR: Static Analysis Feedback for Iterative Code Refactoring with Large Language Models",
+    "authors": "Farida Ahmed Selim, Aya Salama Abdelhady",
+    "publish": "2026 IEEE 8th Novel Intelligent and Leading Emerging Sciences Conference (NILES)",
+    "url": "https://doi.org/10.1109/niles71013.2026.11817695",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "SAFIR：基于大型语言模型的迭代代码重构静态分析反馈",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Multi-Agent-Based Code Generation with Bengali Comments from Bengali Text with Dynamic Judging by LLM",
+    "authors": "Sagarika Ghosh, Sanjoy Pratihar, Sanjay Chatterji",
+    "publish": "ACM Transactions on Asian and Low-Resource Language Information Processing",
+    "url": "https://doi.org/10.1145/3874659",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "基于多代理的代码生成：从孟加拉语文本生成带孟加拉语注释的代码，并通过大语言模型进行动态判断",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Distributed Source Code Security Vulnerability Detection in Wireless Networks Based on a Heuristic Genetic Algorithm",
+    "authors": "Ying Zhou, Lei Zhang, Chenxu Wang, Wen Zhang, Hai Lin",
+    "publish": "2026 7th International Conference on Signal Processing, Pattern Recognition and Computer Science (SPCS)",
+    "url": "https://doi.org/10.1109/spcs71218.2026.11827388",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于启发式遗传算法的无线网络分布式源代码安全漏洞检测",
+    "abstract_zh": "None"
+  }
+]
