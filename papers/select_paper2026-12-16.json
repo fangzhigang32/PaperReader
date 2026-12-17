@@ -1,0 +1,68 @@
+[
+  {
+    "date": "2026-12-16",
+    "title": "FedCodeSec: Federated Fine-Tuning of Small Language Models for Secure Code Generation on Edge Devices",
+    "authors": "Douaa El Achhab, Zakaria Bigane, Marwan Moujane, Meryeme Ayache, Abdellatif Kobbane, Nidal Nasser",
+    "publish": "2026 13th International Conference on Wireless Networks and Mobile Communications (WINCOM)",
+    "url": "https://doi.org/10.1109/wincom71292.2026.11818198",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "FedCodeSec：边缘设备上安全代码生成的联邦小语言模型微调",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Modular Extraction of Lustre Models From C Reactive Programs Using Frama-C",
+    "authors": "Loïc Correnson, Fabien Siron, Christophe Junke",
+    "publish": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+    "url": "https://doi.org/10.1109/tcad.2026.3724470",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "使用Frama-C从C反应式程序中模块化提取Lustre模型",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "RTLGuard: Intent-Driven RTL Vulnerability Detection via LLMs",
+    "authors": "Hao Shen, Mingsong Chen",
+    "publish": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+    "url": "https://doi.org/10.1109/tcad.2026.3724460",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "RTLGuard：基于大语言模型的意图驱动型RTL漏洞检测",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Deep Learning driven Automated Vulnerability Severity Prediction Using BERT and Next-Generation CVSS v4.0 Metrics",
+    "authors": "Birendra Kumar Verma, Shimli Verma",
+    "publish": "2026 4th International Conference on Networks and Cryptology (NETCRYPT)",
+    "url": "https://doi.org/10.1109/netcrypt70801.2026.11822861",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于深度学习的自动化漏洞严重性预测：使用BERT和下一代CVSS v4.0指标",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Verified Numerical Semantics and Code Extraction for Simulink",
+    "authors": "Yuzhen Qi, Shuling Wang, Xiangyu Jin, Xiong Xu, Naijun Zhan",
+    "publish": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+    "url": "https://doi.org/10.1109/tcad.2026.3727374",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "Simulink的验证数值语义与代码提取",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Attention-Driven Malware Detection Using Transformer Encoders for High-Precision Static Analysis",
+    "authors": "Mohammad Ashhar Alam Mir, Sarada Prasad Gochhayat, Aseef Ahmad Bandey, Ummer Iqbal Khan, Anshuman Kalla",
+    "publish": "2026 IEEE Technology &amp; Engineering Management Conference - Asia Pacific (TEMSCON-ASPAC)",
+    "url": "https://doi.org/10.1109/temscon-aspac69489.2026.11832978",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于Transformer编码器的注意力驱动恶意软件检测用于高精度静态分析",
+    "abstract_zh": "None"
+  }
+]
