@@ -1,0 +1,101 @@
+[
+  {
+    "date": "2026-12-17",
+    "title": "Rethinking Juliet: Label Validity, Structural Shortcuts, and Transfer in Learned Vulnerability Detection",
+    "authors": "Kruthik Jadhav, Madhu Sudhan",
+    "publish": "IEEE Access",
+    "url": "https://doi.org/10.1109/access.2026.3764936",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "重新思考朱丽叶：学习型漏洞检测中的标签有效性、结构捷径与迁移",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Automated Vulnerability Detection in DevSecOps: A Comparative Study of Static and Dynamic Analysis Tools",
+    "authors": "Karthikeya Rekulapalli, Sai Rupesh Kagga, Vallikranth Ayyagari, Akhila Akula, Raahul Raj Akula",
+    "publish": "2026 International Conference on Artificial Intelligence and Project Engineering Governance (AIPEG)",
+    "url": "https://doi.org/10.1109/aipeg72053.2026.11824132",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "DevSecOps中的自动化漏洞检测：静态与动态分析工具的比较研究",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "A Matrix-Morphology-Aware Budget-Constrained LLM Generation Framework for GPU SpMV Kernels",
+    "authors": "Ping Zhang, Ruihui Li, Zhuo Tang, Kenli Li, Nan Hu",
+    "publish": "2026 IEEE International Conference on High Performance Computing and Communications (HPCC)",
+    "url": "https://doi.org/10.1109/hpcc71871.2026.00144",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "一种面向GPU稀疏矩阵向量乘法(SpMV)核的矩阵形态感知预算约束大语言模型生成框架",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Port-Semantic-Aware Graph Representation Learning for Component Recognition in Electronic Circuit Netlists",
+    "authors": "Jihong Sun",
+    "publish": "2026 2nd International Conference on Electrical, Control and Artificial Intelligence (ICOECAI)",
+    "url": "https://doi.org/10.1109/icoecai72169.2026.11833835",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "面向电子电路网表中元件识别的端口语义感知图表示学习",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "OptiTrust: Producing Trustworthy High-Performance Code via Source-to-Source Transformations",
+    "authors": "Guillaume Bertholon, Arthur Charguéraud, Thomas Koehler, Begatim Bytyqi, Damien Rouhling",
+    "publish": "ACM Transactions on Programming Languages and Systems",
+    "url": "https://doi.org/10.1145/3873157",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "OptiTrust：通过源到源转换生成可信的高性能代码",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Energy-Aware and Imbalance-Aware AutoML for Parameter-Efficient Defect Detection Using Pre-Trained Code Models",
+    "authors": "B.Ujalesh Subudhi, Santosh Kumar Kar, Bandhan Panda, Brojo Kishore Mishra, Bonomali Khuntia",
+    "publish": "2026 Conference on Intelligent Electronics and Computational System (IECS)",
+    "url": "https://doi.org/10.1109/iecs69817.2026.11824249",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于预训练代码模型的参数高效缺陷检测：能源感知与不平衡感知的AutoML",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Evaluating Control-Flow and Dependency Information for LLM-Based Program Repair",
+    "authors": "Daisuke Kondo, Keisuke Kitamura, Akihito Kohiga, Takahiro Koita",
+    "publish": "2026 IEEE 15th Global Conference on Consumer Electronics (GCCE)",
+    "url": "https://doi.org/10.1109/gcce70022.2026.11819786",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "评估基于大型语言模型的程序修复中的控制流和依赖信息",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "FORGE: A Fabric-Oriented Reviewable Generation Environment for Auditable LLM-Aided SoC Integration",
+    "authors": "Xinyu Liu, Nianxiong Tan",
+    "publish": "2026 IEEE Asia Pacific Conference on Circuits and Systems (APCCAS)",
+    "url": "https://doi.org/10.1109/apccas64421.2026.11831426",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "FORGE：一种面向可审查生成环境的可审核LLM辅助SoC集成",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Context-Based Adversarial Attacks on AI Code Generators: Vulnerability Analysis and Implications",
+    "authors": "Walther A. Del Orbe, John D. Hastings, Varghese Vaidyan",
+    "publish": "2026 Cyber Awareness and Research Symposium (CARS)",
+    "url": "https://doi.org/10.1109/cars70730.2026.11826682",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于上下文的人工智能代码生成器的对抗性攻击：脆弱性分析与影响",
+    "abstract_zh": "None"
+  }
+]
