@@ -1,0 +1,92 @@
+[2026-12-20 00:30:18] 开始执行论文搜索任务
+搜索关键词: code
+搜索日期范围: 2026-12-19
+正在获取论文...
+[ACM] 2026-12-19 | Face Video Super-resolution via Learning Fine 3D-rendered Textures
+[ACM] 2026-12-19 | Interim Abstractions, Interim Manifestations: Scaffolding Generative Theory Work in HCI
+[ACM] 2026-12-19 | GazeCopilot: Evaluating Novel Gaze-Informed Prompting for AI-Supported Code Comprehension and Readability
+[ACM] 2026-12-19 | VISTA: An Agentic Workflow for Formal Verification Environment Synthesis
+[ACM] 2026-12-19 | Scarcity-Aware Knowledge Graph Completion with Selective LLM Refinement and Constrained Decoding
+[ACM] 2026-12-19 | SPCFusion: Semantic-Aware Progressive Contrastive Learning for Task-Driven Infrared and Visible Image Fusion
+[IEEE] 2026-12-19 | Decision letter for "Evidence for Coherent Phase Signal in the Antarctic Echo-Free Zone"
+[ACM] 2026-12-19 | PSYCHE: A Multi-faceted Patient Simulation Framework for Evaluation of Psychiatric Assessment Conversational Agents
+[ACM] 2026-12-19 | CaveAgent: Transforming LLMs into Stateful Runtime Operators
+[ACM] 2026-12-19 | What Context Matters for LLM-Based AR Task Guidance? A Controlled Empirical Study
+[ACM] 2026-12-19 | Deterring AI Assistance When Learning Python: Evidence from an Online Experiment
+[ACM] 2026-12-19 | Il était une fois… a Storytelling Robot that used Generative AI for Engaging Language Practice
+[IEEE] 2026-12-19 | Review for "Evidence for Coherent Phase Signal in the Antarctic Echo-Free Zone"
+[ACM] 2026-12-19 | Reversible Multi-Attribute Face Transformation via Dual-Key Diffusion for Adaptive Systems
+[ACM] 2026-12-19 | Beyond the Self-Contained Vehicle: Autonomous Driving as a Cyber-Physical System-of-Systems
+[ACM] 2026-12-19 | Large Language Models in the Classroom: A Friend Today, a Foe Tomorrow?
+[ACM] 2026-12-19 | Cyber-Physical AI: Unifying Cyber-Physical Systems and Physical Artificial Intelligence
+[IEEE] 2026-12-19 | Decision letter for "Evidence for Coherent Phase Signal in the Antarctic Echo-Free Zone"
+[ACM] 2026-12-19 | Motor Profiling in Accessible Digital Musical Instrument Design for people with Severe Cerebral Palsy: An Observational Assessment Procedure and a Three-Case Pilot
+[ACM] 2026-12-19 | Evaluating Generation-Stage Robustness of Retrieval-Augmented Generation under Adversarial Evidence in the Health Domain
+[ACM] 2026-12-19 | LLMVulFinder: Letting Large Language Models Tell All
+[ACM] 2026-12-19 | Co-Optimizing Logic and Memory Dies for Low-Carbon 3D DNN Acceleration
+[ACM] 2026-12-19 | GSVC: Efficient Video Representation and Compression Through 2D Gaussian Splatting
+[ACM] 2026-12-19 | Understanding and Boosting Large Language Models for Quantum SDK Version Migration
+[ACM] 2026-12-19 | Signs of the Past, Patterns of the Present: On the Automatic Classification of Old Babylonian Cuneiform Signs
+[ACM] 2026-12-19 | Collaborative Prediction and Diversity Based Offspring Generation for Dynamic Multi-Objective Optimization
+[ACM] 2026-12-19 | Sustainability in Agile Software Development: A Systematic Literature Review
+[IEEE] 2026-12-19 | Review for "Evidence for Coherent Phase Signal in the Antarctic Echo-Free Zone"
+[ACM] 2026-12-19 | Introduction to the Embodied Artificial Intelligence in Cyber-Physical Systems: Algorithms, Computing Systems, Applications, and Trustworthiness
+[IEEE] 2026-12-19 | Review for "Evidence for Coherent Phase Signal in the Antarctic Echo-Free Zone"
+[ACM] 2026-12-19 | Event-Centric Knowledge Graphs for Culturally-Aware Cross-Lingual Story Generation
+[ACM] 2026-12-19 | Decolonising Australian Computing Education: A Critical Political Economy Framework for Neoliberal Resistance and Indigenous Self-Determination
+[ACM] 2026-12-19 | Enhancing Agile Retrospectives: Extended Insights on Practices, Reflection Quality, and Team Experiences
+[ACM] 2026-12-19 | <scp>Hapler</scp>
+                    : Converting OpenHarmony Ark Bytecode to ArkIR for Static Analysis
+[ACM] 2026-12-19 | Gotta catch ’em all! Discovering Optimal Building Blocks for Arithmetic on FPGAs via QBF Solving
+[IEEE] 2026-12-19 | Author response for "Evidence for Coherent Phase Signal in the Antarctic Echo-Free Zone"
+[ACM] 2026-12-19 | Breaking Changes in Software Ecosystems: A Systematic Literature Review
+[ACM] 2026-12-19 | Can Quantum Optimisation Be Used to Mitigate the Duck Curve?
+[ACM] 2026-12-19 | StackRanker: Leveraging LoRA-Tuned Embeddings, Contextual Features, and Generative AI for Stack Overflow Question Difficulty Estimation
+[IEEE] 2026-12-19 | Review for "Evidence for Coherent Phase Signal in the Antarctic Echo-Free Zone"
+共写入 40 条记录，保存到 papers/paper2026-12-19.json。
+论文获取成功，文件路径: papers/paper2026-12-19.json
+正在筛选、翻译并发送邮件...
+[NO] 1/40 | Face Video Super-resolution via Learning Fine 3D-rendered Textures
+[NO] 2/40 | Interim Abstractions, Interim Manifestations: Scaffolding Generative Theory Work in HCI
+[NO] 3/40 | GazeCopilot: Evaluating Novel Gaze-Informed Prompting for AI-Supported Code Comprehension and Readability
+[NO] 4/40 | VISTA: An Agentic Workflow for Formal Verification Environment Synthesis
+[NO] 5/40 | Scarcity-Aware Knowledge Graph Completion with Selective LLM Refinement and Constrained Decoding
+[NO] 6/40 | SPCFusion: Semantic-Aware Progressive Contrastive Learning for Task-Driven Infrared and Visible Image Fusion
+[NO] 7/40 | Decision letter for "Evidence for Coherent Phase Signal in the Antarctic Echo-Free Zone"
+[NO] 8/40 | PSYCHE: A Multi-faceted Patient Simulation Framework for Evaluation of Psychiatric Assessment Conversational Agents
+[NO] 9/40 | CaveAgent: Transforming LLMs into Stateful Runtime Operators
+[NO] 10/40 | What Context Matters for LLM-Based AR Task Guidance? A Controlled Empirical Study
+[NO] 11/40 | Deterring AI Assistance When Learning Python: Evidence from an Online Experiment
+[NO] 12/40 | Il était une fois… a Storytelling Robot that used Generative AI for Engaging Language Practice
+[NO] 13/40 | Review for "Evidence for Coherent Phase Signal in the Antarctic Echo-Free Zone"
+[NO] 14/40 | Reversible Multi-Attribute Face Transformation via Dual-Key Diffusion for Adaptive Systems
+[NO] 15/40 | Beyond the Self-Contained Vehicle: Autonomous Driving as a Cyber-Physical System-of-Systems
+[NO] 16/40 | Large Language Models in the Classroom: A Friend Today, a Foe Tomorrow?
+[NO] 17/40 | Cyber-Physical AI: Unifying Cyber-Physical Systems and Physical Artificial Intelligence
+[NO] 18/40 | Decision letter for "Evidence for Coherent Phase Signal in the Antarctic Echo-Free Zone"
+[NO] 19/40 | Motor Profiling in Accessible Digital Musical Instrument Design for people with Severe Cerebral Palsy: An Observational Assessment Procedure and a Three-Case Pilot
+[NO] 20/40 | Evaluating Generation-Stage Robustness of Retrieval-Augmented Generation under Adversarial Evidence in the Health Domain
+[NO] 21/40 | LLMVulFinder: Letting Large Language Models Tell All
+[NO] 22/40 | Co-Optimizing Logic and Memory Dies for Low-Carbon 3D DNN Acceleration
+[NO] 23/40 | GSVC: Efficient Video Representation and Compression Through 2D Gaussian Splatting
+[NO] 24/40 | Understanding and Boosting Large Language Models for Quantum SDK Version Migration
+[NO] 25/40 | Signs of the Past, Patterns of the Present: On the Automatic Classification of Old Babylonian Cuneiform Signs
+[NO] 26/40 | Collaborative Prediction and Diversity Based Offspring Generation for Dynamic Multi-Objective Optimization
+[NO] 27/40 | Sustainability in Agile Software Development: A Systematic Literature Review
+[NO] 28/40 | Review for "Evidence for Coherent Phase Signal in the Antarctic Echo-Free Zone"
+[NO] 29/40 | Introduction to the Embodied Artificial Intelligence in Cyber-Physical Systems: Algorithms, Computing Systems, Applications, and Trustworthiness
+[NO] 30/40 | Review for "Evidence for Coherent Phase Signal in the Antarctic Echo-Free Zone"
+[NO] 31/40 | Event-Centric Knowledge Graphs for Culturally-Aware Cross-Lingual Story Generation
+[NO] 32/40 | Decolonising Australian Computing Education: A Critical Political Economy Framework for Neoliberal Resistance and Indigenous Self-Determination
+[NO] 33/40 | Enhancing Agile Retrospectives: Extended Insights on Practices, Reflection Quality, and Team Experiences
+[YES] 34/40 | <scp>Hapler</scp>
+                    : Converting OpenHarmony Ark Bytecode to ArkIR for Static Analysis
+[NO] 35/40 | Gotta catch ’em all! Discovering Optimal Building Blocks for Arithmetic on FPGAs via QBF Solving
+[NO] 36/40 | Author response for "Evidence for Coherent Phase Signal in the Antarctic Echo-Free Zone"
+[NO] 37/40 | Breaking Changes in Software Ecosystems: A Systematic Literature Review
+[NO] 38/40 | Can Quantum Optimisation Be Used to Mitigate the Duck Curve?
+[NO] 39/40 | StackRanker: Leveraging LoRA-Tuned Embeddings, Contextual Features, and Generative AI for Stack Overflow Question Difficulty Estimation
+[NO] 40/40 | Review for "Evidence for Coherent Phase Signal in the Antarctic Echo-Free Zone"
+筛选完成：共 40 篇；Yes = 1 篇；已保存到 papers/select_paper2026-12-19.json。
+邮件发送成功！
+[2026-12-20 00:33:21] 任务执行成功！

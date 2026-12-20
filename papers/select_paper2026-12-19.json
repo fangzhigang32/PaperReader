@@ -1,0 +1,13 @@
+[
+  {
+    "date": "2026-12-19",
+    "title": "<scp>Hapler</scp>\n                    : Converting OpenHarmony Ark Bytecode to ArkIR for Static Analysis",
+    "authors": "Yuhui Zeng, Mingyi Zhou, Daihang Chen, Xin He, Jordan Samhi, Jacques Klein, Li Li",
+    "publish": "ACM Transactions on Software Engineering and Methodology",
+    "url": "https://doi.org/10.1145/3874872",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "<scp>Hapler</scp>：将OpenHarmony Ark字节码转换为ArkIR以进行静态分析",
+    "abstract_zh": "None"
+  }
+]

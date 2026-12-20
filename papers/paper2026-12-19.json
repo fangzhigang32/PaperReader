@@ -1,0 +1,362 @@
+[
+  {
+    "date": "2026-12-19",
+    "title": "Face Video Super-resolution via Learning Fine 3D-rendered Textures",
+    "authors": "Yang Zhang, Jun Li, Dingyi Li, Hongjin Ren",
+    "publish": "ACM Transactions on Multimedia Computing, Communications, and Applications",
+    "url": "https://doi.org/10.1145/3874853",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Interim Abstractions, Interim Manifestations: Scaffolding Generative Theory Work in HCI",
+    "authors": "Susanne Bødker, Henrik Korsgaard, Ida Larsen-Ledet, Marcel Borowski, Peter Lyle, Eve Hoggan",
+    "publish": "ACM Transactions on Computer-Human Interaction",
+    "url": "https://doi.org/10.1145/3874684",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "GazeCopilot: Evaluating Novel Gaze-Informed Prompting for AI-Supported Code Comprehension and Readability",
+    "authors": "Yasmine Elfares, Gül Çalikli, Mohamed Khamis",
+    "publish": "ACM Transactions on Software Engineering and Methodology",
+    "url": "https://doi.org/10.1145/3875016",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "VISTA: An Agentic Workflow for Formal Verification Environment Synthesis",
+    "authors": "Subhajit Paul, Debleena Das, Ansuman Banerjee, Sumana Ghosh, Sudhakar Surendran, Raj Kumar Gajavelly",
+    "publish": "ACM Journal on Emerging Technologies in Computing Systems",
+    "url": "https://doi.org/10.1145/3875019",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Scarcity-Aware Knowledge Graph Completion with Selective LLM Refinement and Constrained Decoding",
+    "authors": "Kang Tang, Shasha LI, Jintao Tang, Haoran Yin, Puzhen Su, Ting Wang",
+    "publish": "ACM Transactions on Knowledge Discovery from Data",
+    "url": "https://doi.org/10.1145/3874689",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "SPCFusion: Semantic-Aware Progressive Contrastive Learning for Task-Driven Infrared and Visible Image Fusion",
+    "authors": "Keying Du, Dan Wang, Yafei Zhang, Huafeng Li, Xiaosong Li, Minghong Xie, Hongbin Wang",
+    "publish": "ACM Transactions on Multimedia Computing, Communications, and Applications",
+    "url": "https://doi.org/10.1145/3874868",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Decision letter for \"Evidence for Coherent Phase Signal in the Antarctic Echo-Free Zone\"",
+    "authors": "N/A",
+    "publish": "N/A",
+    "url": "https://doi.org/10.1109/tgrs.2026.3764401/v2/decision1",
+    "source": "IEEE",
+    "abstract": ""
+  },
+  {
+    "date": "2026-12-19",
+    "title": "PSYCHE: A Multi-faceted Patient Simulation Framework for Evaluation of Psychiatric Assessment Conversational Agents",
+    "authors": "Jingoo Lee, Kyungho Lim, Young-Chul Jung, Byung-Hoon Kim",
+    "publish": "ACM Transactions on Computing for Healthcare",
+    "url": "https://doi.org/10.1145/3873144",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "CaveAgent: Transforming LLMs into Stateful Runtime Operators",
+    "authors": "Maohao Ran, Zhenglin Wan, Cooper Lin, Yanting Zhang, Hongyu Xin, Hongwei Fan, Yibo Xu, Beier Luo, Chendong Ma, Yusen Huang, Dailing Jiang, Wangbo Zhao, Lang Feng, Fuchao Yang, Jianbo Deng, Sirui Han, Yang You, Bo An, Yike Guo, Jun Song",
+    "publish": "ACM Transactions on Intelligent Systems and Technology",
+    "url": "https://doi.org/10.1145/3872974",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "What Context Matters for LLM-Based AR Task Guidance? A Controlled Empirical Study",
+    "authors": "Mahya Qorbani, Kamran Paynabar, Mohsen Moghaddam",
+    "publish": "ACM Transactions on Interactive Intelligent Systems",
+    "url": "https://doi.org/10.1145/3875428",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Deterring AI Assistance When Learning Python: Evidence from an Online Experiment",
+    "authors": "Alex Knorre, Trey Mullen, George Mohler",
+    "publish": "ACM Transactions on Computing Education",
+    "url": "https://doi.org/10.1145/3875574",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Il était une fois… a Storytelling Robot that used Generative AI for Engaging Language Practice",
+    "authors": "Eva Verhelst, Ruben Janssens, Vanessa De Wilde, Tony Belpaeme",
+    "publish": "ACM Transactions on Interactive Intelligent Systems",
+    "url": "https://doi.org/10.1145/3874848",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Review for \"Evidence for Coherent Phase Signal in the Antarctic Echo-Free Zone\"",
+    "authors": "N/A",
+    "publish": "N/A",
+    "url": "https://doi.org/10.1109/tgrs.2026.3764401/v2/review1",
+    "source": "IEEE",
+    "abstract": ""
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Reversible Multi-Attribute Face Transformation via Dual-Key Diffusion for Adaptive Systems",
+    "authors": "Yang Zhang, Wenyuan Yang, Yuesheng Zhu",
+    "publish": "ACM Transactions on Autonomous and Adaptive Systems",
+    "url": "https://doi.org/10.1145/3864442",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Beyond the Self-Contained Vehicle: Autonomous Driving as a Cyber-Physical System-of-Systems",
+    "authors": "Qian Xu, Qun Song, Kui Wu, Wei Zhao, Jianping Wang",
+    "publish": "ACM Transactions on Cyber-Physical Systems",
+    "url": "https://doi.org/10.1145/3875430",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Large Language Models in the Classroom: A Friend Today, a Foe Tomorrow?",
+    "authors": "Ronyt Gomez, Avshalom Elmalech, Chen Hajaj",
+    "publish": "ACM Transactions on Computing Education",
+    "url": "https://doi.org/10.1145/3875560",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Cyber-Physical AI: Unifying Cyber-Physical Systems and Physical Artificial Intelligence",
+    "authors": "Sanghoon Lee, Guoliang Xing, Xue Liu, Karl H. Johansson, Kyung-Joon Park",
+    "publish": "ACM Transactions on Cyber-Physical Systems",
+    "url": "https://doi.org/10.1145/3874839",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Decision letter for \"Evidence for Coherent Phase Signal in the Antarctic Echo-Free Zone\"",
+    "authors": "N/A",
+    "publish": "N/A",
+    "url": "https://doi.org/10.1109/tgrs.2026.3764401/v1/decision1",
+    "source": "IEEE",
+    "abstract": ""
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Motor Profiling in Accessible Digital Musical Instrument Design for people with Severe Cerebral Palsy: An Observational Assessment Procedure and a Three-Case Pilot",
+    "authors": "Bruno Afonso, Joaquim Alvarelhão, José Alberto Gomes, Sandra Oliveira, Marta Samúdio",
+    "publish": "ACM Transactions on Accessible Computing",
+    "url": "https://doi.org/10.1145/3874870",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Evaluating Generation-Stage Robustness of Retrieval-Augmented Generation under Adversarial Evidence in the Health Domain",
+    "authors": "Shakiba Amirshahi, Amin Bigdeli, Charles L. A. Clarke, Amira Ghenai",
+    "publish": "ACM Transactions on Intelligent Systems and Technology",
+    "url": "https://doi.org/10.1145/3875561",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "LLMVulFinder: Letting Large Language Models Tell All",
+    "authors": "Wang Yan, Fu Dehang, Zheng Yanan, Nguyen Tien, Ding Ling, Yadavally Aashish, Wang Shaohua",
+    "publish": "ACM Transactions on Software Engineering and Methodology",
+    "url": "https://doi.org/10.1145/3872815",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Co-Optimizing Logic and Memory Dies for Low-Carbon 3D DNN Acceleration",
+    "authors": "Aikaterini Maria Panteleaki, Georgios Zervakis, Hussam Amrouch, Iraklis Anagnostopoulos",
+    "publish": "ACM Journal on Emerging Technologies in Computing Systems",
+    "url": "https://doi.org/10.1145/3875020",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "GSVC: Efficient Video Representation and Compression Through 2D Gaussian Splatting",
+    "authors": "Longan Wang, Yuang Shi, Wei Tsang Ooi",
+    "publish": "ACM Transactions on Multimedia Computing, Communications, and Applications",
+    "url": "https://doi.org/10.1145/3875018",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Understanding and Boosting Large Language Models for Quantum SDK Version Migration",
+    "authors": "Ming Zhong, Zhemin Zhang, Zherui Jerry Wang, Xiangyu Ren, Jinglei Cheng, Tsung-Yi Ho, Shaohua Li, Zhiding Liang",
+    "publish": "ACM Transactions on Software Engineering and Methodology",
+    "url": "https://doi.org/10.1145/3875023",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Signs of the Past, Patterns of the Present: On the Automatic Classification of Old Babylonian Cuneiform Signs",
+    "authors": "Eli Verwimp, Gustav Ryberg Smidt, Hendrik Hameeuw, Katrien De Graef",
+    "publish": "Journal on Computing and Cultural Heritage",
+    "url": "https://doi.org/10.1145/3875010",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Collaborative Prediction and Diversity Based Offspring Generation for Dynamic Multi-Objective Optimization",
+    "authors": "Yanting Yang, Zixiang Di, Xiaofen Lu, Hong Qian, Bingdong Li, Ke Tang, Aimin Zhou",
+    "publish": "ACM Transactions on Evolutionary Learning and Optimization",
+    "url": "https://doi.org/10.1145/3874188",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Sustainability in Agile Software Development: A Systematic Literature Review",
+    "authors": "Leticia Duboc, Ian Brooks, Jair Ventura, Stefanie Betz, Ruzanna Chitchyan, Dominic Lammert, Shola Oyedeji, Birgit Penzenstadler, Jari Porras, Norbert Seyff, Hatef Shamshiri, Walter F. Uys, Colin C. Venter",
+    "publish": "ACM Transactions on Software Engineering and Methodology",
+    "url": "https://doi.org/10.1145/3872268",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Review for \"Evidence for Coherent Phase Signal in the Antarctic Echo-Free Zone\"",
+    "authors": "N/A",
+    "publish": "N/A",
+    "url": "https://doi.org/10.1109/tgrs.2026.3764401/v1/review2",
+    "source": "IEEE",
+    "abstract": ""
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Introduction to the Embodied Artificial Intelligence in Cyber-Physical Systems: Algorithms, Computing Systems, Applications, and Trustworthiness",
+    "authors": "Shaoshan Liu, Vijay Janapa Reddi, Xue Liu, Arijit Raychowdhury, Jean-Luc Gaudiot",
+    "publish": "ACM Transactions on Cyber-Physical Systems",
+    "url": "https://doi.org/10.1145/3874845",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Review for \"Evidence for Coherent Phase Signal in the Antarctic Echo-Free Zone\"",
+    "authors": "N/A",
+    "publish": "N/A",
+    "url": "https://doi.org/10.1109/tgrs.2026.3764401/v1/review1",
+    "source": "IEEE",
+    "abstract": ""
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Event-Centric Knowledge Graphs for Culturally-Aware Cross-Lingual Story Generation",
+    "authors": "Chaitanya Kirti, Ashish Anand, Prithwijit Guha",
+    "publish": "ACM Transactions on Intelligent Systems and Technology",
+    "url": "https://doi.org/10.1145/3875427",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Decolonising Australian Computing Education: A Critical Political Economy Framework for Neoliberal Resistance and Indigenous Self-Determination",
+    "authors": "Jianhua Li, Yin Paradies, Gang Li, Xiao Liu, Robin Doss",
+    "publish": "ACM Transactions on Computing Education",
+    "url": "https://doi.org/10.1145/3873958",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Enhancing Agile Retrospectives: Extended Insights on Practices, Reflection Quality, and Team Experiences",
+    "authors": "Ahsun Tariq, Christopher Hundhausen, Phillip Conrad, Andrew Yu",
+    "publish": "ACM Transactions on Computing Education",
+    "url": "https://doi.org/10.1145/3875484",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "<scp>Hapler</scp>\n                    : Converting OpenHarmony Ark Bytecode to ArkIR for Static Analysis",
+    "authors": "Yuhui Zeng, Mingyi Zhou, Daihang Chen, Xin He, Jordan Samhi, Jacques Klein, Li Li",
+    "publish": "ACM Transactions on Software Engineering and Methodology",
+    "url": "https://doi.org/10.1145/3874872",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Gotta catch ’em all! Discovering Optimal Building Blocks for Arithmetic on FPGAs via QBF Solving",
+    "authors": "Nicolai Fiege, Andreas Böttcher, Martin Kumm, Peter Zipf",
+    "publish": "ACM Transactions on Reconfigurable Technology and Systems",
+    "url": "https://doi.org/10.1145/3873112",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Author response for \"Evidence for Coherent Phase Signal in the Antarctic Echo-Free Zone\"",
+    "authors": "Hannes M. Stählin, Dustin M. Schroeder, Matthew R. Siegfried",
+    "publish": "N/A",
+    "url": "https://doi.org/10.1109/tgrs.2026.3764401/v2/response1",
+    "source": "IEEE",
+    "abstract": ""
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Breaking Changes in Software Ecosystems: A Systematic Literature Review",
+    "authors": "Juntao Chen, Tingting Bi, Yanlin Wang, Patanamon Thongtanunam",
+    "publish": "ACM Transactions on Software Engineering and Methodology",
+    "url": "https://doi.org/10.1145/3875024",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Can Quantum Optimisation Be Used to Mitigate the Duck Curve?",
+    "authors": "Charith Jayasekara, Aamir Cheema",
+    "publish": "ACM Transactions on Quantum Computing",
+    "url": "https://doi.org/10.1145/3875578",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "StackRanker: Leveraging LoRA-Tuned Embeddings, Contextual Features, and Generative AI for Stack Overflow Question Difficulty Estimation",
+    "authors": "Aman Swaraj, Sandeep Kumar",
+    "publish": "ACM Transactions on Software Engineering and Methodology",
+    "url": "https://doi.org/10.1145/3875012",
+    "source": "ACM",
+    "abstract": "None"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Review for \"Evidence for Coherent Phase Signal in the Antarctic Echo-Free Zone\"",
+    "authors": "N/A",
+    "publish": "N/A",
+    "url": "https://doi.org/10.1109/tgrs.2026.3764401/v2/review2",
+    "source": "IEEE",
+    "abstract": ""
+  }
+]
