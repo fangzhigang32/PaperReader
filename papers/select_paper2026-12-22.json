@@ -1,0 +1,101 @@
+[
+  {
+    "date": "2026-12-22",
+    "title": "Intelligent Transformation of an Online Programming Judge System Based on Large Language Models (SYZOJ)",
+    "authors": "Yueheng Hou",
+    "publish": "Companion of the 2026 ACM International Joint Conference on Pervasive and Ubiquitous Computing",
+    "url": "https://doi.org/10.1145/3798063.3837841",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "基于大型语言模型的在线编程评测系统智能转型研究（SYZOJ）",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "FluxBench: Benchmarking AI Agents in End-to-End EDA Workflows",
+    "authors": "Jinyuan Deng, Zhengrui Chen, Xufeng Wei, Tianyu Xing, Chenyi Wen, Cheng Zhuo",
+    "publish": "ACM Transactions on Design Automation of Electronic Systems",
+    "url": "https://doi.org/10.1145/3874844",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "FluxBench：端到端EDA工作流中AI代理的基准测试",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "What Feedback Actually Helps Function-Level LLM Repair?",
+    "authors": "Wenbo Gao",
+    "publish": "2026 8th International Conference on Frontier Technologies of Information and Computer (ICFTIC)",
+    "url": "https://doi.org/10.1109/icftic72439.2026.11829984",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "什么样的反馈实际上有助于函数级大语言模型修复？",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "A Leak-Free Dual-Stream Graph and Sequence Fusion Framework for Smart Contract Vulnerability Detection",
+    "authors": "Ibrahim Tanvir, Khan Md. Sadbin Rifat, Md Mamun-Or-Rashid",
+    "publish": "2026 IEEE 3rd International Conference on Computing, Applications and Systems (COMPAS)",
+    "url": "https://doi.org/10.1109/compas72317.2026.11834335",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "一种用于智能合约漏洞检测的无泄漏双流图与序列融合框架",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "End-to-End Generation of Resource-Controllable RNN Accelerators via Functional HLS",
+    "authors": "Shakiba Bolbolian Khah, Paul Teng, Christophe Dubach",
+    "publish": "ACM Transactions on Architecture and Code Optimization",
+    "url": "https://doi.org/10.1145/3875025",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "通过功能HLS实现资源可控RNN加速器的端到端生成",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "LLM-AFTQ: An LLM-Assisted Framework for Evaluating Test Quality of Code Generation Benchmarks",
+    "authors": "Zikai Li, Haihua Gao, Cunqing Ma",
+    "publish": "2026 IEEE 38th International Conference on Tools with Artificial Intelligence (ICTAI)",
+    "url": "https://doi.org/10.1109/ictai70596.2026.00096",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "LLM-AFTQ：一种用于评估代码生成基准测试质量的LLM辅助框架",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Co-Evolving Policy and Reward for Code Generation: A Mechanistic Study of Single-Adapter Drift",
+    "authors": "Amarsaikhan Batjargal, Noriko Tomuro",
+    "publish": "2026 IEEE 38th International Conference on Tools with Artificial Intelligence (ICTAI)",
+    "url": "https://doi.org/10.1109/ictai70596.2026.00158",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "代码生成的协同进化的策略与奖励：单适配器漂移的机制研究",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "FortRAG: Hybrid Retrieval and Compiler-Guided Repair for Fortran Code Generation",
+    "authors": "Ke Liu, Haotian Mo, Gencheng Liu, Yigui Feng",
+    "publish": "2026 8th International Conference on Frontier Technologies of Information and Computer (ICFTIC)",
+    "url": "https://doi.org/10.1109/icftic72439.2026.11830014",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "FortRAG：用于Fortran代码生成的混合检索与编译器引导修复",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "How Strong Are the Reference Testbenches of VerilogEval v2 and RTLLM v2.0? A Mutation-Based Audit",
+    "authors": "Kumarasenthil Muthuvel, Pinakee Prasad Dhal, Rekha Gajendran, Jawaharbabu Jeyaraman, Shanmugapriyaa Damodaran, Debasish Paul",
+    "publish": "2026 IEEE East-West Design &amp; Test Symposium (EWDTS)",
+    "url": "https://doi.org/10.1109/ewdts71574.2026.11845199",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "VerilogEval v2 和 RTLLM v2.0 的参考测试基准有多强？基于变异的审计",
+    "abstract_zh": "None"
+  }
+]
