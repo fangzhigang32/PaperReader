@@ -1,0 +1,13 @@
+[
+  {
+    "date": "2026-12-23",
+    "title": "Practical Correctness and Equivalence Checking for MLIR",
+    "authors": "Emily Tucker, Louis-Noël Pouchet, Erika Hunhoff, Stephen Neuendorffer, Erwei Wang",
+    "publish": "Proceedings of the 2026 International Conference on Parallel Architectures and Compilation Techniques",
+    "url": "https://doi.org/10.1145/3838684.3846878",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "MLIR的实用正确性和等价性检查",
+    "abstract_zh": "None"
+  }
+]
