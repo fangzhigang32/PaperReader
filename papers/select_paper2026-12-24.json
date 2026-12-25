@@ -1,0 +1,46 @@
+[
+  {
+    "date": "2026-12-24",
+    "title": "From Netlist to Schematic: A CDK with AI Reasoning and AI-Native Tools",
+    "authors": "Nova-Silicon Team",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.40264v1",
+    "source": "arXiv",
+    "abstract": "A netlist specifies which terminals connect, but leaves the drawing to the engineer. GUARD is a circuit design kit (CDK) [1] that turns analog netlists into verified schematics. A deterministic engine places devices, routes wires, and reconstructs connectivity from the drawing. When several layouts are plausible, a foundation model acts as a policy over a constrained set of structural choices. The engine redraws the circuit and checks the result against the input netlist and the verified draft. GUARD passed connectivity and geometry checks on all 152 circuits. On the 85 circuits where both GUARD and Weave passed and drew all eligible connections explicitly, GUARD produced 80.7% fewer crossings and 77.8% fewer bends in total. GPT-6.2-Sol passed on 89.5% of circuits when drawing directly. With deterministic routing, all three models tested in both modes exceeded 91%. On 113 circuits with unresolved choices, the gate prevented 26 regressions and yielded improvements on 23 circuits with GPT-6.3-Astra. GUARD exports interactive SVG and generates editable OpenAccess schematics in Cadence Virtuoso via SKILL given the target PDK symbols.",
+    "title_zh": "从网表到原理图：一个具有AI推理和AI原生工具的CDK",
+    "abstract_zh": "网表指定了哪些终端连接，但将绘图留给工程师。GUARD是一个电路设计工具包(CDK)[1]，它将模拟网表转换为经过验证的电路图。确定性引擎放置器件、布线并从图中重建连接性。当有多种可能的布局时，基础模型充当受限制的结构选择集上的策略。引擎重新绘制电路并对照输入网表和验证草案检查结果。GUARD在所有152个电路上通过了连接性和几何检查。在85个GUARD和Weave都通过并明确绘制了所有符合条件的连接的电路上，GUARD总共减少了80.7%的交叉和77.8%的弯曲。GPT-6.2-Sol在直接绘图时通过了89.5%的电路。使用确定性布线，所有两种模式下测试的三个模型都超过了91%。在113个存在未解决选择的电路上，门防止了26次回归，并在使用GPT-6.3-Astra的23个电路上取得了改进。GUARD导出交互式SVG，并通过SKILL在Cadence Virtuoso中生成可编辑的OpenAccess电路图，给定目标PDK符号。"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Let Agents Fix It: Autonomous Safety Repair for Fine-Tuned LLMs",
+    "authors": "Xiangtao Meng, Kangzheng Lou, Yujie Zhang, Wenyu Chen, Li Wang, Zheng Li, Shanqing Guo",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.40244v1",
+    "source": "arXiv",
+    "abstract": "Fine-tuning large language models (LLMs) on entirely benign data can inadvertently compromise their safety alignment. Existing post-hoc repair methods typically rely on human-designed diagnostic and weight-editing strategies. We investigate whether an LLM agent can autonomously repair safety regressions while preserving the task gains from the same fine-tuning run. To this end, we propose Hypothesis-Guided Autonomous Safety Repair, a framework in which the agent continually tests and revises mechanistic hypotheses to guide its search for selective weight edits. The agent prioritizes experiments that distinguish competing hypotheses and uses controlled interventions to identify edits that restore safety with minimal interference with task performance. After each edit, discrepancies between predicted and observed behavior guide the agent in refining the edit, revising its hypotheses, or exploring alternative mechanisms. We evaluate our framework on eight model-task pairs exhibiting safety degradation across three target LLMs and three downstream tasks. With either GPT or DeepSeek as the editor, our framework reduces the unsafe response rate on every pair while retaining over 98% of the task gains on average. With GPT, it reduces the mean unsafe response rate on HEx-PHI from 9.85% to 1.63% and outperforms all evaluated baselines in both safety and task-gain retention.",
+    "title_zh": "让代理解决它：针对微调大语言模型的自主安全修复",
+    "abstract_zh": "在完全良性的数据上对大型语言模型(LLMs)进行微调可能会无意中损害其安全对齐。现有的事后修复方法通常依赖于人类设计的诊断和权重编辑策略。我们研究一个LLM代理是否能够在修复安全退化的同时，保留来自同一微调运行的任务收益。为此，我们提出了假设引导的自主安全修复框架，在该框架中，代理持续测试和修订机制假设，以指导其选择性权重编辑的搜索。代理优先考虑能够区分竞争性假设的实验，并使用受控干预来识别那些能在最小程度干扰任务性能的情况下恢复安全的编辑。每次编辑后，预测行为与观察行为之间的差异会指导代理完善编辑、修订其假设或探索替代机制。我们在三个目标LLMs和三个下游任务中表现出安全退化的八个模型-任务对上评估了我们的框架。无论是使用GPT还是DeepSeek作为编辑器，我们的框架在每个模型-任务对上都降低了不安全响应率，同时平均保留了超过98%的任务收益。使用GPT时，它将HEx-PHI上的平均不安全响应率从9.85%降低到1.63%，并在安全性和任务收益保留方面优于所有评估的基线方法。"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "CSEC: A Scalable Collaborative Platform for Secure Coding",
+    "authors": "Julio Galvan, Yanyan Li, Jiawei Yuan",
+    "publish": "Proceedings of the 27th Annual ACM Conference on Cybersecurity and Information Technology Education",
+    "url": "https://doi.org/10.1145/3857770.3858297",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "CSEC：一个可扩展的安全编程协作平台",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "AICodeGrader: A Rubric-based Automated Programming Assessment System Using a Small On-Premise Language Model",
+    "authors": "Sarada Navya Sri Swarna, Wenjia Li, Himani Parikh, Kashyap Shukla",
+    "publish": "Proceedings of the 27th Annual ACM Conference on Cybersecurity and Information Technology Education",
+    "url": "https://doi.org/10.1145/3857770.3858296",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "AICodeGrader：基于评分标准的自动化编程评估系统，使用小型本地语言模型",
+    "abstract_zh": "None"
+  }
+]
