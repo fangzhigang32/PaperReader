@@ -1,0 +1,68 @@
+[
+  {
+    "date": "2026-12-25",
+    "title": "VulnPrism: Explainable Multi-Agent Vulnerability Detection via Multi-View Security Analysis",
+    "authors": "Phan Thai Hung, Luu Hong Phuc, Nghi Hoang Khoa, Phan The Duy",
+    "publish": "2026 IEEE 32nd International Conference on Parallel and Distributed Systems (ICPADS)",
+    "url": "https://doi.org/10.1109/icpads70961.2026.00181",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "VulnPrism: 通过多视图安全分析的可解释多代理漏洞检测",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Small Language Models for Smart Contract Vulnerability Detection: A Fine-Grained Analysis on Capabilities, Localization, and Failure Modes",
+    "authors": "Doan Minh Trung, Hoang Cao Phong, Luc Vinh Kiet, Ho Minh Tri, Nguyen Nhat Dong, Phan The Duy, Tu-Anh Nguyen-Hoang, Van-Hau Pham",
+    "publish": "2026 IEEE 32nd International Conference on Parallel and Distributed Systems (ICPADS)",
+    "url": "https://doi.org/10.1109/icpads70961.2026.00182",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "小型语言模型在智能合约漏洞检测中的应用：能力、定位与失效模式的细粒度分析",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "SAGE-CH: A Read-Only Knowledge-Graph Framework for Cyber Hygiene Assessment, Vulnerability Correlation, and AI-Assisted Remediation",
+    "authors": "Vitaly Andrejeus, Erdogan Dogdu, Roya Choupani",
+    "publish": "IEEE Access",
+    "url": "https://doi.org/10.1109/access.2026.3768189",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "SAGE-CH：一种用于网络安全评估、漏洞关联分析和AI辅助修复的只读知识图谱框架",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Understanding Large Language Model Performance in Vulnerability Detection: A Systematic Analysis",
+    "authors": "Trong-Nghia To, Mai Ngoc Phuong Trinh, Pham Do Thanh, Thieu Minh Vien, Van-Hau Pham, Phan The Duy",
+    "publish": "2026 IEEE 32nd International Conference on Parallel and Distributed Systems (ICPADS)",
+    "url": "https://doi.org/10.1109/icpads70961.2026.00117",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "理解大型语言模型在漏洞检测中的性能：系统性分析",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "An Advanced Software Anomaly Detection Framework based on Integrated Feature Optimization with Hybrid Deep Learning Classification Techniques",
+    "authors": "Sreedevi Rajagiri",
+    "publish": "2026 5th International Conference on Emerging Frontiers in Electrical and Electronic Technologies (ICEFEET)",
+    "url": "https://doi.org/10.1109/icefeet70000.2026.11840469",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于集成特征优化与混合深度学习分类技术的高级软件异常检测框架",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "LENS: End-to-End LLM-Enhanced Smart Contract Fuzzing for Blockchain Security",
+    "authors": "Haochen Liang, Jiawei Chen, Jie Zhang, Hideya Ochiai, Keke Gai",
+    "publish": "2026 IEEE 32nd International Conference on Parallel and Distributed Systems (ICPADS)",
+    "url": "https://doi.org/10.1109/icpads70961.2026.00044",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "LENS：面向区块链安全的端到端LLM增强型智能合约模糊测试",
+    "abstract_zh": "None"
+  }
+]
