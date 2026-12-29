@@ -1,0 +1,46 @@
+[
+  {
+    "date": "2026-12-28",
+    "title": "A Graph-Theoretic Approach to Solidity Smart Contract Optimization Through Code Mining",
+    "authors": "Avik Banerjee, Stefan Schulte",
+    "publish": "2026 9th IEEE International Conference on Blockchain (Blockchain)",
+    "url": "https://doi.org/10.1109/blockchain71190.2026.11856454",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "一种基于图论的Solidity智能合约优化方法：通过代码挖掘",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "ExploitGen: Verified Smart Contract Vulnerability Detection via Taxonomy-Specialized Discovery and Automated Exploit Generation",
+    "authors": "Aysheh Aminnezhad, Kaiwen Zhang, Camille Coti, Michael Duchesne",
+    "publish": "2026 9th IEEE International Conference on Blockchain (Blockchain)",
+    "url": "https://doi.org/10.1109/blockchain71190.2026.11856486",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "ExploitGen：基于分类专业化发现和自动化漏洞生成的智能合约漏洞检测",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "PureGuard: Local LLM-Based Solidity Repair with ABI Validation and PureChain Provenance",
+    "authors": "Muhammad Sannan Khaliq, Love Allen Chijioke Ahakonye, Jae Min Lee, Dong-Seong Kim",
+    "publish": "2026 8th International Conference on Blockchain Computing and Applications (BCCA)",
+    "url": "https://doi.org/10.1109/bcca71090.2026.11838098",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "PureGuard：基于本地大语言模型的Solidity修复，结合ABI验证和PureChain来源验证",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Natural Language to Neural Accelerators: LLM-Guided ISA and RTL Co-Design",
+    "authors": "Aishah Alqaydi, Arwa Alfili, Nawari Alhmoudi, Raviha Khan, Lilas Alrahis",
+    "publish": "2026 IEEE 12th World Forum on Internet of Things (WF-IoT)",
+    "url": "https://doi.org/10.1109/wf-iot70431.2026.11842001",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "自然语言到神经加速器：LLM指导的ISA和RTL协同设计",
+    "abstract_zh": "None"
+  }
+]
