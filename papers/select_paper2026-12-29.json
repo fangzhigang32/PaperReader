@@ -1,0 +1,134 @@
+[
+  {
+    "date": "2026-12-29",
+    "title": "Opening the Black Box: A Self-Correcting LLM Agent for EDA Toolchains Based on Source-Code Analysis",
+    "authors": "Hao Luo, Zhenghao Chen, Kanglin Tian, Kang Zhao, Jianwang Zhai",
+    "publish": "Proceedings of the 32nd Asia and South Pacific Design Automation Conference",
+    "url": "https://doi.org/10.1145/3840404.3848299",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "打开黑盒：一种基于源代码分析的EDA工具链自纠错LLM智能体",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Code Documentation and Repository Analysis System Using Knowledge Graphs and AST Parsing",
+    "authors": "Jayashri Bagade, Sagar Rajebhosale, Komal Birare, Chetas Hedaoo",
+    "publish": "2026 5th International Conference for Advancement in Technology (ICONAT)",
+    "url": "https://doi.org/10.1109/iconat71365.2026.11848734",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于知识图谱和AST解析的代码文档与仓库分析系统",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "RT-DRC: Accelerating Design Rule Checking Using GPU Ray-Tracing Cores",
+    "authors": "Weihao Wang, Dongsheng Zuo, Xiaoxiao Liang, Hongyuan Liu, Yuzhe Ma",
+    "publish": "Proceedings of the 32nd Asia and South Pacific Design Automation Conference",
+    "url": "https://doi.org/10.1145/3840404.3848180",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "RT-DRC：利用GPU光线追踪核心加速设计规则检查",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "LEGO: From Reusable Circuit Skills to Agentic Digital Chip Design Flow",
+    "authors": "Jincheng Lou, Ruohan Xu, Yibo Lin",
+    "publish": "Proceedings of the 32nd Asia and South Pacific Design Automation Conference",
+    "url": "https://doi.org/10.1145/3840404.3860939",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "乐高：从可重用电路技能到智能数字芯片设计流程",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "DataShield: Adaptive LLM-Driven Detection and Prevention of Sensitive Data Exposure in AI Tool Ecosystems",
+    "authors": "Lakshmi Harika Akkireddy, Abhishek Goud Suragani",
+    "publish": "2026 IEEE 12th International Conference on Computing, Engineering and Design (ICCED)",
+    "url": "https://doi.org/10.1109/icced70802.2026.11843624",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "DataShield：AI工具生态系统中敏感数据泄露的自适应LLM驱动检测与防护",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Bridging VLSI Design Complexity and Engineer Productivity: A Novel AI-Driven Multimodal RAG Architecture for Advanced Technology Node",
+    "authors": "Abhishek Tiwari, Siddesh Prakash Gaonkar, Richa Rashmi, Seema Jain, Srinivasamuni Adepu, Pradosh Prakash",
+    "publish": "2026 IEEE Bangalore Technology Conclave (BTC)",
+    "url": "https://doi.org/10.1109/btc70472.2026.11857957",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "连接VLSI设计复杂性与工程师生产力：面向先进技术节点的新型AI驱动多模态RAG架构",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Spec2Plan: An LLM-Powered Framework for Comprehensive Verification Plan Generation",
+    "authors": "Tzu-Wei Tseng, Ting-Wei Chen, Pei-Yun Yen, Yi-Hang Chen, Gung-Yu Pan, Ming-Hui Hsieh, Chung-Yang Ric Huang",
+    "publish": "Proceedings of the 32nd Asia and South Pacific Design Automation Conference",
+    "url": "https://doi.org/10.1145/3840404.3848310",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "Spec2Plan：一个用于全面验证计划生成的LLM驱动框架",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "CoSim: A Cross-Layer Simulation Framework for System-Hardware Co-Design of LLM Inference",
+    "authors": "Ying Gao, Jingyuan Li, Lingli Wang",
+    "publish": "Proceedings of the 32nd Asia and South Pacific Design Automation Conference",
+    "url": "https://doi.org/10.1145/3840404.3848287",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "CoSim：一种用于大语言模型推理系统-硬件协同设计的跨层仿真框架",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "PowerPilot: Preserving Verified Progress in LLM-Based Power-Intent ECO Repair",
+    "authors": "Rui Wan, Tianlang Zhao, Shulin Zeng, Yu Wang, Guohao Dai",
+    "publish": "Proceedings of the 32nd Asia and South Pacific Design Automation Conference",
+    "url": "https://doi.org/10.1145/3840404.3848409",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "PowerPilot：在基于大语言模型的电源意图ECO修复中保留已验证的进展",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "LMSACO: LLM-Guided Multi-Objective State-Adaptive Analog Circuit Sizing Optimization",
+    "authors": "Ying Hu, Guojing Ge, Xian-Rong Qin, Yong Zhang, Ning Xu, Bo-Wen Jia",
+    "publish": "Proceedings of the 32nd Asia and South Pacific Design Automation Conference",
+    "url": "https://doi.org/10.1145/3840404.3848283",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "LMSACO：LLM引导的多目标状态自适应模拟电路尺寸优化",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "FormalPCell: Formal DRC Verification of Parameterized Layout Cells via Symbolic Interpretation and SMT Solving",
+    "authors": "Yuhan Qin, Yuan Pu, Zhuolun He, Bei Yu",
+    "publish": "Proceedings of the 32nd Asia and South Pacific Design Automation Conference",
+    "url": "https://doi.org/10.1145/3840404.3848325",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "FormalPCell：基于符号解释和SMT求解的参数化布局单元形式化DRC验证",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Multi-modal LLM-Driven Generation of Processor Performance Simulators from Datasheet Specifications",
+    "authors": "Yang Liu, Daniel Mueller-Gritschneder",
+    "publish": "Proceedings of the 32nd Asia and South Pacific Design Automation Conference",
+    "url": "https://doi.org/10.1145/3840404.3848313",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "基于数据表规范的多模态大语言模型驱动处理器性能模拟器生成",
+    "abstract_zh": "None"
+  }
+]
