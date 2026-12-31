@@ -1,0 +1,90 @@
+[
+  {
+    "date": "2026-12-30",
+    "title": "An Advanced Partitioning Algorithm on GPU for Static Timing Analysis",
+    "authors": "Jiecong Ye",
+    "publish": "2026 7th International Conference on Artificial Intelligence and Computer Engineering (ICAICE)",
+    "url": "https://doi.org/10.1109/icaice72707.2026.11850855",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "一种用于静态时序分析的高级GPU分区算法",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Large Language Model Benchmarks for RTL Generation: An Overview",
+    "authors": "Sriram Ranga, Anupam Chattopadhyay",
+    "publish": "2026 IEEE Computer Society Annual Symposium on VLSI (ISVLSI)",
+    "url": "https://doi.org/10.1109/isvlsi69504.2026.00317",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "RTL生成的大语言模型基准：概述",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "QCTidy: A Static Analyzer for Quantum Circuits",
+    "authors": "Víctor Mardones, Samuel Sepúlveda",
+    "publish": "2026 45th International Conference of the Chilean Computer Science Society (SCCC)",
+    "url": "https://doi.org/10.1109/sccc71927.2026.11845396",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "QCTidy：量子电路的静态分析工具",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "An Agentic Python Framework for LLM-Driven UVM Testbench Synthesis with Closed-Loop Compiler Feedback",
+    "authors": "Vikash Kumar",
+    "publish": "2026 IEEE Computer Society Annual Symposium on VLSI (ISVLSI)",
+    "url": "https://doi.org/10.1109/isvlsi69504.2026.00087",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于闭环编译器反馈的LLM驱动UVM测试台合成的智能Python框架",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Benchmarking LLMs on Reverse Engineering RTL from Obfuscated Netlists",
+    "authors": "Sanjoy Dev, Israt Jahan Bushra, Bhaskar Gaur",
+    "publish": "2026 IEEE Computer Society Annual Symposium on VLSI (ISVLSI)",
+    "url": "https://doi.org/10.1109/isvlsi69504.2026.00323",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基准测试：在混淆网表中逆向工程RTL的LLM性能",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "LLM Assisted Verification Assertion Generation: Challenges and Future Directions",
+    "authors": "Bhabesh Mali, Chandan Karfa",
+    "publish": "2026 IEEE Computer Society Annual Symposium on VLSI (ISVLSI)",
+    "url": "https://doi.org/10.1109/isvlsi69504.2026.00321",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "LLM辅助验证断言生成：挑战与未来方向",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "LLM-Assisted Initialization Bug Detection for Smart-System Software Reliability",
+    "authors": "Changjie Zhao, Feng Hu",
+    "publish": "2026 IEEE 23rd International Conference on Mobile Ad-Hoc and Smart Systems (MASS)",
+    "url": "https://doi.org/10.1109/mass71041.2026.00044",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于大语言模型的智能系统软件可靠性初始化辅助检测",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "An Explainable Multi-Stage RTL Hardware Trojan Detection Framework Using Structural, Semantic, and Risk-Aware Analysis",
+    "authors": "Bharat Patidar, Pradeep Kumar Mohanty, Ayas Kanta Swain, Kamalakanta Mahapatra",
+    "publish": "2026 IEEE Computer Society Annual Symposium on VLSI (ISVLSI)",
+    "url": "https://doi.org/10.1109/isvlsi69504.2026.00240",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "一种基于结构、语义和风险感知分析的可解释多阶段RTL硬件木马检测框架",
+    "abstract_zh": "None"
+  }
+]
