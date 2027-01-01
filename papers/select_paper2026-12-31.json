@@ -1,0 +1,35 @@
+[
+  {
+    "date": "2026-12-31",
+    "title": "Retraction Notice: Empirical Evaluation of the Automated Generation of Software Tests from the Perspective of Test Smells",
+    "authors": "R. Josphineleela, R. Panneer Selvi, T. Jayasudha, Neha Garg, C.S. Sundar Ganesh, M. Jogendra Kumar",
+    "publish": "2024 Ninth International Conference on Science Technology Engineering and Mathematics (ICONSTEM)",
+    "url": "https://doi.org/10.1109/iconstem60960.2024.11871578",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "撤稿通知：从测试异味角度评估软件测试自动生成的实证研究",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "AI-Assisted Program Slicing for Dead Code Detection and Elimination",
+    "authors": "Mohammad Abdallah, Mousa Salah, Khalid Jaber, Daniel Staegemann, Anas Al-Rahamneh",
+    "publish": "2026 6th International Multi Conference On Artificial Intelligence Technology (MCAIT)",
+    "url": "https://doi.org/10.1109/mcait71376.2026.11854033",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "AI辅助的程序切片用于死代码检测与消除",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "An Ai-Assisted Framework for Scalable Regression Failure Analysis in Eda Verification",
+    "authors": "Venkata Ranganatha Abhiram Ramakuru, Dheeraj Kumar Sharma",
+    "publish": "2026 International Conference on Computer, Electronics, Electrical Engineering &amp; their Applications (IC2E3)",
+    "url": "https://doi.org/10.1109/ic2e370163.2026.11853692",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "一种用于EDA验证中可扩展回归故障分析的AI辅助框架",
+    "abstract_zh": "None"
+  }
+]
