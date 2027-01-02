@@ -1,0 +1,35 @@
+[
+  {
+    "date": "2027-1-1",
+    "title": "LLM-Guided Initialization for Low-Budget Bayesian Optimization of FFT Hardware Designs",
+    "authors": "Nayoung Jung, Woo-Seok Choi",
+    "publish": "2026 23rd International SoC Design Conference (ISOCC)",
+    "url": "https://doi.org/10.1109/isocc70924.2026.11848505",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "LLM引导的低预算FFT硬件设计贝叶斯优化初始化",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2027-1-1",
+    "title": "Security Vulnerability Assessment of Indonesian University Mobile Applications: An Empirical SAST Study Using OWASP Mobile Top 102024",
+    "authors": "Nadia Mutia Hanin, Yudha Purwanto, Muhammad Faris Ruriawan",
+    "publish": "2026 Symposium on Future Telecommunication Technologies (SOFTT)",
+    "url": "https://doi.org/10.1109/softt72701.2026.11861385",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "印度尼西亚大学移动应用程序的安全漏洞评估：使用OWASP移动前10名的实证SAST研究2024",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2027-1-1",
+    "title": "Hardware Trojan Detection in Gate-Level Netlists via Federated Graph Neural Networks with Differential Privacy",
+    "authors": "B. Sai Krishna, B. Vandana, B. Shivlal Patro",
+    "publish": "2026 6th IEEE International Conference on Applied Electromagnetics, Signal Processing, &amp; Communication (AESPC)",
+    "url": "https://doi.org/10.1109/aespc72113.2026.11854926",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于联邦图神经网络与差分隐私的门级网硬件木马检测",
+    "abstract_zh": "None"
+  }
+]
